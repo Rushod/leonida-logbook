@@ -8,6 +8,48 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-bigfoot-skunk-ape-kirk-questline",
+        date="2026-11-29",
+        title="GTA 6's Bigfoot is real: how to start the Skunk Ape questline and get Mister Mangrove's tranquilizer rifle",
+        desc="Leonida's swamps have their own Bigfoot, the Skunk Ape, and a cryptid hunter called Kirk wants your help catching it. How to start his three-part side questline, what you get, and where the guides disagree.",
+        fig=art.skunk_ape,
+        body="""
+  <p>GTA V had its peyote Bigfoot. GTA VI goes further: the swamps of Mariana County are home to the <b>Skunk Ape</b>, a local legend Kirk, a self-styled cryptid expert, calls Mister Mangrove. Players began running into it on launch day, and by now the big guide sites have mapped out the whole side questline. It sits in the game's Strangers &amp; Freaks side content, so it has no story marker until you find it.</p>
+  <h2>How to start it</h2>
+  <p>There are two ways in, and you don't need to get far into the story for either.</p>
+  <ul>
+    <li><b>Read a Skunk Ape flyer.</b> Kirk's posters hang in bars in the south. GTABase points to one in a bar in Hamlet, and Beebom adds another at the Rusty Anchor in Key Lento. Reading one puts Kirk in your phone's contacts. Call him to start.</li>
+    <li><b>See it yourself.</b> VGC and Insider Gaming say you can stumble on the creature on the roads around Cottonmouth Lake, just south of Hamlet. Listen for a low growl near an animal carcass, and look for a strange effigy tied to a tree. VGC says Kirk then calls you a few days later.</li>
+  </ul>
+  <p>Every Kirk mission is <b>night only</b>. If you call him in daylight, sleep in a bed to pass the time.</p>
+  <h2>The three parts</h2>
+  <table>
+    <tr><th>Mission</th><th>When</th><th>What you do</th></tr>
+    <tr><td>Skunk Apeology 101</td><td>Chapter 1</td><td>Meet Kirk at his truck in the swamps near Pelican River, follow his drone and track the creature to a tree effigy. GTABase lists a $1,000 payment.</td></tr>
+    <tr><td>Search for Tree Effigies</td><td>After part 1</td><td>Find and inspect effigies in a search area. Beebom says you need three of nine, and Focus highlights them.</td></tr>
+    <tr><td>Advanced Skunk Apeonomics</td><td>Chapter 2</td><td>A few days later Kirk texts you. You hunt Mister Mangrove from his helicopter over Cottonmouth Lake with a tranquilizer rifle.</td></tr>
+  </table>
+  <p>PowerPyx says the final part has to be played by whichever of Jason or Lucia did the earlier ones. VGC's guide says only Jason can start the quest, but GTABase, PowerPyx and Beebom all say either protagonist can, so we think VGC's note is out of date.</p>
+  <h2>What you get</h2>
+  <ul>
+    <li><b>Mister Mangrove Laird 350</b>, a unique tranquilizer rifle. PowerPyx says it's handed to you at the start of the last mission, and you keep it whatever happens.</li>
+    <li><b>Cash</b>: $1,000 from part 1, and up to $10,000 at the end, depending on your choice.</li>
+    <li><b>Progress</b> toward the Strangers &amp; Freaks trophy or achievement. PowerPyx says any ending counts.</li>
+  </ul>
+  <details class="spoiler"><summary>Spoiler: how the last mission ends</summary>
+  <p>After the helicopter chase you follow the creature on foot to a shack, get knocked out by spores and play short dream sections as a frog and then a fly. When you come round, you overhear Kirk, and the mission ends on a choice. Shoot Mister Mangrove and Kirk pays you $10,000, though PowerPyx says things go badly for everyone on the flight out. Shoot Kirk, or do nothing, and the creature drags him into the swamp and you get no money.</p>
+  </details>
+  <h2>How sure are we?</h2>
+  <p>The broad strokes are solid: VGC, GTABase, PowerPyx, Beebom and Insider Gaming all describe the same creature, the same contact and the same swamp. The fine print isn't settled. The guides name different flyer spots and first-sighting places, and only some list rewards. Rockstar hasn't said anything about the quest. We haven't added it to our <a href="/map/">map</a> as verified, because no guide has published exact coordinates.</p>
+  <p>Looking for more side content? See our <a href="/news/gta-6-hidden-stat-boost-missions/">stat boost missions</a>, the <a href="/news/gta-6-cool-dog-missing-persons-simulation-npc/">side secrets roundup</a> and the full <a href="/activities/">activities list</a>.</p>""",
+        sources=[("VGC: GTA 6 Bigfoot explained: How to find 'Bigfoot' in GTA 6", "https://www.videogameschronicle.com/guide/gta-6-bigfoot-explained-how-to-find-bigfoot-in-gta-6/"),
+                 ("GTABase: Skunk Apeology 101 (Search for the Skunk Ape)", "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape"),
+                 ("PowerPyx: GTA 6 Help Kirk Find Mr. Mangrove walkthrough", "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"),
+                 ("Beebom: Where to Find Bigfoot in GTA 6", "https://beebom.com/gta-6-bigfoot-location-guide/"),
+                 ("Insider Gaming: Where to find Bigfoot in GTA 6", "https://insider-gaming.com/where-to-find-bigfoot-gta-6/"),
+                 ("Dread Central: 'GTA VI' Has a Full-Blown Bigfoot Horror Mystery Hidden in Its Swamps", "https://www.dreadcentral.com/news/598338/gta-vi-has-a-full-blown-bigfoot-horror-mystery-hidden-in-its-swamps/")],
+    ),
+    dict(
         slug="gta-6-deep-roots-memorial-developer-tributes",
         date="2026-11-28",
         title="GTA 6's Deep Roots memorial: Rockstar developers left the names of lost family members in Leonida",

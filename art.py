@@ -570,3 +570,20 @@ def deep_roots():
         b += t(635, 232 + j * 26, line, 18, PINK if j < 2 else MUTED, font=L)
     b += t(400, 372, "FREE ROAM, NORTH OF HAMLET, MANY MORE NAMES ON THE WALL", 18, MUTED, font=L)
     return fig(b, "Illustration of the memorial wall at GTA VI's Deep Roots Memorial Sanctuary north of Hamlet: a wall of many plaques, four of which have been identified publicly by Rockstar developers as honouring their own family members")
+
+
+def skunk_ape():
+    b = t(400, 62, "THE SKUNK APE QUESTLINE", 34)
+    parts = [("PART 1", "CHAPTER 1", ["SKUNK APEOLOGY", "101"], PINK),
+             ("PART 2", "EFFIGIES", ["SEARCH FOR TREE", "EFFIGIES"], GOOD),
+             ("PART 3", "CHAPTER 2", ["ADVANCED SKUNK", "APEONOMICS"], SUN)]
+    for i, (h, big, sub, col) in enumerate(parts):
+        cx = 145 + i * 255
+        b += panel(cx - 115, 96, 230, 230) + t(cx, 140, h, 24, SUN, font=L)
+        b += t(cx, 200, big, 34, INK)
+        for j, line in enumerate(sub):
+            b += t(cx, 252 + j * 26, line, 17, col, font=L)
+        if i < 2:
+            b += f'<path d="M{cx + 120} 211 l14 0 m-7 -7 l7 7 l-7 7" stroke="{SUN}" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    b += t(400, 366, "GIVEN BY KIRK, NIGHT ONLY, ENDS WITH A CHOICE", 19, MUTED, font=L)
+    return fig(b, "GTA VI's Skunk Ape side questline for the cryptid hunter Kirk, in three parts: Skunk Apeology 101 in Chapter 1 in the Mariana County swamps at night, Search for Tree Effigies, and Advanced Skunk Apeonomics in Chapter 2, which ends with a choice")
