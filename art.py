@@ -587,3 +587,21 @@ def skunk_ape():
             b += f'<path d="M{cx + 120} 211 l14 0 m-7 -7 l7 7 l-7 7" stroke="{SUN}" stroke-width="4" fill="none" stroke-linecap="round"/>'
     b += t(400, 366, "GIVEN BY KIRK, NIGHT ONLY, ENDS WITH A CHOICE", 19, MUTED, font=L)
     return fig(b, "GTA VI's Skunk Ape side questline for the cryptid hunter Kirk, in three parts: Skunk Apeology 101 in Chapter 1 in the Mariana County swamps at night, Search for Tree Effigies, and Advanced Skunk Apeonomics in Chapter 2, which ends with a choice")
+
+
+def stash_glitch():
+    b = t(400, 62, "THE STASH BAG DUPLICATION GLITCH", 34)
+    steps = [("1", ["CROUCH,", "DON'T MOVE"], PINK),
+             ("2", ["DROP THE BAG", "FROM ITEMS"], GOOD),
+             ("3", ["TURN THE", "CAMERA ONLY"], SUN),
+             ("4", ["PICK IT UP,", "REPEAT"], PINK)]
+    for i, (n, sub, col) in enumerate(steps):
+        cx = 115 + i * 190
+        b += panel(cx - 82, 96, 164, 230) + t(cx, 138, "STEP", 22, SUN, font=L)
+        b += f'<text x="{cx}" y="222" font-family="{D}" font-size="72" fill="url(#aNum)" text-anchor="middle">{n}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 266 + j * 26, line, 17, col, font=L)
+        if i < 3:
+            b += f'<path d="M{cx + 86} 211 l12 0 m-6 -6 l6 6 l-6 6" stroke="{SUN}" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    b += t(400, 366, "THE BAG'S VALUE GOES UP EACH TIME, UNTIL IT CAPS", 19, MUTED, font=L)
+    return fig(b, "The four steps of GTA VI's stash bag duplication glitch as reported by VICE, Insider Gaming and ComicBook: crouch and stay still, drop a stash bag from the Items tab of the weapon wheel, turn only the camera, then pick the bag up again and repeat; the bag's value rises each time until it hits a cap")

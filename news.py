@@ -8,6 +8,42 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-stash-bag-duplication-money-glitch",
+        date="2026-11-29",
+        title="GTA 6's stash bag glitch makes millions in minutes: how it works, and why it probably won't last",
+        desc="Players found a way to duplicate the loot in GTA 6's stash bags by dropping and picking them up while crouched. What three outlets report, where they disagree, and what to know before you try it.",
+        fig=art.stash_glitch,
+        body="""
+  <p>GTA 6 keeps the money tight on purpose, so it didn't take long for players to find a shortcut. Since the end of last week a <b>stash bag duplication glitch</b> has been doing the rounds on social media, and ComicBook, VICE and Insider Gaming have all written up the same basic trick. VICE says it tested the glitch itself and got it working. None of them name a game version, but nobody reports a patch since 01.002.002 on November 23, so it should work on the current build.</p>
+  <h2>What stash bags are</h2>
+  <p>Stash bags are where your loot goes when you rob a drug den, a jewelry store or a business holding marked bills. Each character carries up to two, and they aren't money until you sell them to a <a href="/fences/">fence</a>. If you die or get arrested, you lose them. The glitch increases what's inside a bag without robbing anything else.</p>
+  <h2>How the glitch works</h2>
+  <p>The three write-ups describe the same steps:</p>
+  <ol>
+    <li>Fill a stash bag with a robbery, then get clear of the police.</li>
+    <li><b>Crouch</b>, and from now on don't touch the left stick.</li>
+    <li>Hold L1 / LB for the weapon wheel, go to the <b>Items</b> tab (R1 / RB), highlight the bag and hold Circle / B to drop it.</li>
+    <li>Still without moving, turn the camera with the right stick until the pick-up prompt shows, then pick the bag up (Triangle / Y).</li>
+    <li>Check the bag. It should be worth more. Repeat until it stops growing.</li>
+  </ol>
+  <p>Carrying two bags? Insider Gaming says to drop the second bag first, then the first, and both go up.</p>
+  <h2>How much you get</h2>
+  <p>This is where the reports disagree. ComicBook relays a player clip claiming about $1.4 million in five minutes and says bags max out at $130,000 each. Insider Gaming says each pick-up adds the original amount again and stops working after roughly 8 to 12 repeats. VICE says the contents double each time, and that the most it got into one bag was <b>$277,200</b>. Your results will depend on what the bag held to begin with.</p>
+  <p>VICE also describes how to scale it up: take a van to the drug warehouse east of Hamlet, fill it with duplicated bags and drive them to Tyrone in Vice City. It points out that BuckMe still has a $2 million limit, so money over that shows as pending until you spend some.</p>
+  <h2>Before you try it</h2>
+  <ul>
+    <li><b>Make a manual save first.</b> No outlet reports any damage to saves, but it's an exploit. A spare save costs nothing (see <a href="/how-to-save/">how saving works</a>).</li>
+    <li><b>Expect a patch.</b> Rockstar hasn't commented, but ComicBook and Insider Gaming both expect a fix, so don't count on this lasting.</li>
+    <li><b>It can flatten the game.</b> Early chapters are built around being short of cash. If you want that feeling, leave this until after the story. The <a href="/make-money/">honest ways to make money</a> still work.</li>
+    <li>We don't know if duplicated loot counts toward the fencing lines of the <a href="/100-percent/">100% checklist</a>. No outlet has checked.</li>
+  </ul>
+  <p>We haven't tested the glitch ourselves, so treat the amounts as reported, not guaranteed. We'll update this post if Rockstar patches it.</p>""",
+        sources=[("VICE: New GTA 6 Money Glitch Lets You Duplicate Millions in Minutes", "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/"),
+                 ("ComicBook: Ultra-Fast GTA 6 Stash Bag Money Glitch Lets Users Make $1.5 Million in 5 Minutes", "https://comicbook.com/gaming/news/ultra-fast-gta-6-stash-bag-money-glitch-lets-users-make-1-5-million-in-5-minutes/"),
+                 ("Insider Gaming: GTA 6 Stash Bag Money Glitch", "https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/"),
+                 ("Shacknews: How stash bags work in GTA 6", "https://www.shacknews.com/article/151417/how-stash-bags-work-gta6")],
+    ),
+    dict(
         slug="gta-6-bigfoot-skunk-ape-kirk-questline",
         date="2026-11-29",
         title="GTA 6's Bigfoot is real: how to start the Skunk Ape questline and get Mister Mangrove's tranquilizer rifle",

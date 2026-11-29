@@ -192,6 +192,8 @@ MONEY = page("/make-money/", "How to", "How to make money in GTA 6",
     <tr><td><a href="/walkthrough/childs-play/">Child's Play</a></td><td class="n">$30,000</td></tr>
     <tr><td><a href="/walkthrough/the-cartel-heist/">The Cartel Heist</a></td><td class="n">$120,000</td></tr>
   </table></div>
+  <h2>The stash bag glitch</h2>
+  <p>As of November 29, players can duplicate the loot in a stash bag by crouching, dropping it and picking it up again without moving. Several outlets report it working on the current version, but Rockstar hasn't commented and a patch is expected. See <a href="/news/gta-6-stash-bag-duplication-money-glitch/">how the glitch works</a>, and make a manual save before trying it.</p>
   <p>Robbing and fencing also fill eleven lines of the <a href="/100-percent/">100% checklist</a>. See the <a href="/robberies/">robbery guide</a> for how robberies work.</p>""")
 
 PAGES = [
