@@ -605,3 +605,17 @@ def stash_glitch():
             b += f'<path d="M{cx + 86} 211 l12 0 m-6 -6 l6 6 l-6 6" stroke="{SUN}" stroke-width="4" fill="none" stroke-linecap="round"/>'
     b += t(400, 366, "THE BAG'S VALUE GOES UP EACH TIME, UNTIL IT CAPS", 19, MUTED, font=L)
     return fig(b, "The four steps of GTA VI's stash bag duplication glitch as reported by VICE, Insider Gaming and ComicBook: crouch and stay still, drop a stash bag from the Items tab of the weapon wheel, turn only the camera, then pick the bag up again and repeat; the bag's value rises each time until it hits a cap")
+
+
+def patch_three():
+    b = t(400, 62, "SECOND PATCH: 01.003.000", 34)
+    cols = [("PS5 SIZE", "1.18", ["GB, IN THREE", "ROLLOUT WAVES"]),
+            ("XBOX SIZE", "2.34", ["GB, SERIES X|S", "VERSION 1.0.3.0"]),
+            ("PATCH NOTES", "117", ["ITEMS IN THE", "FULL NOTES"])]
+    for i, (h, big, sub) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 270) + t(cx, 148, h, 23, SUN, font=L)
+        b += f'<text x="{cx}" y="262" font-family="{D}" font-size="{96 if len(big) < 4 else 80}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 314 + j * 30, line, 22, MUTED, font=L)
+    return fig(b, "GTA VI's second post-launch update, 01.003.000, released November 30: about 1.18 GB on PS5 in three rollout waves, about 2.34 GB on Xbox Series X|S as version 1.0.3.0, with 117 items in the full notes as copied by GameRant")

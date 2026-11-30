@@ -71,9 +71,9 @@ FPS = page("/frame-rate/", "Performance", "Is GTA 6 30 or 60 fps?",
   <h2>Why not 60?</h2>
   <p>A world this dense leans on the processor, and the PS5 Pro has the same CPU as the standard PS5, so its stronger graphics chip does not lift that limit. Digital Foundry's John Linneman doubts 60 fps is possible in a game of this scope on current consoles.</p>
   <h2>What about the Xbox "60 fps glitch"?</h2>
-  <p>A Quick Resume trick on Xbox Series X|S removes the 30 fps cap, but Digital Foundry's test found it averages only about 36 fps on Series X, reaches 60 only in very light scenes like flying with mostly sky in view, and makes the whole game run faster because game speed is tied to frame rate. It's an unintended glitch, not a mode. Details: <a href="/news/gta-6-xbox-60fps-glitch-digital-foundry-tested/">our story on the test</a>.</p>
+  <p>A Quick Resume trick on Xbox Series X|S removes the 30 fps cap, but Digital Foundry's test found it averages only about 36 fps on Series X, reaches 60 only in very light scenes like flying with mostly sky in view, and makes the whole game run faster because game speed is tied to frame rate. It's an unintended glitch, not a mode. Update 01.003.000 (November 30) fixes "an incorrect frame rate after resuming" on Xbox Series X|S, which may close this trick, but no one has tested that yet. Details: <a href="/news/gta-6-xbox-60fps-glitch-digital-foundry-tested/">our story on the test</a>.</p>
   <h2>Could a 40 or 60 fps mode come later?</h2>
-  <p>Nothing has been announced. Any site that promises a patch date is guessing: a widely shared claim of a November 25 performance patch turned out to have no Rockstar source, and no patch came.</p>
+  <p>Nothing has been announced. Any site that promises a patch date is guessing: a widely shared claim of a November 25 performance patch turned out to have no Rockstar source, and no patch came. The November 30 update, 01.003.000, didn't add one either.</p>
   <h2>Get the smoothest picture you can</h2>
   <ul>
     <li><b>Switch your TV to Game Mode.</b> It cuts the delay between pressing a button and seeing the result.</li>
@@ -95,7 +95,7 @@ REVIEWS = page("/reviews/", "Before you buy", "GTA 6 reviews: what critics say",
   <h2>In one line</h2>
   <p>Critics love the world, the driving and Jason and Lucia's story. The common complaints are fiddly controls, clunky small guns, slow later chapters and the 30 fps cap. Our <a href="/news/gta-6-reviews-metacritic-99/">full reviews round-up</a> has who said what.</p>
   <h2>What about bugs?</h2>
-  <p>Players have posted plenty of clips of clipping, falls through the map and cars flying after crashes, and PlayStation Network had two outages in launch week. The first post-launch update, 01.002.002, started rolling out on November 23, and Rockstar's notes list seven fixes, among them crashes, autosave and story phone calls, but no performance changes. See <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">the patch notes</a> and <a href="/news/gta-6-launch-bugs-psn-outages/">what's been reported and what to do</a>.</p>
+  <p>Players have posted plenty of clips of clipping, falls through the map and cars flying after crashes, and PlayStation Network had two outages in launch week. The first post-launch update, 01.002.002, started rolling out on November 23, and Rockstar's notes list seven fixes, among them crashes, autosave and story phone calls, but no performance changes. The second, 01.003.000, followed on November 30 with a much longer list: stuck missions in every chapter, more crashes and an Xbox frame rate bug after resuming. See <a href="/news/gta-6-update-01-003-000-patch-notes/">the 01.003.000 notes</a>, <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">the 01.002.002 notes</a> and <a href="/news/gta-6-launch-bugs-psn-outages/">what's been reported and what to do</a>.</p>
   <h2>Where to check the latest scores</h2>
   <ul>
     <li><b>Metacritic and OpenCritic</b> collect critic scores in one place. Look at how many reviews a score is based on.</li>

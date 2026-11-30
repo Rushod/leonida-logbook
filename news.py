@@ -8,6 +8,52 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-update-01-003-000-patch-notes",
+        date="2026-11-30",
+        title="GTA 6 update 01.003.000 is out: more than 100 fixes for progress blockers, crashes and Xbox frame rate",
+        desc="GTA VI's second post-launch update is much bigger than the first. Rockstar's notes fix stuck missions in every chapter, crashes, an Xbox frame rate bug after resuming, BuckMe interest and a long list of graphics glitches. No 60 fps mode, and no word on the stash bag glitch.",
+        fig=art.patch_three,
+        body="""
+  <p>A week after the <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">seven-fix 01.002.002</a>, Rockstar has released GTA VI's second post-launch update today, November 30. It's version <b>01.003.000</b> on PS5 and <b>1.0.3.0</b> on Xbox Series X|S, and Rockstar's notes on its support site call it Title Update 930.087.001. This time the notes are up on day one, and they're long: by our count GameRant's full copy runs to 117 items.</p>
+  <h2>Size and rollout</h2>
+  <ul>
+    <li><b>PS5:</b> about 1.18 GB. Like last week's patch, it reaches players in waves. MP1st, Notebookcheck and PC Games Hardware report a third of players first, about two thirds after three hours and everyone after about six. If you don't have it, press Options on GTA VI's tile and choose Check for Update.</li>
+    <li><b>Xbox Series X|S:</b> about 2.34 GB.</li>
+  </ul>
+  <h2>The fixes that matter most</h2>
+  <ul>
+    <li><b>Progress blockers in every chapter.</b> Rockstar says it fixed a "significant number" of issues that stopped story progress, plus optional missions that got stuck and story missions that didn't appear. If your playthrough stalled, update and try again.</li>
+    <li><b>Can't switch characters in Chapter 3?</b> A bug that stopped you swapping between Jason and Lucia after the Missing Tourists mission is fixed.</li>
+    <li><b>Catering Truck showing up twice?</b> After installing the update, close the game completely and start it again. The outlets say a restart now clears it.</li>
+    <li><b>Crashes:</b> a "significant number" of crash fixes, plus black screens that locked the game and audio going missing or out of sync.</li>
+    <li><b>Xbox frame rate:</b> fixes an incorrect frame rate on Series X|S after resuming the game. That sounds like it's aimed at the <a href="/news/gta-6-xbox-60fps-glitch-digital-foundry-tested/">Quick Resume "60 fps glitch"</a>, but the notes don't say so and nobody has tested it yet, so we can't confirm the trick is gone.</li>
+    <li><b>Money and clothes:</b> BuckMe interest payments that weren't being paid, owned outfits vanishing from your wardrobe, and missing Ultimate Edition store content are all fixed.</li>
+    <li><b>Weather:</b> weather that got stuck, or changed too quickly, is fixed again.</li>
+  </ul>
+  <h2>Everything else, in short</h2>
+  <ul>
+    <li><b>Partners:</b> warping, swaps you couldn't make or were forced into, dying on a swap, partners who stopped taking cover or fighting, and partners crashing cars.</li>
+    <li><b>Player:</b> getting stuck in stores, garages and elevators, being thrown out of the car in Pay 'n' Spray, long-range shots doing no damage, permanent sweat, and the camera staying in first person after you use the phone.</li>
+    <li><b>Police and NPCs:</b> wanted levels with no witnesses, and people ignoring robberies and whistles.</li>
+    <li><b>Activities:</b> aiming in pool and mini golf, falling off the boat while fishing, scuba oxygen, JoySystem games and shooting range targets.</li>
+    <li><b>Graphics:</b> texture and shadow flicker, reflections, ghosting, blurry roads, and cars, grass and water popping in.</li>
+    <li><b>Phone and map:</b> every phone app showing as unavailable, missing mission blips and several GPS route errors.</li>
+  </ul>
+  <h2>What isn't in it</h2>
+  <ul>
+    <li><b>No 60 fps or performance mode.</b> The game still targets 30 fps on every console, as PC Games Hardware notes. See <a href="/frame-rate/">our frame rate page</a>.</li>
+    <li><b>No mention of the <a href="/news/gta-6-stash-bag-duplication-money-glitch/">stash bag duplication glitch</a>.</b> The only stash bag fix is for bags you couldn't pick up after a dye pack exploded. No outlet has yet reported whether the glitch still works on 01.003.000, so don't assume either way.</li>
+    <li><b>No new features or settings</b> are listed, and still no word on PC or an online mode.</li>
+  </ul>
+  <p>For problems this update doesn't cover, see <a href="/news/gta-6-launch-bugs-psn-outages/">our launch bugs report</a>.</p>""",
+        sources=[("Rockstar Support: GTA VI Title Update 930.087.001 notes (PS5, Xbox Series X|S)", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"),
+                 ("VICE: GTA 6 Update 1.003.000 Is Live Today", "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"),
+                 ("GameRant: New GTA 6 Update Patch Notes Released for November 30", "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/"),
+                 ("MP1st: GTA 6 Update 1.003 Released on November 30", "https://mp1st.com/title-updates-and-patches/gta-6-update-1-003-released-on-november-30"),
+                 ("Notebookcheck: GTA 6 update fixes crashes, Xbox issues, and major bugs", "https://www.notebookcheck.net/GTA-6-update-fixes-crashes-Xbox-issues-and-major-bugs.1463251.0.html"),
+                 ("PC Games Hardware: GTA 6 Update 01.003.000 patch notes (German)", "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Update-01-003-000-Patch-Notes-PS5-Xbox-1561471/")],
+    ),
+    dict(
         slug="gta-6-stash-bag-duplication-money-glitch",
         date="2026-11-29",
         title="GTA 6's stash bag glitch makes millions in minutes: how it works, and why it probably won't last",
@@ -37,7 +83,8 @@ POSTS = [
     <li><b>It can flatten the game.</b> Early chapters are built around being short of cash. If you want that feeling, leave this until after the story. The <a href="/make-money/">honest ways to make money</a> still work.</li>
     <li>We don't know if duplicated loot counts toward the fencing lines of the <a href="/100-percent/">100% checklist</a>. No outlet has checked.</li>
   </ul>
-  <p>We haven't tested the glitch ourselves, so treat the amounts as reported, not guaranteed. We'll update this post if Rockstar patches it.</p>""",
+  <p>We haven't tested the glitch ourselves, so treat the amounts as reported, not guaranteed. We'll update this post if Rockstar patches it.</p>
+  <p class="note"><i>Update, November 30:</i> update 01.003.000 is out, and its notes don't mention the duplication glitch. Nobody has reported yet whether it still works on the new version. <a href="/news/gta-6-update-01-003-000-patch-notes/">What the update fixes</a>.</p>""",
         sources=[("VICE: New GTA 6 Money Glitch Lets You Duplicate Millions in Minutes", "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/"),
                  ("ComicBook: Ultra-Fast GTA 6 Stash Bag Money Glitch Lets Users Make $1.5 Million in 5 Minutes", "https://comicbook.com/gaming/news/ultra-fast-gta-6-stash-bag-money-glitch-lets-users-make-1-5-million-in-5-minutes/"),
                  ("Insider Gaming: GTA 6 Stash Bag Money Glitch", "https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/"),
