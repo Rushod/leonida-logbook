@@ -619,3 +619,34 @@ def patch_three():
         for j, line in enumerate(sub):
             b += t(cx, 314 + j * 30, line, 22, MUTED, font=L)
     return fig(b, "GTA VI's second post-launch update, 01.003.000, released November 30: about 1.18 GB on PS5 in three rollout waves, about 2.34 GB on Xbox Series X|S as version 1.0.3.0, with 117 items in the full notes as copied by GameRant")
+
+
+def patch_aftermath():
+    b = t(400, 62, "AFTER 01.003.000: WHAT STILL WORKS", 34)
+    cols = [("FIRST-PERSON", "PHONE GLITCH", "GONE", PINK),
+            ("XBOX FPS", "UNLOCK TRICK", "GONE", PINK),
+            ("STASH BAG", "DUPLICATION", "WORKS", GOOD)]
+    for i, (h1, h2, verdict, col) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 250) + t(cx, 146, h1, 23, SUN, font=L) + t(cx, 176, h2, 23, SUN, font=L)
+        b += f'<text x="{cx}" y="276" font-family="{D}" font-size="64" fill="{col}" text-anchor="middle" letter-spacing="1">{verdict}</text>'
+    b += t(400, 384, "STATUS AS REPORTED ON NOVEMBER 30", 19, MUTED, font=L)
+    return fig(b, "After GTA VI update 01.003.000: the phone first-person camera glitch is gone, the Xbox uncapped frame rate trick is reported gone, and the stash bag duplication glitch still works in GamesRadar's test")
+
+
+def turtle_drain():
+    b = t(400, 62, "THE STORM DRAIN SECRET", 34)
+    b += panel(60, 96, 680, 250)
+    # drain mouth
+    b += '<path d="M270 300 L270 200 A130 90 0 0 1 530 200 L530 300 Z" fill="#0a0418" stroke="#ffffff" stroke-opacity=".35" stroke-width="4"/>'
+    b += f'<path d="M290 300 Q400 270 510 300 L510 310 L290 310 Z" fill="{GOOD}" fill-opacity=".75"/>'
+    # four shells
+    for i, c in enumerate(["#3b82f6", "#ef4444", "#a855f7", "#f97316"]):
+        x = 330 + i * 46
+        b += f'<ellipse cx="{x}" cy="262" rx="18" ry="13" fill="#2f7d4a" stroke="{c}" stroke-width="4"/>'
+    # pizza boxes
+    b += f'<rect x="120" y="268" width="80" height="16" rx="3" fill="#c8a46a"/><rect x="128" y="250" width="80" height="16" rx="3" fill="#d9b77a"/>'
+    b += t(170, 230, "PIZZA", 20, SUN, font=L)
+    b += t(630, 230, "AFTER 10PM", 20, SUN, font=L) + t(630, 262, "SCAN THE", 20, MUTED, font=L) + t(630, 288, "GREEN OOZE", 20, MUTED, font=L)
+    b += t(400, 384, "EAST LUMMOX COUNTY, SOUTH OF LAKE TALLALOKO", 19, MUTED, font=L)
+    return fig(b, "Original illustration of GTA VI's storm drain easter egg: four turtles and pizza boxes by a sewer opening with green water, best seen after 10pm, in East Lummox County south of Lake Tallaloko")

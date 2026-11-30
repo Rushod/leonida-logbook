@@ -8,6 +8,58 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives",
+        date="2026-11-30",
+        title="What GTA 6's second patch killed: the first-person glitch and the Xbox frame rate trick are gone, the stash bag glitch isn't",
+        desc="Update 01.003.000 removed the phone trick that gave GTA VI a first-person camera, and reportedly ended the Xbox Quick Resume frame rate unlock. GamesRadar tested the stash bag money glitch after patching, and it still works.",
+        fig=art.patch_aftermath,
+        body="""
+  <p>When <a href="/news/gta-6-update-01-003-000-patch-notes/">update 01.003.000</a> arrived on November 30, nobody had tested which of GTA VI's launch-week glitches survived it. A few hours later, outlets had answers for three of them.</p>
+  <h2>The first-person camera glitch: gone</h2>
+  <p>GTA VI has no first-person mode, but players found a way to get one: <a href="/news/gta-6-easter-eggs-fast-furious-dexter/">tap the camera button while putting the phone away</a> and the view stayed in first person until you reloaded a save. The patch notes include a fix for the player being stuck in first person after using the phone, and Kotaku and Dexerto report that the trick no longer works. Kotaku's headline sums up how some players took it: they asked why Rockstar would do that.</p>
+  <p>Dexerto notes that Rockstar hasn't said anything about adding a proper first-person option. GTA V only got one in its later re-release, so it's possible, but there's no announcement.</p>
+  <h2>The Xbox uncapped frame rate trick: reported gone</h2>
+  <p>The notes fix "incorrect framerate" on Xbox Series X|S after resuming the game. Kotaku reports this has seemingly removed the Xbox bug that lifted the 30 fps cap, the <a href="/news/gta-6-xbox-60fps-glitch-digital-foundry-tested/">Quick Resume trick Digital Foundry tested</a> at about 36 fps on average. Kotaku doesn't say it ran its own test, and Digital Foundry hasn't revisited it yet, so treat this as very likely rather than proven. It was never a real 60 fps mode: it also sped up the whole game. See <a href="/frame-rate/">our frame rate page</a>.</p>
+  <h2>The stash bag duplication glitch: still works</h2>
+  <p>GamesRadar's Scott McCrae installed the patch and tried the <a href="/news/gta-6-stash-bag-duplication-money-glitch/">stash bag glitch</a> again. His verdict: surprisingly, it still works. Drop a stash bag while crouched, pick it up, and the value inside goes up. He also warns not to keep cycling the same bag, because its value eventually drops back down.</p>
+  <p>That's one writer's test, and GamesRadar doesn't say which console it used. Rockstar hasn't commented on the glitch, and it could still be closed in a later update, so make a manual save before you try it.</p>
+  <h2>In short</h2>
+  <ul>
+    <li><b>Wanted first person?</b> Not anymore, unless Rockstar adds a real option.</li>
+    <li><b>On Xbox?</b> Expect a locked 30 fps again after updating.</li>
+    <li><b>Need money?</b> The stash bag trick was still working on 01.003.000 as of November 30.</li>
+  </ul>""",
+        sources=[("Kotaku: Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug", "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904"),
+                 ("Dexerto: GTA 6 players demand first-person mode after Rockstar patches out glitch to access it", "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/"),
+                 ("GamesRadar+: GTA 6's latest money-making scheme survived the patch", "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/"),
+                 ("Kotaku: GTA 6's Second Patch Is A Colossal Collection Of Vital Fixes", "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865")],
+    ),
+    dict(
+        slug="gta-6-ninja-turtles-storm-drain-easter-egg",
+        date="2026-11-30",
+        title="GTA 6 hides four turtles, a rat and some pizza in a Lummox County storm drain",
+        desc="A Teenage Mutant Ninja Turtles nod in GTA VI: where to find the storm drain, when to go, and the green ooze you can scan with your phone. Plus an unconfirmed Red Dead Undead Nightmare painting.",
+        fig=art.turtle_drain,
+        body="""
+  <p>Leonida's latest pop culture nod is a small one, in more ways than one. In a storm drain in the north of the map, four turtles and a rat sit together next to empty pizza boxes. VICE found and photographed it, and GameRant and VGTimes describe the same scene.</p>
+  <h2>Where to find it</h2>
+  <ul>
+    <li><b>Area:</b> VICE places it in the East Lummox County sewers, just south of Lake Tallaloko, below the weed grow operation there. VGTimes describes the same spot as near Tallaloko Dam, north of Millport, and GameRant as north of Millport. They're all describing the same stretch of road.</li>
+    <li><b>Getting down:</b> hop the guardrail by the road and walk down the embankment to a drain with bright green water pouring out.</li>
+    <li><b>When:</b> go at night. VICE recommends after 10pm in-game, and GameRant says that in the daytime there's little there apart from the pizza boxes.</li>
+  </ul>
+  <h2>What you'll see</h2>
+  <p>On the east side of the opening, four turtles huddle with a rat that the outlets read as Splinter. Don't rush in: get too close and the rat runs off (GameRant says it jumps into the water and the turtles pull into their shells).</p>
+  <p>Look above them for a crack in the drain wall leaking green ooze. Scan it with the WAiNK app on your phone and it's logged as a landmark. VICE calls the entry "Mysterious Ooze", and VGTimes reports a different name, so check what yours says.</p>
+  <h2>Also reported: an Undead Nightmare painting</h2>
+  <p>KeenGamer reports a nod to Red Dead Redemption: Undead Nightmare: a painting of a figure holding that game's cursed jade mask, in a garage in the northernmost building on the Rialto Islands. The report rests on a post by community creator Synth Potato, and we haven't seen a second outlet confirm it yet, so treat it as unconfirmed for now.</p>
+  <p>More finds: <a href="/news/gta-6-easter-eggs-fast-furious-dexter/">easter eggs found so far</a>, <a href="/news/gta-6-mario-luigi-caps-arthur-morgan-hat/">the Mario and Luigi caps</a> and <a href="/news/gta-6-secret-vice-city-portal-easter-egg/">the Vice City portal</a>.</p>""",
+        sources=[("VICE: How to Find GTA 6 TMNT Easter Egg", "https://www.vice.com/en/article/gta-6-tmnt-easter-egg-location/"),
+                 ("GameRant: The Teenage Mutant Ninja Turtles Have a Hidden Easter Egg in GTA 6", "https://gamerant.com/gta-6-where-find-teenage-mutant-ninja-turtles-tmnt-easter-egg-location/"),
+                 ("VGTimes: GTA 6 Players Discover Teenage Mutant Ninja Turtles Easter Egg", "https://vgtimes.com/gaming-news/175706-gta-6-players-discover-teenage-mutant-ninja-turtles-easter-egg-featuring-green-mutagen-pizza-and-splinter.html"),
+                 ("KeenGamer: GTA 6 Players Discover Hidden Undead Nightmare Easter Egg", "https://www.keengamer.com/articles/news/gta-6-players-discover-hidden-undead-nightmare-easter-egg/")],
+    ),
+    dict(
         slug="gta-6-update-01-003-000-patch-notes",
         date="2026-11-30",
         title="GTA 6 update 01.003.000 is out: more than 100 fixes for progress blockers, crashes and Xbox frame rate",
@@ -84,7 +136,8 @@ POSTS = [
     <li>We don't know if duplicated loot counts toward the fencing lines of the <a href="/100-percent/">100% checklist</a>. No outlet has checked.</li>
   </ul>
   <p>We haven't tested the glitch ourselves, so treat the amounts as reported, not guaranteed. We'll update this post if Rockstar patches it.</p>
-  <p class="note"><i>Update, November 30:</i> update 01.003.000 is out, and its notes don't mention the duplication glitch. Nobody has reported yet whether it still works on the new version. <a href="/news/gta-6-update-01-003-000-patch-notes/">What the update fixes</a>.</p>""",
+  <p class="note"><i>Update, November 30:</i> update 01.003.000 is out, and its notes don't mention the duplication glitch. Nobody has reported yet whether it still works on the new version. <a href="/news/gta-6-update-01-003-000-patch-notes/">What the update fixes</a>.</p>
+  <p class="note"><i>Update, November 30 (later):</i> GamesRadar tested it after installing 01.003.000 and says it still works. <a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">What the patch killed and what survived</a>.</p>""",
         sources=[("VICE: New GTA 6 Money Glitch Lets You Duplicate Millions in Minutes", "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/"),
                  ("ComicBook: Ultra-Fast GTA 6 Stash Bag Money Glitch Lets Users Make $1.5 Million in 5 Minutes", "https://comicbook.com/gaming/news/ultra-fast-gta-6-stash-bag-money-glitch-lets-users-make-1-5-million-in-5-minutes/"),
                  ("Insider Gaming: GTA 6 Stash Bag Money Glitch", "https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/"),
@@ -658,7 +711,7 @@ POSTS = [
     <p>GamesRadar's writer compares some later missions to the heist and siege set pieces of Heat and Die Hard. That's the writer's own comparison, not something Rockstar has said.</p>
   </details>
   <h2>A first-person camera, by accident</h2>
-  <p>GTA VI has no first-person mode. GamesRadar reports a glitch that gives you one anyway: press the camera view button repeatedly while putting the phone away. It works better than you'd expect, with some visual glitches, but the only way back to the normal camera is to reload a save. Save first if you want to try it. GamesRadar also points out that GTA V only got its first-person mode in a later re-release, so a proper one could come later. Rockstar hasn't announced one.</p>
+  <p>GTA VI has no first-person mode. GamesRadar reports a glitch that gives you one anyway: press the camera view button repeatedly while putting the phone away. It works better than you'd expect, with some visual glitches, but the only way back to the normal camera is to reload a save. <i>Update, November 30:</i> update 01.003.000 removed this glitch (<a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">details</a>). GamesRadar also points out that GTA V only got its first-person mode in a later re-release, so a proper one could come later. Rockstar hasn't announced one.</p>
   <h2>Found one?</h2>
   <p>We'll add easter eggs to <a href="/map/">our map</a> once their locations are confirmed by more than one source. For now, the Eclipse garage is the only find with a location backed up by more than one outlet.</p>""",
         sources=[("GamesRadar+: GTA 6 is a movie and TV goldmine, from Fast and Furious cars to Dexter's apartment", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/"),

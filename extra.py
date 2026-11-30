@@ -44,6 +44,7 @@ ACTIVITIES = page("/activities/", "Things to do", "GTA 6 activities and mini-gam
     <li><b>The Skunk Ape.</b> Leonida's Bigfoot lives in the Mariana County swamps, and a cryptid hunter called Kirk has a three-part night-time side questline to catch it, with a unique tranquilizer rifle as a reward. See <a href="/news/gta-6-bigfoot-skunk-ape-kirk-questline/">how to start it</a>.</li>
     <li><b>Deep Roots Memorial Sanctuary.</b> A quiet memorial wall north of Hamlet, where Rockstar developers have said some plaques honour their own family members. See <a href="/news/gta-6-deep-roots-memorial-developer-tributes/">what we know</a>.</li>
     <li><b>Hidden hats.</b> A secret block in Lummox County drops Mario and Luigi-style caps for Jason and Lucia, and a Port Gellhorn yard sale sells an Arthur Morgan-style cowboy hat. See <a href="/news/gta-6-mario-luigi-caps-arthur-morgan-hat/">where to find them</a>.</li>
+    <li><b>A storm drain with four turtles.</b> At night in East Lummox County, south of Lake Tallaloko, four turtles and a rat share pizza beside a drain of green ooze. See <a href="/news/gta-6-ninja-turtles-storm-drain-easter-egg/">where to find it</a>.</li>
     <li><b>Eating out.</b> Burger Shot and Cluckin' Bell have drive-thrus, or you can walk inside.</li>
   </ul>
   <p>Tick activities off as you try them in the <a href="/tracker/">progress tracker</a>.</p>""")
