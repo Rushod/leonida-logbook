@@ -678,3 +678,20 @@ def sideways():
     b += t(590, 334, "NOTHING ANNOUNCED", 18, MUTED, font=L)
     b += t(400, 384, "AS REPORTED BY BLOOMBERG'S JASON SCHREIER", 19, MUTED, font=L)
     return fig(b, "GTA VI took about eight years to make; Bloomberg's Jason Schreier says Rockstar told him its plan now is sideways expansion, more stuff faster, though nothing has been announced")
+
+
+def album_no1():
+    b = t(400, 62, "BILLBOARD 200: FIRST WEEK", 34)
+    b += panel(40, 92, 230, 260)
+    b += f'<text x="155" y="230" font-family="{D}" font-size="120" fill="url(#aNum)" text-anchor="middle">#1</text>'
+    b += t(155, 280, "CHART DATED", 20, MUTED, font=L) + t(155, 306, "DEC 5", 26, SUN)
+    rows = [("SALES", 85, "85K", "url(#aBar)"), ("STREAMS", 78, "78K", "#6b4fa0"), ("TRACKS", 2, "2K", "#6b4fa0")]
+    for i, (name, val, txt, fill) in enumerate(rows):
+        y = 104 + i * 66
+        b += t(300, y + 32, name, 22, anchor="start", font=L)
+        w = max(int(val * 2.7), 6)
+        b += f'<rect x="445" y="{y}" width="{w}" height="44" rx="8" fill="{fill}"/>'
+        b += t(445 + w + 12, y + 32, txt, 24, SUN, anchor="start")
+    b += t(560, 336, "165,000 UNITS IN ALL", 24, INK, font=L)
+    b += t(400, 384, "PREVIOUS BEST FOR A GAME SOUNDTRACK: NO. 26", 19, MUTED, font=L)
+    return fig(b, "Grand Theft Auto VI: The Album debuted at number 1 on the Billboard 200 chart dated December 5, 2026, with 165,000 US units: 85,000 in album sales, 78,000 from streams and 2,000 from track sales. The best a game soundtrack had managed before was number 26")

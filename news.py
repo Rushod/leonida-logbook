@@ -8,6 +8,37 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-the-album-number-one-billboard-200",
+        date="2026-12-02",
+        title="GTA 6: The Album is the first game soundtrack to hit No. 1 on the Billboard 200",
+        desc="Grand Theft Auto VI: The Album debuted at No. 1 in the US with 165,000 units, more than half of them sales. In the UK, the game has pushed eight songs into the singles chart, including Carly Rae Jepsen's 2015 single Run Away With Me.",
+        fig=art.album_no1,
+        body="""
+  <p>GTA VI's soundtrack album has done something no game soundtrack had done before. <b>Grand Theft Auto VI: The Album</b> debuted at <b>No. 1 on the Billboard 200</b>, the main US albums chart. Billboard published the chart, dated December 5, on November 29, and Complex and REVOLT reported the numbers.</p>
+  <h2>The numbers</h2>
+  <ul>
+    <li><b>165,000 US units</b> in the week ending November 26, according to Luminate's data. That's album sales and streams added together.</li>
+    <li><b>85,000 sales.</b> That's real purchases, and it was the top-selling album of the week. 57,000 of them were vinyl, across 11 variants.</li>
+    <li><b>78,000 units from streaming,</b> about 80.8 million on-demand streams in the US.</li>
+    <li><b>The runner-up</b> was Olivia Rodrigo's album, with about 64,000 units.</li>
+  </ul>
+  <h2>Why it's a record</h2>
+  <p>Before this, no game soundtrack had even reached the top 20. The best was <i>BTS World</i> at No. 26, then <i>Clair Obscur: Expedition 33</i> at No. 29 and <i>Halo 4</i> at No. 50. Billboard also says it's the best week by units, sales and streams for any game soundtrack, and the best vinyl week for a soundtrack with many different artists since Luminate's tracking began in 1991.</p>
+  <p>The album came out on November 20 through Atlantic Records with 34 songs. Complex reports a deluxe edition with 23 more songs followed on November 23.</p>
+  <h2>In the UK: eight songs in the singles chart</h2>
+  <p>The UK chart published on November 28 had eight songs from the game in the top 100, That Eric Alper reports. <b>"Flower in a Hurricane"</b> (Justice with Tame Impala and SZA) climbed to No. 3, and Dua Lipa's <b>"Go Easy"</b> was the week's highest new entry at No. 21. The Album was No. 1 on the UK compilations and soundtrack albums charts.</p>
+  <p>The surprise is <b>Carly Rae Jepsen's "Run Away With Me"</b>. It's a 2015 single that peaked at No. 58 in the UK at the time. It reached No. 28 this time, its highest ever UK position. Jepsen said on X on November 30 that she was buying a PlayStation, because she'd heard there were "some good tunes" in the game (Push Square).</p>
+  <details class="spoiler"><summary>Where "Run Away With Me" plays (Chapter 1 spoiler)</summary>
+  <p>It isn't only on the radio. It's the song in a scripted sequence in Chapter 1: Jason and Lucia leave a boat party and drive through Vice City in time with the music.</p>
+  </details>
+  <h2>Not counted here</h2>
+  <p>The Spotify "first day record" of 29.85 million streams is still a third-party figure that Spotify and Atlantic haven't confirmed. Justice's separate <a href="/news/gta-6-justice-original-score-december-11/">Original Score comes out on December 11</a>, so it isn't part of these charts. For the in-game stations, see our <a href="/radio-stations/">radio stations guide</a>.</p>""",
+        sources=[("Complex: 'Grand Theft Auto VI' Makes History as First Video Game Soundtrack to Top Billboard 200", "https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut"),
+                 ("REVOLT: 'Grand Theft Auto VI: The Album' makes history as the first video game soundtrack to reach No. 1 on the Billboard 200", "https://www.revolt.tv/article/grand-theft-auto-vi-album-no-1-billboard-200"),
+                 ("That Eric Alper: GTA 6 sends Carly Rae Jepsen into the UK top 30 as its soundtrack takes over the charts", "https://www.thatericalper.com/2026/11/28/gta-6-sends-carly-rae-jepsen-into-the-uk-top-30-as-its-soundtrack-takes-over-the-charts/"),
+                 ("Push Square: Carly Rae Jepsen buys a PS5 after GTA 6 needle drop puts the popstar back in the charts", "https://www.pushsquare.com/news/2026/12/carly-rae-jepsen-buys-a-ps5-after-gta-6-needle-drop-puts-the-popstar-back-in-the-charts")],
+    ),
+    dict(
         slug="gta-6-circana-40-percent-console-play-time",
         date="2026-12-01",
         title="GTA 6 took over 40% of all console play time in its launch week, Circana says",
