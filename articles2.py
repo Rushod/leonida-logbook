@@ -47,6 +47,7 @@ ONLINE = page("/online/", "Multiplayer", "Does GTA 6 have online at launch?",
   </ul>
   <h2>What is only reported</h2>
   <p>In September 2026, Bloomberg reported comments from Twitch chief executive Dan Clancy suggesting Rockstar would launch multiplayer the following year. Rockstar has not confirmed that, so treat 2027 as a report and nothing more.</p>
+  <p>After launch, Bloomberg's Jason Schreier said on a podcast on November 28 that he expects an online component "probably next year", but that nobody knows exactly when, and he says Rockstar told him it plans to keep expanding GTA VI faster than past games. That is still his reporting, not an announcement. See <a href="/news/gta-6-sideways-expansion-schreier-no-eight-year-wait/">our story</a>.</p>
   <h2>What happens to GTA Online?</h2>
   <p>Rockstar has not announced any shutdown of the current GTA Online, which runs on GTA V. For now it remains the way to play Grand Theft Auto with other people.</p>
   <h2>Can you play with a friend at all?</h2>

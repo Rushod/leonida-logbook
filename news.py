@@ -8,6 +8,60 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-circana-40-percent-console-play-time",
+        date="2026-12-01",
+        title="GTA 6 took over 40% of all console play time in its launch week, Circana says",
+        desc="Circana's data for the week ending November 21 shows GTA VI took more than 40% of all play time on PS5 in the US and Xbox Series worldwide. No other game passed 7%, and big launches usually top out around 20%.",
+        fig=art.playtime_share,
+        body="""
+  <p>We already knew GTA VI <a href="/news/gta-6-official-sales-3-79-billion-day-one/">sold $3.79 billion on day one</a>. Now there's data on how much people are actually playing it, and it's lopsided. Mat Piscatella, the games analyst at market research firm Circana, posted the numbers on Bluesky on November 30, and Kotaku reported them.</p>
+  <h2>The numbers</h2>
+  <ul>
+    <li><b>Over 40% of all play time.</b> In the week ending November 21, GTA VI took more than 40% of all the hours played on PS5 in the US and on Xbox Series consoles worldwide.</li>
+    <li><b>No other game passed 7%</b> across the two platforms that week.</li>
+    <li><b>More than half of all players.</b> 58% of PS5 users and 53% of Xbox Series users who played anything that week played GTA VI.</li>
+    <li><b>Number one on both consoles,</b> ahead of Fortnite, Call of Duty, Roblox and NBA 2K27.</li>
+  </ul>
+  <h2>Why it's unusual</h2>
+  <p>Piscatella's comparison: NBA 2K27 reached about 20% of play time in its own release week, and he says the very biggest launches usually top out around there. GTA VI roughly doubled that. It also did it in a chart that is normally owned by multiplayer games that people play every week for years. As Kotaku points out, every other game in the top 10 on both consoles is a multiplayer game.</p>
+  <h2>What the data doesn't cover</h2>
+  <ul>
+    <li><b>Only three days.</b> The game came out on November 19, so the week ending November 21 is its first three days on sale.</li>
+    <li><b>Different regions.</b> The PS5 figure is for the US only. The Xbox figure is worldwide.</li>
+    <li><b>Play time, not sales.</b> Circana hasn't published a new sales figure, and Take-Two hasn't updated its official one. The 53 million week-one figure you may have seen is still an analyst estimate.</li>
+  </ul>
+  <p>More launch numbers: <a href="/news/gta-6-biggest-playstation-launch-39-million-players/">Sony's 39 million PS5 players</a> and <a href="/news/gta-6-uk-launch-week-retail-142-million/">UK launch-week retail</a>.</p>""",
+        sources=[("Kotaku: GTA 6 Is Dominating Console Game Time In A Way Nothing Else Ever Has", "https://kotaku.com/gta6-grand-theft-auto-vi-ps5-xbox-charts-console-games-rockstar-2001001915")],
+    ),
+    dict(
+        slug="gta-6-sideways-expansion-schreier-no-eight-year-wait",
+        date="2026-12-01",
+        title="Rockstar told Bloomberg's Jason Schreier it won't take another eight years, and GTA 6 will grow 'sideways'",
+        desc="Jason Schreier says Rockstar plans what it calls sideways expansion for GTA VI: more content, faster, built on the same engine and tools. Nothing is announced yet, and an online mode is still only expected next year.",
+        fig=art.sideways,
+        body="""
+  <p>GTA VI was about eight years in production. Will the next thing from Rockstar take that long too? According to Bloomberg reporter Jason Schreier, Rockstar's answer was "absolutely not". He said so on the Pablo Torre Finds Out podcast, released November 28, and Kotaku, TweakTown and Make Tech Easier have reported his comments.</p>
+  <h2>What Schreier said</h2>
+  <ul>
+    <li><b>No more eight-year waits.</b> Schreier says Rockstar told him so directly. Rockstar pointed to its own history: Vice City came out less than a year after GTA III.</li>
+    <li><b>"Sideways expansion".</b> Schreier says that is Rockstar's own term for its plan, and he describes it as more stuff, faster. He says he wouldn't be surprised to see a lot added to GTA VI.</li>
+    <li><b>An online mode, probably next year.</b> Schreier's guess is that an online component comes at some point in 2027, but says nobody knows exactly when, and how it will run alongside the story game is still undecided.</li>
+  </ul>
+  <h2>What Rockstar has said on the record</h2>
+  <p>Rockstar's Phil Hooker, who Kotaku calls co-head of development, told Bloomberg in its October making-of feature that the engine, tools and team built for GTA VI will let the studio do things more quickly, and that it can now go more sideways than upwards. Kotaku also points to Rockstar VP of design Stephen Donkin saying before launch that some parts of the map are held back for possible future use.</p>
+  <h2>What isn't confirmed</h2>
+  <ul>
+    <li>Nobody has defined what "sideways expansion" means: story DLC, new areas, online content or all of them.</li>
+    <li>Rockstar hasn't announced any expansion, DLC, online mode date, PC version or next game.</li>
+    <li>History is a warning: Schreier notes GTA V's planned single-player expansions were cancelled once GTA Online took off, and Red Dead Redemption 2 never got story DLC either.</li>
+  </ul>
+  <p>For what is confirmed about multiplayer, see <a href="/online/">does GTA 6 have online?</a>, and for PC, <a href="/pc-release/">is GTA 6 coming to PC?</a></p>""",
+        sources=[("Kotaku: GTA 6 Is Built To Expand In Ways That Go Beyond GTA Online", "https://kotaku.com/grand-theft-auto-6-is-likely-to-only-get-bigger-in-the-future-2001001934"),
+                 ("TweakTown: Rockstar plans 'sideways expansion' for GTA 6 to deliver 'more stuff faster'", "https://www.tweaktown.com/news/114964/rockstar-plans-sideways-expansion-for-gta-6-to-deliver-more-stuff-faster/index.html"),
+                 ("Make Tech Easier: Jason Schreier says Rockstar ruled out another eight-year wait after GTA 6", "https://maketecheasier.com/rockstar-schreier-no-eight-year-wait-vice-city/"),
+                 ("Bloomberg: Inside the Making of Grand Theft Auto 6", "https://www.bloomberg.com/features/2026-grand-theft-auto-6-making-of/")],
+    ),
+    dict(
         slug="gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives",
         date="2026-11-30",
         title="What GTA 6's second patch killed: the first-person glitch and the Xbox frame rate trick are gone, the stash bag glitch isn't",

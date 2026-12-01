@@ -650,3 +650,31 @@ def turtle_drain():
     b += t(630, 230, "AFTER 10PM", 20, SUN, font=L) + t(630, 262, "SCAN THE", 20, MUTED, font=L) + t(630, 288, "GREEN OOZE", 20, MUTED, font=L)
     b += t(400, 384, "EAST LUMMOX COUNTY, SOUTH OF LAKE TALLALOKO", 19, MUTED, font=L)
     return fig(b, "Original illustration of GTA VI's storm drain easter egg: four turtles and pizza boxes by a sewer opening with green water, best seen after 10pm, in East Lummox County south of Lake Tallaloko")
+
+
+def playtime_share():
+    b = t(400, 62, "SHARE OF ALL CONSOLE PLAY TIME", 34)
+    rows = [("GTA VI", 40, "40%+", "url(#aBar)"), ("NBA 2K27*", 20, "~20%", "#6b4fa0"), ("ANY OTHER", 7, "UNDER 7%", "#6b4fa0")]
+    for i, (name, val, txt, fill) in enumerate(rows):
+        y = 104 + i * 80
+        b += t(40, y + 38, name, 28, anchor="start")
+        w = val * 11
+        b += f'<rect x="230" y="{y}" width="{w}" height="52" rx="10" fill="{fill}"/>'
+        b += t(230 + w + 14, y + 37, txt, 28, SUN, anchor="start")
+    b += t(400, 352, "CIRCANA, WEEK TO NOV 21: PS5 US, XBOX SERIES WORLDWIDE", 19, MUTED, font=L)
+    b += t(400, 380, "* NBA 2K27 IN ITS OWN LAUNCH WEEK", 19, MUTED, font=L)
+    return fig(b, "Bar chart from Circana data: GTA VI took over 40% of all play time on PS5 in the US and Xbox Series worldwide in the week ending November 21, 2026; NBA 2K27 reached about 20% in its launch week; no other title passed 7% that week")
+
+
+def sideways():
+    b = t(400, 62, "UP OR SIDEWAYS?", 34)
+    b += panel(60, 96, 300, 250) + panel(440, 96, 300, 250, dashed=True)
+    b += t(210, 140, "GTA V → GTA VI", 24, SUN, font=L)
+    b += f'<text x="210" y="250" font-family="{D}" font-size="88" fill="url(#aNum)" text-anchor="middle">~8</text>'
+    b += t(210, 300, "YEARS TO MAKE", 22, MUTED, font=L)
+    b += t(590, 140, "WHAT'S NEXT", 24, SUN, font=L)
+    b += f'<path d="M500 210 L660 210 m-18 -16 l18 16 l-18 16" stroke="{PINK}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += t(590, 280, "“MORE STUFF,", 24, INK, font=L) + t(590, 308, "FASTER”", 24, INK, font=L)
+    b += t(590, 334, "NOTHING ANNOUNCED", 18, MUTED, font=L)
+    b += t(400, 384, "AS REPORTED BY BLOOMBERG'S JASON SCHREIER", 19, MUTED, font=L)
+    return fig(b, "GTA VI took about eight years to make; Bloomberg's Jason Schreier says Rockstar told him its plan now is sideways expansion, more stuff faster, though nothing has been announced")
