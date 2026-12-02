@@ -8,6 +8,53 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-pc-commercial-release-take-two-github-takedowns",
+        date="2026-12-03",
+        title="Take-Two's takedowns of unofficial GTA 6 PC ports mention a 'commercial release', but there's still no PC date",
+        desc="Take-Two filed 11 DMCA notices on GitHub on December 1, covering more than 7,855 repositories that tried to build an unofficial PC version of GTA VI. The notices refer to Take-Two's own commercial release. No official PC version or date has been announced.",
+        fig=art.pc_takedown,
+        body="""
+  <p>GTA VI is still a PS5 and Xbox Series X|S game, and Rockstar hasn't announced a PC version. But a batch of legal notices from Take-Two is the closest thing to an official hint so far.</p>
+  <h2>What happened</h2>
+  <ul>
+    <li><b>11 DMCA notices, filed December 1.</b> They're logged in GitHub's public repository of takedown requests. GamesRadar and Joking Joystick both report that ten target projects trying to port GTA VI to PC, and one targets a fan remake of one of the games you can play on Jason's in-game JoySystem console.</li>
+    <li><b>More than 7,855 repositories.</b> That count includes the original projects and all their forks.</li>
+    <li><b>What Take-Two says they were doing.</b> According to the notices, people had been sharing console builds of the game since about November 20 and using GitHub to turn them into an unofficial PC version.</li>
+  </ul>
+  <h2>The phrase everyone noticed</h2>
+  <p>Take-Two's notices say these projects were making a working PC build "prior to Take-Two's commercial release". GamesRadar calls it the first official acknowledgement that a GTA VI PC release is planned.</p>
+  <h2>What it doesn't tell you</h2>
+  <ul>
+    <li><b>No date or window.</b> The notices don't say when a PC version will come out, and neither Rockstar nor Take-Two has announced one.</li>
+    <li><b>It isn't an announcement.</b> It's wording in a legal document, not a Rockstar reveal. A PC version is very likely, as it was for GTA V and Red Dead Redemption 2, but reports that name a month are still guesses.</li>
+    <li><b>Some projects are still up.</b> GamesRadar notes that many unofficial port projects remain online. Leonida Logbook doesn't link to or use leaked builds, and downloading them carries obvious malware and account risks.</li>
+  </ul>
+  <p>For how long past Rockstar games took to reach PC, and whether to wait, see our <a href="/pc-release/">PC release page</a>.</p>""",
+        sources=[("GamesRadar+: GTA 6 PC \"commercial release\" mentioned by Take-Two as it justifies taking down over 7,000 unofficial projects", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/"),
+                 ("Joking Joystick: Take-Two's GTA 6 GitHub takedowns reference a future commercial release for PC", "https://jokingjoystick.com/news/gta-vi/take-two-s-gta-6-github-takedowns-reference-a-future-commercial-release-for-pc/")],
+    ),
+    dict(
+        slug="gta-6-no-graphics-downgrade-digital-foundry-weather",
+        date="2026-12-03",
+        title="Digital Foundry tested the GTA 6 'downgrade' claims: the patch didn't change the graphics, the weather did",
+        desc="After GTA VI's first patch, a viral Reddit thread claimed the game looked worse. Digital Foundry compared launch and patched versions and found shadows, lighting, textures, crowds and frame rate unchanged. The likely culprit is the weather fix.",
+        fig=art.downgrade_test,
+        body="""
+  <p>A few days after launch, a popular Reddit thread claimed Rockstar had quietly made GTA VI look worse with its first patch: blurrier textures, more pop-in, worse lighting and shadows, softer hair, and fewer cars and people. Digital Foundry took the claim seriously enough to test it in its December 1 DF Direct, and the answer is no.</p>
+  <h2>What Digital Foundry found</h2>
+  <ul>
+    <li><b>No difference from the patch.</b> Comparing launch captures with the patched game, Digital Foundry found no change in shadows, ray-traced global illumination, image quality, textures or crowd density, Push Square reports.</li>
+    <li><b>Performance is the same too.</b> Frame rates matched between versions. The game still runs at 30 fps on every console (see our <a href="/frame-rate/">frame rate page</a>).</li>
+    <li><b>Missions settle it.</b> Some missions lock the weather and time of day. In those, launch and patched footage looked the same, which rules out chance.</li>
+  </ul>
+  <h2>So why did people see a difference?</h2>
+  <p>The weather. At launch the weather often got stuck, so many players spent their first days in long stretches of clear sunshine. The <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">first patch</a> lists a fix for exactly that. With the weather changing normally again, cloudy skies soften shadows, flatten colours and change the lighting, and that looks like a downgrade in side-by-side screenshots. Push Square adds that reloading a save can also change the weather, so quick before-and-after comparisons are unreliable.</p>
+  <p>Digital Foundry's verdict, in its words: "the core visuals of GTA 6 remain unchanged". This isn't a Rockstar statement, but it's the most thorough test anyone has published. If you want the sunny look back, wait it out: Leonida's weather changes on its own.</p>""",
+        sources=[("Push Square: GTA 6 Graphics 'Downgrade' Put to the Test After Patch", "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch"),
+                 ("Digital Foundry: Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test", "https://www.digitalfoundry.net/news/2026/12/did-rockstar-downgrade-gta-6s-visuals-we-put-the-game-to-the-test"),
+                 ("GTA6Track: GTA 6 Downgrade Debunked: Digital Foundry Blames Weather", "https://www.gta6track.com/news/gta-6-no-graphics-downgrade-digital-foundry-weather")],
+    ),
+    dict(
         slug="gta-6-leonidan-supremacy-mystery-evergreen-cabin",
         date="2026-12-02",
         title="GTA 6's four horses mystery: how the Monument of Leonidan Supremacy leads to a hidden ritual room",

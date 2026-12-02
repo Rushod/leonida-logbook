@@ -18,10 +18,11 @@ def page(path, eyebrow, h1, lede, figure, body):
 
 
 PC = page("/pc-release/", "Platforms", "Is GTA 6 coming to PC?",
-          "Not at launch. GTA VI releases on November 19, 2026 for PS5 and Xbox Series X|S only, and no PC version or PC date has been announced.",
+          "Not yet. GTA VI came out on November 19, 2026 for PS5 and Xbox Series X|S only. No PC version or date has been announced, though Take-Two's December 1 takedown notices refer to a future \"commercial release\".",
           art.pc_gap(), """
   <h2>What Take-Two has said</h2>
   <p>In a May 2026 interview with Bloomberg, Take-Two chief executive Strauss Zelnick explained the console-first plan by saying Rockstar is judged on serving its core audience first. He did not give a PC date.</p>
+  <p><b>Update, December 3:</b> Take-Two's December 1 takedown notices against unofficial PC port projects on GitHub say those projects were building a PC version "prior to Take-Two's commercial release". It's the closest thing to an official hint that a PC version is planned, but it gives no date or window, and nothing has been announced. <a href="/news/gta-6-pc-commercial-release-take-two-github-takedowns/">Our story</a>.</p>
   <h2>What past Rockstar games did</h2>
   <ul>
     <li><b>GTA V</b> reached PC 19 months after its first console release.</li>
@@ -73,6 +74,8 @@ FPS = page("/frame-rate/", "Performance", "Is GTA 6 30 or 60 fps?",
   <p>A world this dense leans on the processor, and the PS5 Pro has the same CPU as the standard PS5, so its stronger graphics chip does not lift that limit. Digital Foundry's John Linneman doubts 60 fps is possible in a game of this scope on current consoles.</p>
   <h2>What about the Xbox "60 fps glitch"?</h2>
   <p>A Quick Resume trick on Xbox Series X|S removes the 30 fps cap, but Digital Foundry's test found it averages only about 36 fps on Series X, reaches 60 only in very light scenes like flying with mostly sky in view, and makes the whole game run faster because game speed is tied to frame rate. It's an unintended glitch, not a mode. Update 01.003.000 (November 30) fixes "an incorrect frame rate after resuming" on Xbox Series X|S, and Kotaku reports this has seemingly removed the trick (<a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">details</a>). Digital Foundry hasn't retested it yet. Details: <a href="/news/gta-6-xbox-60fps-glitch-digital-foundry-tested/">our story on the test</a>.</p>
+  <h2>Did a patch downgrade the graphics?</h2>
+  <p>No. Digital Foundry compared launch and patched versions on December 1 and found shadows, ray-traced lighting, textures, crowds and frame rate unchanged. What people noticed was the weather: the first patch unstuck it, so skies are cloudier more often than in launch week. <a href="/news/gta-6-no-graphics-downgrade-digital-foundry-weather/">Our story</a>.</p>
   <h2>Could a 40 or 60 fps mode come later?</h2>
   <p>Nothing has been announced. Any site that promises a patch date is guessing: a widely shared claim of a November 25 performance patch turned out to have no Rockstar source, and no patch came. The November 30 update, 01.003.000, didn't add one either.</p>
   <h2>Get the smoothest picture you can</h2>

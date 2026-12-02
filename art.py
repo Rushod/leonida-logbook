@@ -728,3 +728,38 @@ def holiday_ad():
     b += t(615, 262, "NOT AT LAUNCH", 20, MUTED, font=L) + t(615, 292, "NOT IN PATCH NOTES", 20, MUTED, font=L)
     b += t(400, 384, "CHRISTMAS CONTENT: UNCONFIRMED", 19, MUTED, font=L)
     return fig(b, "Original illustration of a radio tuned to WKTT next to a card reading Uncle Jack's Liquor Thanksgiving ad: not heard at launch and not in any patch notes. Christmas content is unconfirmed")
+
+
+def downgrade_test():
+    b = t(400, 62, "DID THE PATCH DOWNGRADE IT?", 34)
+    b += panel(40, 92, 470, 262)
+    b += t(185, 128, "LAUNCH VS PATCHED", 22, MUTED, font=L) + t(430, 128, "RESULT", 22, MUTED, font=L)
+    rows = ["SHADOWS", "RAY-TRACED LIGHTING", "TEXTURES", "CROWDS + TRAFFIC", "FRAME RATE"]
+    for i, name in enumerate(rows):
+        y = 168 + i * 38
+        b += t(70, y, name, 22, INK, anchor="start", font=L)
+        b += t(430, y, "SAME", 22, GOOD, font=L)
+    b += panel(530, 92, 230, 262, dashed=True)
+    b += t(645, 140, "WHAT DID", 24, MUTED, font=L) + t(645, 168, "CHANGE", 24, MUTED, font=L)
+    b += f'<circle cx="618" cy="222" r="22" fill="{SUN}"/>'
+    b += f'<path d="M600 262 h76 a20 20 0 0 0 0 -40 a28 28 0 0 0 -52 -6 a18 18 0 0 0 -24 46 z" fill="{MUTED}" fill-opacity=".85"/>'
+    b += t(645, 318, "THE WEATHER", 30, SUN)
+    b += t(400, 386, "DIGITAL FOUNDRY TESTS, DECEMBER 1, 2026", 19, MUTED, font=L)
+    return fig(b, "Digital Foundry compared GTA VI at launch with the patched game: shadows, ray-traced lighting, textures, crowds and traffic, and frame rate were all the same. The difference people noticed was the weather, which the first patch unstuck")
+
+
+def pc_takedown():
+    b = t(400, 62, "TAKE-TWO VS UNOFFICIAL PC PORTS", 32)
+    stats = [("11", "DMCA NOTICES", "DECEMBER 1"), ("7,855+", "GITHUB REPOS", "INCLUDING FORKS")]
+    for i, (num, head, sub) in enumerate(stats):
+        x = 40 + i * 250
+        b += panel(x, 96, 230, 220)
+        b += f'<text x="{x + 115}" y="196" font-family="{D}" font-size="{72 if len(num) < 4 else 58}" fill="url(#aNum)" text-anchor="middle">{num}</text>'
+        b += t(x + 115, 244, head, 24, INK, font=L) + t(x + 115, 278, sub, 20, MUTED, font=L)
+    b += panel(540, 96, 220, 220, dashed=True)
+    b += t(650, 150, "OFFICIAL PC", 24, INK, font=L) + t(650, 180, "VERSION", 24, INK, font=L)
+    b += t(650, 236, "NO DATE", 34, SUN)
+    b += t(650, 278, "NOT ANNOUNCED", 20, MUTED, font=L)
+    b += t(400, 360, "NOTICES MENTION A “COMMERCIAL RELEASE”", 24, SUN, font=L)
+    b += t(400, 390, "STILL PS5 AND XBOX SERIES X|S ONLY", 19, MUTED, font=L)
+    return fig(b, "Take-Two filed 11 DMCA notices on GitHub on December 1, 2026, covering more than 7,855 repositories including forks, aimed at unofficial GTA VI PC ports. The notices mention a commercial release, but no official PC version or date has been announced")
