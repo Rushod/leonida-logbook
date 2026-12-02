@@ -8,6 +8,56 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-leonidan-supremacy-mystery-evergreen-cabin",
+        date="2026-12-02",
+        title="GTA 6's four horses mystery: how the Monument of Leonidan Supremacy leads to a hidden ritual room",
+        desc="A horse monument in Manifest Canyon, three matching symbols elsewhere in Leonida and two emails add up to a four-digit code. It opens a locked room at Evergreen Cabin with a unique knife and jewellery inside. How it works, with the answer hidden.",
+        fig=art.horse_mystery,
+        body="""
+  <p>GTA VI's <a href="/news/gta-6-secret-vice-city-portal-easter-egg/">Vice City portal</a> now has company. Players have cracked a second multi-step mystery, and this one ends with a reward you can keep. RockstarINTEL reports it started with a Reddit post by u/akspree, and community creator xGarbett spent a day tracking down the clues. VGC has since published a full walkthrough.</p>
+  <h2>The monument</h2>
+  <p>In Manifest Canyon stands the <b>Monument of Leonidan Supremacy</b>: four horse statues around a pillar topped with a globe, each horse marked with a different symbol. Its plaque dates it to 1982 and, in typical Rockstar style, says the horses stand for parts of Leonidan culture: wildlife, corruption, humanity and yeyo. Fans have nicknamed the puzzle the four horses or four horsemen mystery.</p>
+  <h2>How the puzzle works</h2>
+  <ol>
+    <li><b>Finish Chapter 2.</b> Both outlets say the final room won't open before that.</li>
+    <li><b>Photograph two emails</b> with your phone's camera. Reading them on screen isn't enough, VGC stresses. One is from Zanda Burg, on a computer in an underwater BURG research facility west of Mile Zero Air Station (look for a yellow buoy; you'll need scuba gear). The other is from Marcus Fielding, on the back-office computer at Poppers Convenience in Watson Bay, through the Employees Only door. Fielding's email has a table that turns the symbols into numbers.</li>
+    <li><b>Find the four symbols.</b> Besides the monument, matching symbols sit at the Blanco Memorial, the Big Entrance on Dalton Island and the bell at the Tallaloko Amphitheater. Each one gives you a digit.</li>
+    <li><b>Go to Evergreen Cabin</b> on the west side of Lake Tallaloko in East Lummox County, inside the gated Tallaloko Lakeside Resort. Go at night: guards call the police if they see you. Go in through the unlocked door, take the wooden stairs up and enter the code on the keypad.</li>
+  </ol>
+  <details class="spoiler"><summary>Show the code (solves the puzzle for you)</summary>
+  <p>The code is <b>7304</b>: Blanco Memorial 7, Big Entrance 3, Tallaloko Amphitheater bell 0, the monument 4. VGC says you don't need to visit the symbols if you already know it, though you still need the emails photographed and Chapter 2 done.</p>
+  </details>
+  <h2>What's in the room</h2>
+  <p>A summoning circle, candles and a projector playing strange images. You can take the <b>Tallaloko Knife</b>, a unique melee weapon, and a lockbox of jewellery. VGC puts the jewellery at over $60,000 in one place and over $62,000 in another, so expect roughly that, then sell it at a <a href="/fences/">fence</a>.</p>
+  <h2>Is that the end of it?</h2>
+  <p>Probably not. RockstarINTEL says nobody has explained what the symbols, the projector images or the ritual room actually mean, and players are comparing it to GTA V's Mount Chiliad mystery, which kept people digging for years. Rockstar hasn't commented. If you'd rather work it out yourself, Rockstar's own <a href="/news/gta-6-rockstar-developer-notes-play-without-guides/">developer notes</a> asked players to do just that. For more side content, see our <a href="/activities/">activities guide</a>.</p>""",
+        sources=[("RockstarINTEL: GTA VI Players Discover a Hidden Mystery Across Leonida, How To Access New Locations", "https://rockstarintel.com/gta-vi-players-discover-a-hidden-mystery-across-leonida-how-to-access-hidden-locations/"),
+                 ("VGC: How to open the Evergreen Cabin and get the Tallaloko Knife in GTA 6", "https://www.videogameschronicle.com/guide/how-to-open-the-evergreen-cabin-and-get-the-tallaloko-knife-in-gta-6/"),
+                 ("xGarbett on X: The Leonidan Supremacy Mystery / Four Horses Mystery", "https://x.com/xGarbett/status/2125770721347482054")],
+    ),
+    dict(
+        slug="gta-6-thanksgiving-radio-ad-holiday-content",
+        date="2026-12-02",
+        title="A Thanksgiving radio ad turned up in GTA 6 a week after launch, and players think Christmas is next",
+        desc="Players started hearing a Thanksgiving ad for Uncle Jack's Liquor on WKTT around the holiday. It wasn't there at launch and no patch notes mention it. Whether GTA VI has date-based holiday content is still unconfirmed.",
+        fig=art.holiday_ad,
+        body="""
+  <p>Leonida had nothing to say about Thanksgiving when GTA VI came out on November 19. No shop signs, no TV, no radio. Then, around the holiday itself, players started hearing something new on <b>WKTT</b>: a Thanksgiving ad for <b>Uncle Jack's Liquor</b>, a liquor chain in the game, with a family thanking the store for covering their holiday shopping.</p>
+  <h2>What's confirmed</h2>
+  <ul>
+    <li><b>The ad exists.</b> Game Informer spotted it and shared a clip, and RockstarINTEL followed up.</li>
+    <li><b>It wasn't heard at launch.</b> Game Informer's Imran Khan says none of its writers heard it before Thanksgiving, and other players online report the same, give or take a day or two. RockstarINTEL says it wasn't documented during launch week.</li>
+    <li><b>No patch notes mention it.</b> Neither <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">01.002.002</a> nor <a href="/news/gta-6-update-01-003-000-patch-notes/">01.003.000</a> lists anything like it.</li>
+  </ul>
+  <h2>What isn't</h2>
+  <p>How it got there. Game Informer suggests two options: the game checks the real-world date and switches on seasonal content, or Rockstar can turn on content in the background without a patch. Rockstar hasn't said which, and RockstarINTEL points out there's no PC version yet to dig through, so it's hard to know in advance what else is waiting.</p>
+  <h2>Will there be Christmas content?</h2>
+  <p>It's a fair guess, not a promise. GTA Online has had snow and festive events for years, so players hope for something similar in Leonida: snow, lights, more seasonal ads or NPCs talking about the holidays. RockstarINTEL also notes that the Christmas lights already on some houses aren't new, so don't take those as a sign. We'll report it if anything shows up in December.</p>
+  <p>For the stations themselves, see our <a href="/radio-stations/">radio stations guide</a>.</p>""",
+        sources=[("Game Informer: Satirical Holiday Ads Suddenly Appearing in Grand Theft Auto VI", "https://gameinformer.com/2026/12/01/satirical-holiday-ads-suddenly-appearing-in-grand-theft-auto-vi"),
+                 ("RockstarINTEL: New GTA VI Radio Discovery Could Hint At Christmas Content Coming", "https://rockstarintel.com/new-gta-vi-radio-discovery-could-hint-at-christmas-content-coming/")],
+    ),
+    dict(
         slug="gta-6-the-album-number-one-billboard-200",
         date="2026-12-02",
         title="GTA 6: The Album is the first game soundtrack to hit No. 1 on the Billboard 200",
@@ -103,6 +153,7 @@ POSTS = [
   <h2>The first-person camera glitch: gone</h2>
   <p>GTA VI has no first-person mode, but players found a way to get one: <a href="/news/gta-6-easter-eggs-fast-furious-dexter/">tap the camera button while putting the phone away</a> and the view stayed in first person until you reloaded a save. The patch notes include a fix for the player being stuck in first person after using the phone, and Kotaku and Dexerto report that the trick no longer works. Kotaku's headline sums up how some players took it: they asked why Rockstar would do that.</p>
   <p>Dexerto notes that Rockstar hasn't said anything about adding a proper first-person option. GTA V only got one in its later re-release, so it's possible, but there's no announcement.</p>
+  <p class="note"><b>Update, December 2:</b> players found a new way in within a day. Kotaku, citing IGN, reports this method: own two registered cars with one parked in your garage, drive the other one to the garage, walk in and get into the parked car, then take out your phone and drive out onto the street. The game briefly swaps the cars and the camera stays in first person, even after you get out. It takes more steps than the old trick and has visual glitches, and Kotaku expects Rockstar to patch it too. Make a separate save before you try it, in case you have trouble getting back to the normal camera.</p>
   <h2>The Xbox uncapped frame rate trick: reported gone</h2>
   <p>The notes fix "incorrect framerate" on Xbox Series X|S after resuming the game. Kotaku reports this has seemingly removed the Xbox bug that lifted the 30 fps cap, the <a href="/news/gta-6-xbox-60fps-glitch-digital-foundry-tested/">Quick Resume trick Digital Foundry tested</a> at about 36 fps on average. Kotaku doesn't say it ran its own test, and Digital Foundry hasn't revisited it yet, so treat this as very likely rather than proven. It was never a real 60 fps mode: it also sped up the whole game. See <a href="/frame-rate/">our frame rate page</a>.</p>
   <h2>The stash bag duplication glitch: still works</h2>
@@ -110,12 +161,13 @@ POSTS = [
   <p>That's one writer's test, and GamesRadar doesn't say which console it used. Rockstar hasn't commented on the glitch, and it could still be closed in a later update, so make a manual save before you try it.</p>
   <h2>In short</h2>
   <ul>
-    <li><b>Wanted first person?</b> Not anymore, unless Rockstar adds a real option.</li>
+    <li><b>Wanted first person?</b> The phone trick is gone, but a new garage glitch works for now (see the December 2 update above).</li>
     <li><b>On Xbox?</b> Expect a locked 30 fps again after updating.</li>
     <li><b>Need money?</b> The stash bag trick was still working on 01.003.000 as of November 30.</li>
   </ul>""",
         sources=[("Kotaku: Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug", "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904"),
                  ("Dexerto: GTA 6 players demand first-person mode after Rockstar patches out glitch to access it", "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/"),
+                 ("Kotaku: Worry Not GTA 6 First-Person Fans, People Have Immediately Found A New Glitch", "https://kotaku.com/grand-theft-auto-vi-gta6-first-person-exploit-mode-bug-patch-2001002056"),
                  ("GamesRadar+: GTA 6's latest money-making scheme survived the patch", "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-latest-money-making-scheme-survived-the-patch-and-im-usd1-million-richer-as-a-result/"),
                  ("Kotaku: GTA 6's Second Patch Is A Colossal Collection Of Vital Fixes", "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865")],
     ),
@@ -796,7 +848,7 @@ POSTS = [
     <p>GamesRadar's writer compares some later missions to the heist and siege set pieces of Heat and Die Hard. That's the writer's own comparison, not something Rockstar has said.</p>
   </details>
   <h2>A first-person camera, by accident</h2>
-  <p>GTA VI has no first-person mode. GamesRadar reports a glitch that gives you one anyway: press the camera view button repeatedly while putting the phone away. It works better than you'd expect, with some visual glitches, but the only way back to the normal camera is to reload a save. <i>Update, November 30:</i> update 01.003.000 removed this glitch (<a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">details</a>). GamesRadar also points out that GTA V only got its first-person mode in a later re-release, so a proper one could come later. Rockstar hasn't announced one.</p>
+  <p>GTA VI has no first-person mode. GamesRadar reports a glitch that gives you one anyway: press the camera view button repeatedly while putting the phone away. It works better than you'd expect, with some visual glitches, but the only way back to the normal camera is to reload a save. <i>Update, November 30:</i> update 01.003.000 removed this glitch (<a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">details</a>). <i>Update, December 2:</i> players have already found a new garage method (<a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">how it works</a>). GamesRadar also points out that GTA V only got its first-person mode in a later re-release, so a proper one could come later. Rockstar hasn't announced one.</p>
   <h2>Found one?</h2>
   <p>We'll add easter eggs to <a href="/map/">our map</a> once their locations are confirmed by more than one source. For now, the Eclipse garage is the only find with a location backed up by more than one outlet.</p>""",
         sources=[("GamesRadar+: GTA 6 is a movie and TV goldmine, from Fast and Furious cars to Dexter's apartment", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-movie-and-tv-goldmine-as-players-discover-everything-from-fast-and-furious-cars-to-dexters-apartment/"),

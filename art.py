@@ -695,3 +695,36 @@ def album_no1():
     b += t(560, 336, "165,000 UNITS IN ALL", 24, INK, font=L)
     b += t(400, 384, "PREVIOUS BEST FOR A GAME SOUNDTRACK: NO. 26", 19, MUTED, font=L)
     return fig(b, "Grand Theft Auto VI: The Album debuted at number 1 on the Billboard 200 chart dated December 5, 2026, with 165,000 US units: 85,000 in album sales, 78,000 from streams and 2,000 from track sales. The best a game soundtrack had managed before was number 26")
+
+
+def horse_mystery():
+    b = t(400, 62, "THE FOUR HORSES MYSTERY", 34)
+    steps = [("1", "MONUMENT", ("MANIFEST", "CANYON")), ("2", "3 SYMBOLS", ("ACROSS", "LEONIDA")), ("3", "2 EMAILS", ("PHOTO", "BOTH")), ("4", "THE CABIN", ("LAKE", "TALLALOKO"))]
+    for i, (n, head, sub) in enumerate(steps):
+        x = 40 + i * 185
+        b += panel(x, 96, 165, 220)
+        b += f'<text x="{x + 82}" y="186" font-family="{D}" font-size="80" fill="url(#aNum)" text-anchor="middle">{n}</text>'
+        b += t(x + 82, 234, head, 24, INK, font=L) + t(x + 82, 266, sub[0], 21, MUTED, font=L) + t(x + 82, 292, sub[1], 21, MUTED, font=L)
+        if i < 3:
+            b += f'<path d="M{x + 168} 206 l12 0 m-6 -7 l7 7 l-7 7" stroke="{PINK}" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    b += t(400, 352, "REWARD: TALLALOKO KNIFE + ABOUT $60,000 IN JEWELLERY", 22, SUN, font=L)
+    b += t(400, 384, "UNLOCKS AFTER CHAPTER 2", 19, MUTED, font=L)
+    return fig(b, "The four steps of GTA VI's four horses mystery: the Monument of Leonidan Supremacy in Manifest Canyon, three matching symbols across Leonida, two emails to photograph, and a locked room at Evergreen Cabin by Lake Tallaloko. The reward is the Tallaloko Knife and about $60,000 in jewellery, after Chapter 2")
+
+
+def holiday_ad():
+    b = t(400, 62, "NEW ON THE RADIO", 34)
+    b += panel(60, 96, 400, 250)
+    # radio body
+    b += f'<rect x="100" y="140" width="320" height="170" rx="22" fill="#2a1250" stroke="{SUN}" stroke-width="4"/>'
+    b += f'<circle cx="185" cy="225" r="52" fill="none" stroke="{PINK}" stroke-width="6"/><circle cx="185" cy="225" r="16" fill="{PINK}"/>'
+    b += f'<rect x="262" y="172" width="130" height="44" rx="8" fill="{BG}"/>' + t(327, 204, "WKTT", 26, GOOD)
+    for k in range(4):
+        b += f'<rect x="262" y="{236 + k * 14}" width="130" height="6" rx="3" fill="#ffffff" fill-opacity=".25"/>'
+    b += f'<path d="M150 140 L230 104" stroke="{MUTED}" stroke-width="4" stroke-linecap="round"/>'
+    b += panel(490, 96, 250, 250, dashed=True)
+    b += t(615, 140, "UNCLE JACK'S", 26, SUN, font=L) + t(615, 170, "LIQUOR", 26, SUN, font=L)
+    b += t(615, 214, "THANKSGIVING AD", 22, INK, font=L)
+    b += t(615, 262, "NOT AT LAUNCH", 20, MUTED, font=L) + t(615, 292, "NOT IN PATCH NOTES", 20, MUTED, font=L)
+    b += t(400, 384, "CHRISTMAS CONTENT: UNCONFIRMED", 19, MUTED, font=L)
+    return fig(b, "Original illustration of a radio tuned to WKTT next to a card reading Uncle Jack's Liquor Thanksgiving ad: not heard at launch and not in any patch notes. Christmas content is unconfirmed")

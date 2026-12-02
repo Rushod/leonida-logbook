@@ -42,6 +42,7 @@ ACTIVITIES = page("/activities/", "Things to do", "GTA 6 activities and mini-gam
     <li><b>The Vice City portal.</b> A hidden puzzle across 12 LPL power substations that ends in a trip to a PS2-style Vice City. See <a href="/news/gta-6-secret-vice-city-portal-easter-egg/">what's known so far</a>.</li>
     <li><b>Stat boost missions.</b> Six hidden side missions, from an alien abduction to a red-lit garage at midnight, permanently raise max health, stamina or Focus. See <a href="/news/gta-6-hidden-stat-boost-missions/">how to start each one</a>.</li>
     <li><b>The Skunk Ape.</b> Leonida's Bigfoot lives in the Mariana County swamps, and a cryptid hunter called Kirk has a three-part night-time side questline to catch it, with a unique tranquilizer rifle as a reward. See <a href="/news/gta-6-bigfoot-skunk-ape-kirk-questline/">how to start it</a>.</li>
+    <li><b>The four horses mystery.</b> Symbols on the Monument of Leonidan Supremacy in Manifest Canyon, three matching landmarks and two emails give a code for a locked room at Evergreen Cabin by Lake Tallaloko, after Chapter 2. Inside: the unique Tallaloko Knife and jewellery worth about $60,000. See <a href="/news/gta-6-leonidan-supremacy-mystery-evergreen-cabin/">how the puzzle works</a>.</li>
     <li><b>Deep Roots Memorial Sanctuary.</b> A quiet memorial wall north of Hamlet, where Rockstar developers have said some plaques honour their own family members. See <a href="/news/gta-6-deep-roots-memorial-developer-tributes/">what we know</a>.</li>
     <li><b>Hidden hats.</b> A secret block in Lummox County drops Mario and Luigi-style caps for Jason and Lucia, and a Port Gellhorn yard sale sells an Arthur Morgan-style cowboy hat. See <a href="/news/gta-6-mario-luigi-caps-arthur-morgan-hat/">where to find them</a>.</li>
     <li><b>A storm drain with four turtles.</b> At night in East Lummox County, south of Lake Tallaloko, four turtles and a rat share pizza beside a drain of green ooze. See <a href="/news/gta-6-ninja-turtles-storm-drain-easter-egg/">where to find it</a>.</li>
@@ -914,6 +915,12 @@ WEAPONS = page("/weapons/", "Database", "GTA 6 weapons list",
   <ul>
     <li>Weapons you drop are not lost. Collect them from any Ammu-Nation locker or your personal vehicle.</li>
     <li>Some branches sell weapons unique to their region.</li>
+  </ul>
+  <h2>Unique weapons from side content</h2>
+  <p>Some weapons aren't sold anywhere. You earn them from side content in the released game:</p>
+  <ul>
+    <li><b>Tranquilizer rifle.</b> Reward from Kirk's Skunk Ape questline. See <a href="/news/gta-6-bigfoot-skunk-ape-kirk-questline/">how to start it</a>.</li>
+    <li><b>Tallaloko Knife.</b> A unique melee weapon in the hidden room at Evergreen Cabin, at the end of the four horses mystery. See <a href="/news/gta-6-leonidan-supremacy-mystery-evergreen-cabin/">how the puzzle works</a>.</li>
   </ul>
   <h2>Aiming and Focus</h2>
   <ul>
