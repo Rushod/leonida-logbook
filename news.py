@@ -8,6 +8,70 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-sensor-tower-55-million-rival-games-players-drop",
+        date="2026-12-03",
+        title="GTA 6 is near $5 billion and halved Call of Duty's PlayStation players, Sensor Tower estimates",
+        desc="Sensor Tower estimates GTA VI had sold about 55 million copies for $4.81 billion by November 30, and that daily players of rival console games fell sharply in its first 11 days. Circana adds that it's the biggest US physical launch since Zelda: Tears of the Kingdom.",
+        fig=art.rivals_drop,
+        body="""
+  <p>The only official sales figure for GTA VI is still Take-Two's <a href="/news/gta-6-official-sales-3-79-billion-day-one/">$3.79 billion on day one</a>. This week two research firms added new numbers: one estimate of total sales, and data on how much other games lost while everyone was in Leonida.</p>
+  <h2>Sensor Tower's new sales estimate</h2>
+  <ul>
+    <li><b>About 55 million copies.</b> That's Sensor Tower's estimate through November 30, as reported by Forbes on December 2.</li>
+    <li><b>About $4.81 billion,</b> including pre-orders.</li>
+    <li><b>27.9 million players a day on PlayStation</b> on average from November 19 to 29, and 7.9 million on Xbox.</li>
+  </ul>
+  <p>These are estimates from store and market data, not figures from Take-Two. The same firm's <a href="/news/gta-6-sales-19-million-estimate/">launch-morning estimate</a> turned out to be well below the official day-one number, so treat them as a rough guide.</p>
+  <h2>What happened to everything else</h2>
+  <p>Sensor Tower compared daily players in GTA VI's first 11 days with the 11 days before it. Push Square and Forbes report these drops:</p>
+  <div class="scroll"><table>
+    <tr><th>Game</th><th>PlayStation</th><th>Xbox</th></tr>
+    <tr><td><b>Cyberpunk 2077</b></td><td>−63%</td><td>−50%</td></tr>
+    <tr><td><b>Battlefield 6</b></td><td>−57%</td><td>not reported</td></tr>
+    <tr><td><b>Ghost of Yōtei</b></td><td>−57%</td><td>PS5 only</td></tr>
+    <tr><td><b>Call of Duty</b></td><td>−56%</td><td>−48%</td></tr>
+    <tr><td><b>Roblox</b></td><td>−26%</td><td>−12%</td></tr>
+    <tr><td><b>All other games</b></td><td>−38%</td><td>−25%</td></tr>
+  </table></div>
+  <p>Shooters were hit hardest as a genre, down 43%. Not everything Rockstar made suffered: Push Square reports that interest in GTA V and Red Dead Redemption 2 went up on Steam, where GTA VI isn't available, and play of the mobile GTA: Vice City nearly doubled.</p>
+  <h2>The biggest US physical launch in three years</h2>
+  <p>GTA VI's boxed copy has no disc, only a download code and a poster. It still sold. Circana's Mat Piscatella says it's already the best-selling physical game of 2026 in the US, and the biggest US physical launch in units and dollars since The Legend of Zelda: Tears of the Kingdom in 2023, GamesRadar reports. No unit numbers were given. GamesRadar also cites The Game Business on Europe: over a million physical copies in France in three days, and the biggest physical launch in the history of Spain's charts.</p>
+  <p>More numbers: <a href="/news/gta-6-circana-40-percent-console-play-time/">40% of all console play time</a>, <a href="/news/gta-6-biggest-playstation-launch-39-million-players/">39 million PS5 players</a> and <a href="/news/gta-6-uk-launch-week-retail-142-million/">UK launch-week retail</a>.</p>""",
+        sources=[("Forbes: 'GTA VI' Approaches $5 Billion In Revenue, New Estimate Says", "https://www.forbes.com/sites/conormurray/2026/12/02/gta-vi-approaches-staggering-5-billion-in-estimated-revenue-has-cratered-rest-of-gaming-ecosystem/"),
+                 ("Push Square: GTA 6 Had a Profound Impact on Other AAA PS5 Games", "https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games"),
+                 ("GamesRadar+: GTA 6 didn't need a disc to be the best-selling physical game of the year", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/")],
+    ),
+    dict(
+        slug="gta-6-scarface-little-friend-leak-jason-lucia-grayson-bat-cave",
+        date="2026-12-03",
+        title="GTA 6's Scarface apartment, the 2022 leak versions of Jason and Lucia, and a real town saved in Grayson",
+        desc="A Scarface-style apartment in Ocean Beach hides the Little Friend W-10 SMG between noon and 2pm, the 2022 leak models of Jason and Lucia turn up to steal your car, and the Lummox County town of Grayson looks like Bat Cave, North Carolina before Hurricane Helene.",
+        fig=art.three_eggs,
+        body="""
+  <p>Two weeks in, players are still finding Rockstar's in-jokes. Here are three of the best from the last few days, none of them story spoilers.</p>
+  <h2>1. The Scarface apartment and the Little Friend</h2>
+  <p>Vice City has always borrowed from Scarface, and GTA VI keeps the habit. Vice and Beebom both walk through it:</p>
+  <ul>
+    <li><b>Where:</b> an apartment block in East Ocean Beach, near the dance clubs and across from Sandy Muscles Gym. Take the stairs under the red awning.</li>
+    <li><b>When:</b> between 12pm and 2pm in-game, as Jason or Lucia.</li>
+    <li><b>What to do:</b> try the first apartment door at the top of the stairs. It's locked. Head back down to the street and a short scene plays out: a man in a yellow shirt is shot and a red car speeds off. Go back up and the door is now open.</li>
+    <li><b>The reward:</b> the <b>Little Friend W-10</b> SMG, lying just inside the door. Vice calls it a Legendary weapon.</li>
+  </ul>
+  <p>Fair warning: the bathroom recreates the film's chainsaw scene, and it's grisly. Beebom adds that going back down the same stairs you came up can stop the scene from starting, so leave by the far staircase and the alley.</p>
+  <h2>2. Jason and Lucia, the 2022 editions</h2>
+  <p>In September 2022, early footage of GTA VI leaked, and Rockstar later confirmed it was real. The characters in that footage look quite different from the final Jason and Lucia, and Rockstar has turned that into a joke. TheGamer and BroBible report that the old 2022 models appear in the game as a scripted roadside encounter: a pair who look like the leaked Jason and Lucia cut you off and try to steal your car. Clips started going round on November 25. It doesn't seem to happen at a fixed place or time, so you may simply run into it.</p>
+  <p>Rockstar hasn't commented. Leonida Logbook doesn't use leaked material, but this one is in the released game.</p>
+  <h2>3. Grayson, and a real town Hurricane Helene hit</h2>
+  <p>Grayson is a small town in Lummox County near Mount Kalaga. Kotaku and WYFF report that its church and general store closely match buildings in Bat Cave, North Carolina, a tiny mountain community badly damaged by Hurricane Helene in 2024. Those two buildings are among the few landmarks there that survived. The name looks like a Batman joke too: Dick Grayson was the first Robin. Rockstar hasn't confirmed the link, but the comparison was striking enough for the local TV station to put the two side by side.</p>
+  <p>More finds: <a href="/news/gta-6-easter-eggs-fast-furious-dexter/">launch-week easter eggs</a>, <a href="/news/gta-6-ninja-turtles-storm-drain-easter-egg/">the turtle storm drain</a> and <a href="/news/gta-6-leonidan-supremacy-mystery-evergreen-cabin/">the four horses mystery</a>. Other unique weapons are on the <a href="/weapons/">weapons page</a>.</p>""",
+        sources=[("Vice: How to Get the Little Friend SMG in GTA 6", "https://www.vice.com/en/article/gta-6-scarface-easter-egg-little-friend-smg/"),
+                 ("Beebom: GTA 6 Scarface Easter Egg Location (and How to Get Little Friend SMG)", "https://beebom.com/gta-6-scarface-easter-egg-little-friend-smg-location/"),
+                 ("TheGamer: GTA 6 Includes Jason And Lucia's Leaked 2022 Models As NPCs", "https://www.thegamer.com/gta-6-leaked-2022-jason-lucia-character-models/"),
+                 ("BroBible: Older Versions Of Jason And Lucia From The 2022 'GTA VI' Leaks Are Roaming The Game", "https://brobible.com/culture/article/leaked-versions-of-jason-lucia-in-grand-theft-auto-6/"),
+                 ("Kotaku: GTA 6 Is An Unexpected Time Capsule For A Real-Life Town That Was Partially Destroyed", "https://kotaku.com/gta-6-acts-as-time-capsule-for-town-partially-destroyed-by-hurricane-helene-2001002634"),
+                 ("WYFF: Bat Cave, North Carolina, featured in GTA VI", "https://www.wyff4.com/article/bat-cave-north-carolina-gta-vi-6/74570672")],
+    ),
+    dict(
         slug="gta-6-pc-commercial-release-take-two-github-takedowns",
         date="2026-12-03",
         title="Take-Two's takedowns of unofficial GTA 6 PC ports mention a 'commercial release', but there's still no PC date",

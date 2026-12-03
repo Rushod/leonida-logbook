@@ -763,3 +763,32 @@ def pc_takedown():
     b += t(400, 360, "NOTICES MENTION A “COMMERCIAL RELEASE”", 24, SUN, font=L)
     b += t(400, 390, "STILL PS5 AND XBOX SERIES X|S ONLY", 19, MUTED, font=L)
     return fig(b, "Take-Two filed 11 DMCA notices on GitHub on December 1, 2026, covering more than 7,855 repositories including forks, aimed at unofficial GTA VI PC ports. The notices mention a commercial release, but no official PC version or date has been announced")
+
+
+def rivals_drop():
+    b = t(400, 58, "DAILY PLAYERS, 11 DAYS AFTER LAUNCH", 32)
+    rows = [("CYBERPUNK 2077", 63), ("BATTLEFIELD 6", 57), ("GHOST OF YŌTEI", 57), ("CALL OF DUTY", 56), ("ROBLOX", 26)]
+    for i, (name, val) in enumerate(rows):
+        y = 92 + i * 50
+        b += t(40, y + 30, name, 24, anchor="start", font=L)
+        w = val * 6
+        fill = "url(#aBar)" if val > 50 else "#6b4fa0"
+        b += f'<rect x="290" y="{y}" width="{w}" height="38" rx="8" fill="{fill}"/>'
+        b += t(290 + w + 12, y + 30, f"−{val}%", 26, SUN, anchor="start")
+    b += t(400, 358, "SENSOR TOWER, PLAYSTATION, NOV 19–29 VS 11 DAYS BEFORE", 19, MUTED, font=L)
+    b += t(400, 386, "GTA VI: ~55M COPIES, ~$4.81B BY NOV 30 (ESTIMATE)", 20, INK, font=L)
+    return fig(b, "Bar chart of Sensor Tower estimates: in the 11 days after GTA VI launched, daily players on PlayStation fell 63% for Cyberpunk 2077, 57% for Battlefield 6 and Ghost of Yotei, 56% for Call of Duty and 26% for Roblox. Sensor Tower estimates GTA VI at about 55 million copies and $4.81 billion by November 30")
+
+
+def three_eggs():
+    b = t(400, 62, "THREE NEW FINDS", 34)
+    cards = [("NOON–2PM", ("OCEAN BEACH", "APARTMENT"), "LITTLE FRIEND"), ("RANDOM", ("ON THE", "ROAD"), "2022 MODELS"), ("LUMMOX", ("COUNTY", "TOWN"), "GRAYSON")]
+    for i, (top, sub, foot) in enumerate(cards):
+        x = 40 + i * 245
+        b += panel(x, 92, 225, 250)
+        b += t(x + 112, 150, top, 30, SUN)
+        b += t(x + 112, 200, sub[0], 24, INK, font=L) + t(x + 112, 230, sub[1], 24, INK, font=L)
+        b += f'<line x1="{x + 40}" y1="262" x2="{x + 185}" y2="262" stroke="{PINK}" stroke-width="3"/>'
+        b += t(x + 112, 306, foot, 24, MUTED, font=L)
+    b += t(400, 384, "A SCARFACE NOD · THE 2022 LEAK MODELS · A REAL TOWN", 19, MUTED, font=L)
+    return fig(b, "Three GTA VI finds: a Scarface-style apartment in Ocean Beach between noon and 2pm with the Little Friend SMG, the 2022 leak versions of Jason and Lucia as a random roadside encounter, and the Lummox County town of Grayson, modelled on Bat Cave, North Carolina")

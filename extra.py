@@ -46,6 +46,7 @@ ACTIVITIES = page("/activities/", "Things to do", "GTA 6 activities and mini-gam
     <li><b>Deep Roots Memorial Sanctuary.</b> A quiet memorial wall north of Hamlet, where Rockstar developers have said some plaques honour their own family members. See <a href="/news/gta-6-deep-roots-memorial-developer-tributes/">what we know</a>.</li>
     <li><b>Hidden hats.</b> A secret block in Lummox County drops Mario and Luigi-style caps for Jason and Lucia, and a Port Gellhorn yard sale sells an Arthur Morgan-style cowboy hat. See <a href="/news/gta-6-mario-luigi-caps-arthur-morgan-hat/">where to find them</a>.</li>
     <li><b>A storm drain with four turtles.</b> At night in East Lummox County, south of Lake Tallaloko, four turtles and a rat share pizza beside a drain of green ooze. See <a href="/news/gta-6-ninja-turtles-storm-drain-easter-egg/">where to find it</a>.</li>
+    <li><b>The Scarface apartment.</b> Between 12pm and 2pm, a locked door in an East Ocean Beach apartment block starts a short scene and opens a room with the Little Friend W-10 SMG. Not for the squeamish. See <a href="/news/gta-6-scarface-little-friend-leak-jason-lucia-grayson-bat-cave/">how it works</a>.</li>
     <li><b>Eating out.</b> Burger Shot and Cluckin' Bell have drive-thrus, or you can walk inside.</li>
   </ul>
   <p>Tick activities off as you try them in the <a href="/tracker/">progress tracker</a>.</p>""")
@@ -921,6 +922,7 @@ WEAPONS = page("/weapons/", "Database", "GTA 6 weapons list",
   <ul>
     <li><b>Tranquilizer rifle.</b> Reward from Kirk's Skunk Ape questline. See <a href="/news/gta-6-bigfoot-skunk-ape-kirk-questline/">how to start it</a>.</li>
     <li><b>Tallaloko Knife.</b> A unique melee weapon in the hidden room at Evergreen Cabin, at the end of the four horses mystery. See <a href="/news/gta-6-leonidan-supremacy-mystery-evergreen-cabin/">how the puzzle works</a>.</li>
+    <li><b>Little Friend W-10.</b> A Legendary SMG in a Scarface-style apartment in East Ocean Beach, between 12pm and 2pm in-game. See <a href="/news/gta-6-scarface-little-friend-leak-jason-lucia-grayson-bat-cave/">how to trigger it</a>.</li>
   </ul>
   <h2>Aiming and Focus</h2>
   <ul>

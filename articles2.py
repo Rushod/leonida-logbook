@@ -169,6 +169,7 @@ MAP = page("/map-size/", "The world", "How big is the GTA 6 map?",
     <tr><td><b>Lummox</b></td><td>North</td><td>Mount Kalaga National Park, Grayson, Bonanza, Millport</td></tr>
   </table></div>
   <p>Rockstar's marketing before launch talked about six areas instead: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga. They're all on the official map, inside the five counties.</p>
+  <p>Some towns borrow from real places outside Florida too. Grayson's church and general store closely match buildings in Bat Cave, North Carolina, a mountain town hit hard by Hurricane Helene in 2024. Rockstar hasn't confirmed it. See <a href="/news/gta-6-scarface-little-friend-leak-jason-lucia-grayson-bat-cave/">the comparison</a>.</p>
   <h2>How it compares</h2>
   <ul>
     <li><b>Whole map:</b> people at Rockstar's preview events reported it at about three times Red Dead Redemption 2's playable area.</li>
