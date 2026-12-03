@@ -792,3 +792,35 @@ def three_eggs():
         b += t(x + 112, 306, foot, 24, MUTED, font=L)
     b += t(400, 384, "A SCARFACE NOD · THE 2022 LEAK MODELS · A REAL TOWN", 19, MUTED, font=L)
     return fig(b, "Three GTA VI finds: a Scarface-style apartment in Ocean Beach between noon and 2pm with the Little Friend SMG, the 2022 leak versions of Jason and Lucia as a random roadside encounter, and the Lummox County town of Grayson, modelled on Bat Cave, North Carolina")
+
+
+def two_not_three():
+    b = t(400, 62, "HOW GTA VI GOT TWO LEADS", 34)
+    steps = [("3", "SEPARATE", "LIVES"), ("1", "BACK TO", "ONE LEAD"), ("2", "A COUPLE", "THE A-HA")]
+    for i, (num, a, c) in enumerate(steps):
+        x = 40 + i * 250
+        dashed = i < 2
+        b += panel(x, 92, 220, 230, dashed=dashed)
+        b += f'<text x="{x + 110}" y="200" font-family="{D}" font-size="88" fill="{"url(#aNum)" if not dashed else MUTED}" text-anchor="middle">{num}</text>'
+        b += t(x + 110, 252, a, 24, INK, font=L) + t(x + 110, 284, c, 22, SUN if not dashed else MUTED, font=L)
+        if i < 2:
+            b += f'<path d="M{x + 226} 207 l18 0 m-8 -9 l9 9 l-9 9" stroke="{PINK}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += t(400, 362, "ROCKSTAR NORTH'S ROB NELSON", 24, SUN, font=L)
+    b += t(400, 390, "INTERVIEW WITH SLANT MAGAZINE, DEC 2026", 19, MUTED, font=L)
+    return fig(b, "Rockstar North's Rob Nelson says GTA VI was first planned with three protagonists living separate lives, then the team thought about going back to one lead, and the breakthrough was making the leads a couple, Jason and Lucia")
+
+
+def tga_noms():
+    b = t(400, 62, "THE GAME AWARDS 2026", 34)
+    b += panel(40, 92, 190, 250)
+    b += f'<text x="135" y="232" font-family="{D}" font-size="128" fill="url(#aNum)" text-anchor="middle">8</text>'
+    b += t(135, 290, "NOMINATIONS", 21, INK, font=L) + t(135, 322, "FOR GTA VI", 22, MUTED, font=L)
+    cats = ["GAME OF THE YEAR", "ACTION/ADVENTURE", "ART DIRECTION", "SCORE &amp; MUSIC", "GAME DIRECTION", "NARRATIVE", "AUDIO DESIGN", "PERFORMANCE"]
+    b += panel(250, 92, 510, 250, dashed=True)
+    for i, c in enumerate(cats):
+        col, row = i // 4, i % 4
+        x = 262 + col * 252
+        y = 140 + row * 54
+        b += star(x + 8, y - 8, 9) + t(x + 24, y, c, 19, INK, anchor="start", font=L)
+    b += t(400, 376, "WINNERS DECEMBER 10 · FAN VOTE CLOSES DECEMBER 9", 21, SUN, font=L)
+    return fig(b, "GTA VI has eight nominations at The Game Awards 2026: Game of the Year, Best Game Direction, Best Narrative, Best Art Direction, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez as Lucia, and Best Action/Adventure. Winners are announced on December 10, and fan voting closes on December 9")

@@ -100,6 +100,8 @@ REVIEWS = page("/reviews/", "Before you buy", "GTA 6 reviews: what critics say",
   <p>Critics love the world, the driving and Jason and Lucia's story. The common complaints are fiddly controls, clunky small guns, slow later chapters and the 30 fps cap. Our <a href="/news/gta-6-reviews-metacritic-99/">full reviews round-up</a> has who said what.</p>
   <h2>What about bugs?</h2>
   <p>Players have posted plenty of clips of clipping, falls through the map and cars flying after crashes, and PlayStation Network had two outages in launch week. The first post-launch update, 01.002.002, started rolling out on November 23, and Rockstar's notes list seven fixes, among them crashes, autosave and story phone calls, but no performance changes. The second, 01.003.000, followed on November 30 with a much longer list: stuck missions in every chapter, more crashes and an Xbox frame rate bug after resuming. See <a href="/news/gta-6-update-01-003-000-patch-notes/">the 01.003.000 notes</a>, <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">the 01.002.002 notes</a> and <a href="/news/gta-6-launch-bugs-psn-outages/">what's been reported and what to do</a>.</p>
+  <h2>Awards</h2>
+  <p>GTA VI has eight nominations at The Game Awards 2026, including Game of the Year. Winners are announced on December 10. <a href="/news/gta-6-game-awards-2026-eight-nominations/">All eight categories and how to watch</a>.</p>
   <h2>Where to check the latest scores</h2>
   <ul>
     <li><b>Metacritic and OpenCritic</b> collect critic scores in one place. Look at how many reviews a score is based on.</li>
@@ -204,8 +206,10 @@ CAST = page("/characters/", "The story", "GTA 6 characters: who's who",
     <tr><td><b>Dre'Quan Priest</b></td><td>An aspiring music mogul connected to Boobie Ike</td></tr>
     <tr><td><b>Real Dimez</b></td><td>Rap duo Bae-Luxe and Roxy, chasing their next hit</td></tr>
   </table></div>
+  <h2>Why two leads?</h2>
+  <p>Rockstar North's Rob Nelson says GTA VI was first planned with three protagonists, then briefly with one, before the team settled on a couple. <a href="/news/gta-6-rob-nelson-three-protagonists-love-story-money/">What he said</a>.</p>
   <h2>Who are the voice actors?</h2>
-  <p>Rockstar has not announced the actors behind Jason and Lucia. Names circulating online are fan theories and reports, so they are not listed here. This page will be updated when the cast is confirmed.</p>""")
+  <p>Rockstar hasn't published a cast list. The Game Awards 2026 names <b>Manni L. Perez</b> as Lucia in its Best Performance nominations (<a href="/news/gta-6-game-awards-2026-eight-nominations/">GTA VI's eight nominations</a>). Other names circulating online, including Jason's actor, aren't listed here until there's an official source.</p>""")
 
 PLATFORMS = page("/platforms/", "Platforms", "Can you play GTA 6 on PS4, Xbox One or PC?",
                  "GTA VI launches on November 19, 2026 for PS5 and Xbox Series X|S. Xbox One owners can stream it through Xbox Cloud Gaming. There is no PS4 or PC version.",

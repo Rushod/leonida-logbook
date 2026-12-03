@@ -8,6 +8,68 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-game-awards-2026-eight-nominations",
+        date="2026-12-04",
+        title="GTA 6 has eight nominations at The Game Awards, including Game of the Year and Lucia's actor",
+        desc="GTA VI is up for eight awards at The Game Awards 2026, among them Game of the Year and Best Performance for Manni L. Perez as Lucia. The show is on December 10, and fan voting closes on December 9.",
+        fig=art.tga_noms,
+        body="""
+  <p>The Game Awards announced its 2026 nominees on November 17, two days before GTA VI came out, and Rockstar's game has eight of them. The winners are revealed in Los Angeles next Thursday, so here's what GTA VI is up for and how the vote works.</p>
+  <h2>GTA VI's eight nominations</h2>
+  <ul>
+    <li><b>Game of the Year</b>, against 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time</li>
+    <li><b>Best Game Direction</b></li>
+    <li><b>Best Narrative</b></li>
+    <li><b>Best Art Direction</b></li>
+    <li><b>Best Score &amp; Music</b></li>
+    <li><b>Best Audio Design</b></li>
+    <li><b>Best Performance</b> for <b>Manni L. Perez</b> as Lucia</li>
+    <li><b>Best Action/Adventure</b></li>
+  </ul>
+  <p>VGC calls GTA VI the most nominated game of the year. The Best Performance nomination names Manni L. Perez as Lucia. Rockstar hasn't published a cast list of its own. Nobody is nominated for playing Jason.</p>
+  <h2>When and how to watch</h2>
+  <ul>
+    <li><b>Date:</b> Thursday, December 10, at the Peacock Theater in Los Angeles. In Europe and Asia that's the early hours of December 11.</li>
+    <li><b>Time:</b> Nintendo Life lists the pre-show at 4:30pm PT (7:30pm ET, 12:30am GMT) and the main show half an hour later.</li>
+    <li><b>Where:</b> free streams on YouTube, Twitch, TikTok and Steam among others, and this year on Disney+ and Prime Video too.</li>
+  </ul>
+  <h2>How the winners are picked</h2>
+  <p>A jury of media outlets decides 90% of the result, and the public vote counts for 10%. Fan voting is open at thegameawards.com until 6pm PT on December 9.</p>
+  <h2>Will Rockstar announce anything?</h2>
+  <p>Nothing is confirmed. Rockstar hasn't said it will be at the show, and it hasn't announced an online mode, a PC version or any expansion. Treat any "reveal at The Game Awards" posts as guesses until the night. What Rockstar has said about the future is in <a href="/news/gta-6-sideways-expansion-schreier-no-eight-year-wait/">Schreier's "sideways expansion" report</a>.</p>
+  <p>Critics' scores are on the <a href="/reviews/">reviews page</a>, and the cast so far is on the <a href="/characters/">characters page</a>.</p>""",
+        sources=[("VGC: GTA 6 is the most nominated game at The Game Awards 2026", "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/"),
+                 ("Epic Games Store: The Game Awards 2026 nominees", "https://store.epicgames.com/news/the-game-awards-2026-nominees"),
+                 ("Nintendo Life: The Game Awards 2026 time, date and how to watch", "https://nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch"),
+                 ("The Game Awards: TGA returns December 10, 2026", "https://thegameawards.com/news/tga-returns-december-10-2026")],
+    ),
+    dict(
+        slug="gta-6-rob-nelson-three-protagonists-love-story-money",
+        date="2026-12-04",
+        title="GTA 6 almost had three protagonists, and Rockstar wanted 'to make money matter again', says Rob Nelson",
+        desc="In a new interview, Rockstar North co-studio head Rob Nelson explains how GTA VI went from three leads to the couple Jason and Lucia, why the game plays its love story straight, and how Rockstar made money worth something again.",
+        fig=art.two_not_three,
+        body="""
+  <p>Rockstar rarely explains its design decisions, but co-studio head Rob Nelson has now done so in an interview with Slant Magazine. GamesRadar+ and Kotaku picked out the highlights on December 3. No story spoilers outside the box at the end.</p>
+  <h2>From three leads to a couple</h2>
+  <ul>
+    <li><b>Three was the first plan.</b> Early on, the team worked on three playable characters with linked but separate lives, as in GTA V.</li>
+    <li><b>Then one.</b> Rockstar also thought about going back to a single lead, as in Red Dead Redemption 2.</li>
+    <li><b>Then two.</b> Nelson says three felt like too much and one like too little. The answer was to make the leads a couple. In his words, that was "the a-ha moment". The next question was whether a love story could work in a GTA game at all.</li>
+  </ul>
+  <h2>A love story, played straight</h2>
+  <p>Kotaku reports that Nelson sees GTA VI's sincerity as a reaction to the times. His argument: real life has become so absurd that satire can't outdo it, so the game puts ordinary people in the middle of that world instead. He also said the team kept away from specific current events so the humour wouldn't date, and that GTA V's nihilistic tone didn't fit the present. Kotaku's headline quotes him calling a couple in love "the most subversive thing we could do".</p>
+  <h2>Making money matter</h2>
+  <p>According to GamesRadar+, Nelson said the team set out to make money matter again, because in earlier GTA games players became so rich and powerful that cash stopped meaning anything. That's why payouts are meant to feel earned and why spending and progress have more friction than in GTA V. He also said Red Dead Redemption 2's expanded wanted system was one of the first features brought over to the modern setting, and that the team built the characters around those features.</p>
+  <details class="spoiler"><summary>Story spoiler: what Jason and Lucia are saving for</summary>
+  <p>GamesRadar+ reports that Nelson ties the money system to the love story: starting a family is one of the couple's ongoing goals, which gives them a reason to want money right now.</p>
+  </details>
+  <p>More on the leads: <a href="/characters/">characters guide</a>. Practical money advice: <a href="/make-money/">how to make money</a>. Earlier Rockstar explanations: <a href="/news/gta-6-rockstar-explains-no-mission-replay-criminal-profile/">no mission replay and the Criminal Profile</a>.</p>""",
+        sources=[("GamesRadar+: GTA 6 almost had three protagonists, says Rockstar's Rob Nelson", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/"),
+                 ("GamesRadar+: With GTA 6, Rockstar wanted 'to make money matter again'", "https://www.gamesradar.com/games/grand-theft-auto/with-gta-6-rockstar-wanted-to-make-money-matter-again-and-red-dead-redemption-2-helped-the-devs-figure-out-how/"),
+                 ("Kotaku: GTA 6 Lead Says The Game's Love Story Is 'The Most Subversive Thing We Could Do'", "https://kotaku.com/gta-6-lead-says-the-games-love-story-is-the-most-subversive-thing-we-could-do-2001003372")],
+    ),
+    dict(
         slug="gta-6-sensor-tower-55-million-rival-games-players-drop",
         date="2026-12-03",
         title="GTA 6 is near $5 billion and halved Call of Duty's PlayStation players, Sensor Tower estimates",
@@ -36,10 +98,12 @@ POSTS = [
   <p>Shooters were hit hardest as a genre, down 43%. Not everything Rockstar made suffered: Push Square reports that interest in GTA V and Red Dead Redemption 2 went up on Steam, where GTA VI isn't available, and play of the mobile GTA: Vice City nearly doubled.</p>
   <h2>The biggest US physical launch in three years</h2>
   <p>GTA VI's boxed copy has no disc, only a download code and a poster. It still sold. Circana's Mat Piscatella says it's already the best-selling physical game of 2026 in the US, and the biggest US physical launch in units and dollars since The Legend of Zelda: Tears of the Kingdom in 2023, GamesRadar reports. No unit numbers were given. GamesRadar also cites The Game Business on Europe: over a million physical copies in France in three days, and the biggest physical launch in the history of Spain's charts.</p>
+  <p class="note"><b>Update, December 4:</b> Rhys Elliott of Alinea Analytics now estimates GTA VI has passed $5 billion in revenue, with about 76% of it from PS5 and Xbox's share shrinking since launch, GamesRadar+ reports. That's another outside estimate, not a Take-Two figure.</p>
   <p>More numbers: <a href="/news/gta-6-circana-40-percent-console-play-time/">40% of all console play time</a>, <a href="/news/gta-6-biggest-playstation-launch-39-million-players/">39 million PS5 players</a> and <a href="/news/gta-6-uk-launch-week-retail-142-million/">UK launch-week retail</a>.</p>""",
         sources=[("Forbes: 'GTA VI' Approaches $5 Billion In Revenue, New Estimate Says", "https://www.forbes.com/sites/conormurray/2026/12/02/gta-vi-approaches-staggering-5-billion-in-estimated-revenue-has-cratered-rest-of-gaming-ecosystem/"),
                  ("Push Square: GTA 6 Had a Profound Impact on Other AAA PS5 Games", "https://www.pushsquare.com/news/2026/12/gta-6-had-a-profound-impact-on-other-aaa-ps5-games"),
-                 ("GamesRadar+: GTA 6 didn't need a disc to be the best-selling physical game of the year", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/")],
+                 ("GamesRadar+: GTA 6 didn't need a disc to be the best-selling physical game of the year", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/"),
+                 ("GamesRadar+: GTA 6 surpasses $5 billion in revenue, analyst says", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/")],
     ),
     dict(
         slug="gta-6-scarface-little-friend-leak-jason-lucia-grayson-bat-cave",
