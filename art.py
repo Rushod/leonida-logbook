@@ -857,3 +857,24 @@ def japan_charts():
             b += t(cx, 284 + j * 26, line, 19, col, font=L)
     b += t(400, 366, "PHYSICAL SALES ONLY · DIGITAL NOT COUNTED", 20, MUTED, font=L)
     return fig(b, "GTA VI on Famitsu's Japanese chart: 200,759 boxed PS5 copies at number one in its launch week, November 16 to 22, and 48,124 more at number one in its second week, November 23 to 29. Physical sales only; digital isn't counted")
+
+
+def tenebrae_lux():
+    b = t(400, 58, "TENEBRAE LUX: THE ROAD TO THE SECRET ENDING", 28)
+    # small lighthouse, drawn in black and white like the minigame
+    b += f'<rect x="64" y="96" width="150" height="250" rx="12" fill="#0b0b0b" stroke="{INK}" stroke-opacity=".5" stroke-width="2"/>'
+    b += f'<polygon points="122,300 156,300 150,170 128,170" fill="{INK}"/>'
+    b += f'<rect x="124" y="148" width="30" height="22" fill="#0b0b0b" stroke="{INK}" stroke-width="3"/>'
+    b += f'<polygon points="120,148 158,148 139,128" fill="{INK}"/>'
+    b += f'<polygon points="154,156 214,130 214,184" fill="{INK}" fill-opacity=".25"/>'
+    b += f'<rect x="64" y="300" width="150" height="46" rx="0" fill="{MUTED}" fill-opacity=".25"/>'
+    b += t(139, 334, "IN-GAME GAME", 16, INK, font=L)
+    steps = [("1", "FIND 11 NOTES", "SOME SPAWN AT RANDOM"), ("2", "CRACK THE PHONE CODES", "MOON PHASES, PAGES, KABBALAH"),
+             ("3", "OPEN THE PIER DOOR", "THEN BEAT IT IN ABOUT 20 MIN")]
+    for i, (n, a, s) in enumerate(steps):
+        y = 96 + i * 86
+        b += panel(240, y, 520, 72)
+        b += f'<circle cx="282" cy="{y + 36}" r="22" fill="url(#aBar)"/>' + t(282, y + 47, n, 28, BG)
+        b += t(322, y + 34, a, 26, INK, anchor="start") + t(322, y + 60, s, 18, MUTED, anchor="start", font=L)
+    b += t(400, 382, "OPTIONAL MINIGAME SECRET · AS REPORTED BY KOTAKU, DEC 3", 20, SUN, font=L)
+    return fig(b, "How to reach the secret ending of Tenebrae Lux, the black-and-white puzzle game you can play on Jason's JoyStation in GTA VI: find 11 hidden notes, some of which appear at random; use them to crack phone codes based on moon phases, page numbers and Kabbalah terms; open the door at the end of the pier; then beat the game again in about 20 minutes")

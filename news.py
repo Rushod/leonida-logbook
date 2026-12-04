@@ -8,6 +8,33 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-tenebrae-lux-secret-ending-11-notes",
+        date="2026-12-05",
+        title="GTA 6's in-game puzzle game Tenebrae Lux has a secret ending: 11 notes, three phone codes and a 20-minute run",
+        desc="Tenebrae Lux, the self-serious indie puzzle game on Jason's JoyStation, hides a second ending. Kotaku has mapped the route: 11 hidden notes, codes built from moon phases and Kabbalah terms, a door at the end of the pier, and a speedrun.",
+        fig=art.tenebrae_lux,
+        body="""
+  <p>You first play <i>Tenebrae Lux</i> in the Chapter 1 mission <a href="/walkthrough/feng-shui/">Feng Shui</a>, on the JoyStation in Jason's living room. It's a black-and-white puzzle game about a lone island and a lighthouse, credited in-game to a solo developer called Johannes Zuch, and it's Rockstar poking fun at self-important indie games. Aftermath compared it to The Witness and The Lighthouse at launch and pointed to a Reddit thread chasing hidden pages. On December 3, Kotaku published the full route to the secret ending those pages lead to.</p>
+  <h2>What you need</h2>
+  <ul>
+    <li><b>11 notes.</b> Some are always in the same place, others only appear in some playthroughs, so you may need to look carefully or restart. Kotaku suggests playing in a dark room, because the notes blend into the dark backgrounds.</li>
+    <li><b>Where they are:</b> around the three sliding-block puzzles on the shoreline, in the bunker (one sits in a back room that only opens after you've been to the ruins and come back), in the ruins, in a shack on the path to the lighthouse, on top of the lighthouse and on the bridge.</li>
+    <li><b>Three phone codes.</b> The bunker phone wants a six-digit code based on moon phases and calendar dates. Ten notes give you an 11-digit code from their page numbers that leads to the last note. All 11 notes then spell out a second 11-digit code, ordered by bolded Kabbalah terms.</li>
+    <li><b>One more task:</b> in the ruins, walk into the brazier that matches the "fire" line in the poem.</li>
+  </ul>
+  <p>The last code opens the door at the end of the pier. Gamingdeputy's French guide agrees on the 11 notes and the moon-phase and Kabbalah codes.</p>
+  <h2>Then you have to be quick</h2>
+  <p>Behind the door is a challenge: beat <i>Tenebrae Lux</i> again in about 20 minutes. Neither guide gives the exact time limit. Gamingdeputy says you can retry if time runs out. Kotaku didn't enjoy the grind and calls the minigame "a one-off experience", so this one is for completionists.</p>
+  <details class="spoiler"><summary>Minigame spoiler: what's behind the door and how the ending changes</summary>
+  <p>Kotaku describes a locked cabin where the game's fictional creator supposedly shut himself away, with one thing to use: a computer running <i>Tenebrae Lux</i>. Beat the timed run and the ending changes. The figure in the chair is no longer a hollow zombie, the narrator talks about finally being free, and the credits switch from white on black to black on white.</p>
+  </details>
+  <p class="note">This is an optional secret inside a minigame. It doesn't spoil GTA VI's main story. We haven't found Rockstar commenting on it.</p>
+  <p>More hidden things: <a href="/news/gta-6-leonidan-supremacy-mystery-evergreen-cabin/">the four horses mystery</a> and <a href="/news/gta-6-secret-vice-city-portal-easter-egg/">the Vice City portal</a>.</p>""",
+        sources=[("Kotaku: I suffered through GTA 6's Tenebrae Lux secret ending for you, here's how to unlock it", "https://kotaku.com/i-suffered-through-gta-6s-tenebrae-lux-secret-ending-for-you-heres-how-to-unlock-it-2001003323"),
+                 ("Aftermath: GTA VI's fake indie game drove me up the wall", "https://aftermath.site/tenebrae-lux-gta-vi"),
+                 ("Gamingdeputy (French): GTA 6 Tenebrae Lux notes and secret ending", "https://www.gamingdeputy.com/france/gta-6-tenebrae-lux-notes-fin-secrete/")],
+    ),
+    dict(
         slug="gta-6-music-licensing-cost-11-16-million-report",
         date="2026-12-04",
         title="GTA 6's licensed radio songs reportedly cost Rockstar $11 million to $16 million",
@@ -60,7 +87,7 @@ POSTS = [
         slug="gta-6-game-awards-2026-eight-nominations",
         date="2026-12-04",
         title="GTA 6 has eight nominations at The Game Awards, including Game of the Year and Lucia's actor",
-        desc="GTA VI is up for eight awards at The Game Awards 2026, among them Game of the Year and Best Performance for Manni L. Perez as Lucia. The show is on December 10, and fan voting closes on December 9.",
+        desc="GTA VI is up for eight awards at The Game Awards 2026, among them Game of the Year and Best Performance for Manni L. Perez as Lucia. The show is on December 10, with a live Music of Grand Theft Auto VI performance, and fan voting closes on December 9.",
         fig=art.tga_noms,
         body="""
   <p>The Game Awards announced its 2026 nominees on November 17, two days before GTA VI came out, and Rockstar's game has eight of them. The winners are revealed in Los Angeles next Thursday, so here's what GTA VI is up for and how the vote works.</p>
@@ -82,6 +109,8 @@ POSTS = [
     <li><b>Time:</b> Nintendo Life lists the pre-show at 4:30pm PT (7:30pm ET, 12:30am GMT) and the main show half an hour later.</li>
     <li><b>Where:</b> free streams on YouTube, Twitch, TikTok and Steam among others, and this year on Disney+ and Prime Video too.</li>
   </ul>
+  <h2>A live "Music of Grand Theft Auto VI" performance</h2>
+  <p><b>New on December 4:</b> host Geoff Keighley announced on X a one-night-only performance called "The Music of Grand Theft Auto VI" for the show. He didn't say who is performing. Several sites expect Justice, who wrote the game's <a href="/news/gta-6-justice-original-score-december-11/">original score</a>, but that's their guess, not an announcement.</p>
   <h2>How the winners are picked</h2>
   <p>A jury of media outlets decides 90% of the result, and the public vote counts for 10%. Fan voting is open at thegameawards.com until 6pm PT on December 9.</p>
   <h2>Will Rockstar announce anything?</h2>
@@ -90,7 +119,10 @@ POSTS = [
         sources=[("VGC: GTA 6 is the most nominated game at The Game Awards 2026", "https://www.videogameschronicle.com/news/gta-6-is-the-most-nominated-game-at-the-game-awards-2026/"),
                  ("Epic Games Store: The Game Awards 2026 nominees", "https://store.epicgames.com/news/the-game-awards-2026-nominees"),
                  ("Nintendo Life: The Game Awards 2026 time, date and how to watch", "https://nintendolife.com/guides/the-game-awards-2026-time-date-and-how-to-watch"),
-                 ("The Game Awards: TGA returns December 10, 2026", "https://thegameawards.com/news/tga-returns-december-10-2026")],
+                 ("The Game Awards: TGA returns December 10, 2026", "https://thegameawards.com/news/tga-returns-december-10-2026"),
+                 ("Insider Gaming: The Music of GTA 6 gets a live show at The Game Awards", "https://insider-gaming.com/music-of-gta-6-live-game-awards/"),
+                 ("Final Weapon: The Game Awards 2026 to feature 'The Music of Grand Theft Auto VI' performance", "https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/"),
+                 ("VGTimes: GTA 6 music gets a live performance at The Game Awards 2026", "https://vgtimes.com/gaming-news/176787-gta-6-music-gets-a-live-performance-at-the-game-awards-2026.html")],
     ),
     dict(
         slug="gta-6-rob-nelson-three-protagonists-love-story-money",
