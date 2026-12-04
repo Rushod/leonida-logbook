@@ -149,7 +149,7 @@ RADIO = page("/radio-stations/", "Music", "GTA 6 radio stations and hosts",
   <h2>Are there hidden stations?</h2>
   <p>Yes, two hidden playlists that you unlock by scanning posters: <b>The Sniper of La Perle</b> (four posters in La Perle and Crosstown; VICE reports Kodak Black hosts it) and <b>The Vault</b> (one poster inside the Downtown nightclub). Both count toward 100% completion. See <a href="/news/gta-6-hidden-playlists-sniper-of-la-perle-the-vault/">where the posters are</a>.</p>
   <h2>Is the full soundtrack out?</h2>
-  <p>Not as a full radio track list. Rockstar released <b>Grand Theft Auto VI: The Album</b>, 34 songs made with Atlantic Records, on November 20. Justice's <b>Original Score</b> (30 tracks plus a three-hour bonus suite) follows on December 11. See <a href="/news/gta-6-justice-original-score-december-11/">our post on both albums</a>. The Album debuted at No. 1 on the US Billboard 200, the first game soundtrack ever to do it (<a href="/news/gta-6-the-album-number-one-billboard-200/">the chart numbers</a>).</p>
+  <p>Not as a full radio track list. Rockstar released <b>Grand Theft Auto VI: The Album</b>, 34 songs made with Atlantic Records, on November 20. Justice's <b>Original Score</b> (30 tracks plus a three-hour bonus suite) follows on December 11. See <a href="/news/gta-6-justice-original-score-december-11/">our post on both albums</a>. The Album debuted at No. 1 on the US Billboard 200, the first game soundtrack ever to do it (<a href="/news/gta-6-the-album-number-one-billboard-200/">the chart numbers</a>). A December report from The Ankler puts the cost of licensing the existing radio songs at $11 million to $16 million or more; Rockstar hasn't confirmed it (<a href="/news/gta-6-music-licensing-cost-11-16-million-report/">what the report says</a>).</p>
   <h2>Are there holiday ads?</h2>
   <p>At least one. Around Thanksgiving, players started hearing a Thanksgiving ad for Uncle Jack's Liquor on WKTT that wasn't there at launch, and no patch notes mention it. Rockstar hasn't said whether more seasonal content is coming. See <a href="/news/gta-6-thanksgiving-radio-ad-holiday-content/">what we know</a>.</p>""")
 
@@ -233,7 +233,7 @@ PLATFORMS = page("/platforms/", "Platforms", "Can you play GTA 6 on PS4, Xbox On
     <li><b>Storage matters.</b> A 512 GB Xbox Series S has about 364 GB of usable space, and GTA VI can take 212 GB of it. See the <a href="/storage/">storage guide</a>.</li>
   </ul>
   <h2>Is the game the same in every country?</h2>
-  <p>Not quite. The Japanese release (rated CERO Z) removes nudity, tones down blood and has fewer language options, and copies sold elsewhere don't include Japanese subtitles. The missions and map are the same. <a href="/news/gta-6-japan-version-censored-cero-z/">What's different in Japan</a>.</p>
+  <p>Not quite. The Japanese release (rated CERO Z) removes nudity, tones down blood and has fewer language options, and copies sold elsewhere don't include Japanese subtitles. The missions and map are the same. <a href="/news/gta-6-japan-version-censored-cero-z/">What's different in Japan</a>. It still went straight to No. 1 on Japan's Famitsu chart, with over 200,000 boxed copies in launch week (<a href="/news/gta-6-japan-famitsu-200000-launch-week-second-week-number-one/">the Japanese sales figures</a>).</p>
   <h2>Is it on Game Pass or PlayStation Plus?</h2>
   <p>We have found no announcement that GTA VI will be included with either subscription at launch. Plan on buying it. See <a href="/editions/">Standard vs Ultimate</a>.</p>""")
 

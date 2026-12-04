@@ -824,3 +824,36 @@ def tga_noms():
         b += star(x + 8, y - 8, 9) + t(x + 24, y, c, 19, INK, anchor="start", font=L)
     b += t(400, 376, "WINNERS DECEMBER 10 · FAN VOTE CLOSES DECEMBER 9", 21, SUN, font=L)
     return fig(b, "GTA VI has eight nominations at The Game Awards 2026: Game of the Year, Best Game Direction, Best Narrative, Best Art Direction, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez as Lucia, and Best Action/Adventure. Winners are announced on December 10, and fan voting closes on December 9")
+
+
+def music_fees():
+    b = t(400, 62, "WHAT GTA VI'S RADIO MUSIC REPORTEDLY COST", 30)
+    b += panel(40, 92, 330, 250)
+    b += t(205, 136, "ESTIMATED TOTAL", 22, SUN, font=L)
+    b += f'<text x="205" y="232" font-family="{D}" font-size="76" fill="url(#aNum)" text-anchor="middle">$11-16M+</text>'
+    b += t(205, 276, "LICENSED SONGS ONLY", 20, INK, font=L) + t(205, 306, "NO SCORE, NO NEW SONGS", 18, MUTED, font=L)
+    b += panel(390, 92, 370, 250, dashed=True)
+    b += t(575, 136, "FLAT FEE PER ARTIST", 22, SUN, font=L)
+    rows = [("LOWEST TIER", "BELOW GOLD", "$6,875"), ("TOP TIER", "10X PLATINUM", "$20,000")]
+    for i, (a, a2, v) in enumerate(rows):
+        y = 190 + i * 74
+        b += t(410, y, a, 20, INK, anchor="start", font=L) + t(410, y + 26, a2, 17, MUTED, anchor="start", font=L)
+        b += t(740, y + 22, v, 38, INK, anchor="end")
+    b += t(575, 330, "PAID TO ARTIST AND LABEL EACH", 17, MUTED, font=L)
+    b += t(400, 378, "THE ANKLER REPORT, DEC 3 · NOT CONFIRMED BY ROCKSTAR", 20, SUN, font=L)
+    return fig(b, "A December 3 report by The Ankler estimates that licensing GTA VI's existing radio songs cost Rockstar between 11 million and more than 16 million dollars, using flat fees per artist based on their biggest record, from 6,875 dollars at the lowest tier to 20,000 dollars at the top tier, paid to both the artist and the label. It excludes the original score and new songs. Rockstar hasn't confirmed the figures")
+
+
+def japan_charts():
+    b = t(400, 62, "GTA VI ON JAPAN'S FAMITSU CHART", 32)
+    cols = [("LAUNCH WEEK", "200,759", ["NOV 16-22", "NO. 1, PS5"], GOOD),
+            ("SECOND WEEK", "48,124", ["NOV 23-29", "STILL NO. 1"], PINK)]
+    for i, (h, big, sub, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 96, 340, 230) + t(cx, 140, h, 26, SUN, font=L)
+        b += f'<text x="{cx}" y="226" font-family="{D}" font-size="64" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        b += t(cx, 254, "BOXED COPIES", 18, MUTED, font=L)
+        for j, line in enumerate(sub):
+            b += t(cx, 284 + j * 26, line, 19, col, font=L)
+    b += t(400, 366, "PHYSICAL SALES ONLY · DIGITAL NOT COUNTED", 20, MUTED, font=L)
+    return fig(b, "GTA VI on Famitsu's Japanese chart: 200,759 boxed PS5 copies at number one in its launch week, November 16 to 22, and 48,124 more at number one in its second week, November 23 to 29. Physical sales only; digital isn't counted")

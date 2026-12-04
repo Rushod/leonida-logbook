@@ -8,6 +8,55 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-music-licensing-cost-11-16-million-report",
+        date="2026-12-04",
+        title="GTA 6's licensed radio songs reportedly cost Rockstar $11 million to $16 million",
+        desc="A report from The Ankler says Rockstar paid flat fees per artist, tiered by how big each artist's best-selling record was, for the existing songs on GTA VI's radio. Rockstar hasn't commented. Here's what the report says and what it leaves out.",
+        fig=art.music_fees,
+        body="""
+  <p>How much does it cost to fill a dozen radio stations with real songs? According to an exclusive from Hollywood newsletter The Ankler on December 3, between about $11 million and a little over $16 million for GTA VI. Push Square, NME, Insider Gaming and Digital Music News all picked up the story. Rockstar hasn't commented, so treat the figures as reported, not confirmed.</p>
+  <h2>How the fees reportedly worked</h2>
+  <ul>
+    <li><b>A flat fee per artist, not per song.</b> The Ankler says Rockstar used a rate card instead of negotiating each track separately.</li>
+    <li><b>Tiered by the artist's biggest record.</b> The fee depends on the certification of the artist's best-selling record, not on the song that's actually in the game. Digital Music News lists tiers from $6,875 (below Gold) up to $20,000 (10x Platinum).</li>
+    <li><b>Paid twice.</b> The same fee reportedly goes to both the artist and the record label, so the top tier works out to $40,000 per artist.</li>
+  </ul>
+  <h2>What the total doesn't include</h2>
+  <p>The estimate only covers existing songs licensed for the radio stations. It leaves out Justice's original score (out on <a href="/news/gta-6-justice-original-score-december-11/">December 11</a>), new songs recorded for the game, and the costs behind <a href="/news/gta-6-the-album-number-one-billboard-200/">GTA VI: The Album</a>. It also doesn't say whether songs used in big story moments were paid for differently. Digital Music News raises that question but notes there's no evidence either way.</p>
+  <h2>Why the number is getting attention</h2>
+  <p>Next to the $3.79 billion Take-Two says GTA VI made on its first day, the reported fees are small, and several outlets point that out. The other side of the argument is exposure. Digital Music News reports that Spotify streams of Carly Rae Jepsen's "Run Away With Me", one of the songs in the game, rose about 940% after launch.</p>
+  <p class="note">We haven't seen the document behind the report, and we won't publish it. The figures here are as reported by the outlets listed below.</p>
+  <p>Every station and host: <a href="/radio-stations/">GTA 6 radio stations</a>.</p>""",
+        sources=[("The Ankler: The secret document revealing what 'GTA VI' paid for music", "https://theankler.com/exclusive-the-secret-document-revealing-what-gta-vi-paid-for-music/"),
+                 ("Push Square: GTA 6's soundtrack cost $16 million to license", "https://www.pushsquare.com/news/2026/12/gta-6s-ridiculous-soundtrack-cost-usd16-million-to-license"),
+                 ("Digital Music News: What did Rockstar Games pay to license music in 'GTA VI'?", "https://www.digitalmusicnews.com/2026/12/03/gta-vi-licensed-music-costs/"),
+                 ("NME: Here's how much the 'GTA 6' soundtrack cost Rockstar in licensing fees", "https://www.nme.com/news/gaming-news/grand-theft-auto-6-soundtrack-radio-price-cost-license-rockstar-3977654"),
+                 ("Insider Gaming: GTA 6 music reportedly cost between $11 and $16 million", "https://insider-gaming.com/gta-6-music-reportedly-cost-between-11-and-16-million/")],
+    ),
+    dict(
+        slug="gta-6-japan-famitsu-200000-launch-week-second-week-number-one",
+        date="2026-12-04",
+        title="GTA 6 sold 200,000 boxed copies in its first week in Japan and stayed at No. 1 in the second",
+        desc="Famitsu's charts put GTA VI at No. 1 in Japan two weeks running: 200,759 physical PS5 copies in launch week and 48,124 in the second. It also helped the PS5 outsell the Switch 2 for a week.",
+        fig=art.japan_charts,
+        body="""
+  <p>Japan is usually Nintendo's chart, and GTA has never been as big there as in the West. Even so, GTA VI has topped Famitsu's weekly physical sales chart for its first two weeks, despite the <a href="/news/gta-6-japan-version-censored-cero-z/">censored CERO Z version</a> sold there.</p>
+  <h2>The numbers</h2>
+  <ul>
+    <li><b>Launch week (November 16-22):</b> 200,759 boxed copies on PS5, straight in at No. 1, according to Famitsu's figures as reported by Nintendo Life and Gematsu.</li>
+    <li><b>Second week (November 23-29):</b> 48,124 more, still at No. 1, per Famitsu's chart published by Gematsu on December 3.</li>
+    <li><b>Total:</b> that's just under 249,000 boxed copies in two weeks.</li>
+  </ul>
+  <p>These are physical sales only. Famitsu doesn't count downloads, and Xbox sales in Japan are tiny, so the real number of players there is higher.</p>
+  <h2>PS5 beat the Switch 2, for a week</h2>
+  <p>In launch week, Sony's three PS5 models sold 41,472 consoles between them in Japan, against 36,817 Switch 2 consoles. Almost all of those PS5s (40,362) were the Digital Edition, which makes sense for a game whose boxed copy is <a href="/platforms/">a download code, not a disc</a>.</p>
+  <p>More sales numbers: <a href="/news/gta-6-uk-launch-week-retail-142-million/">UK launch week</a> and <a href="/news/gta-6-circana-40-percent-console-play-time/">Circana's play time figures</a>.</p>""",
+        sources=[("Nintendo Life: Japanese charts, GTA 6 overtakes Zelda and Switch 2", "https://www.nintendolife.com/news/2026/11/japanese-charts-no-prizes-for-guessing-what-has-overtaken-zelda-and-switch-2-this-week"),
+                 ("Gematsu: Famitsu Sales 11/16/26 - 11/22/26", "https://gematsu.com/2026/11/famitsu-sales-11-16-26-11-22-26"),
+                 ("Gematsu: Famitsu Sales 11/23/26 - 11/29/26", "https://www.gematsu.com/2026/12/famitsu-sales-11-23-26-11-29-26"),
+                 ("GGRecon: GTA 6 helps PS5 outsell Switch 2 in Japan for a week", "https://www.ggrecon.com/articles/gta-6-ps5-outsells-switch-2-japan/")],
+    ),
+    dict(
         slug="gta-6-game-awards-2026-eight-nominations",
         date="2026-12-04",
         title="GTA 6 has eight nominations at The Game Awards, including Game of the Year and Lucia's actor",
