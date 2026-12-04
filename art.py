@@ -265,3 +265,616 @@ def launch_bugs():
         for j, line in enumerate(sub):
             b += t(cx, 314 + j * 30, line, 22, MUTED, font=L)
     return fig(b, "Launch-week status: many player clips of bugs, two PlayStation Network outages on November 18 and 19, and no Rockstar patch notes or fix announcement yet")
+
+
+def sales_official():
+    b = t(400, 62, "DAY-ONE SALES, TAKE-TWO FIGURES", 34)
+    rows = [("GTA V", 0.8, "$0.8B", "FIRST DAY, SEPTEMBER 2013"), ("GTA VI", 3.79, "$3.79B", "TO END OF NOVEMBER 19, 2026")]
+    for i, (name, val, txt, note) in enumerate(rows):
+        y = 112 + i * 120
+        w = val * 105
+        b += t(40, y + 40, name, 32, anchor="start")
+        b += f'<rect x="200" y="{y}" width="{w:.0f}" height="56" rx="10" fill="url(#aBar)"/>'
+        b += t(200 + w + 14, y + 41, txt, 32, SUN, anchor="start")
+        b += t(200, y + 88, note, 22, MUTED, anchor="start", font=L)
+    b += t(400, 376, "PLUS 32.5 MILLION COPIES SOLD BEFORE RELEASE", 24, PINK, font=L)
+    return fig(b, "Take-Two says GTA VI made $3.79 billion in retail sales on day one, about five times GTA V's roughly $800 million first day in 2013, and sold 32.5 million copies before release")
+
+
+def easter_eggs():
+    b = t(400, 62, "LAUNCH-WEEK EASTER EGGS", 34)
+    cols = [("FAST & FURIOUS", "CAR", ["'95 ECLIPSE,", "VESPUCCI ISLE"], "2 OUTLETS"),
+            ("DEXTER", "FLAT", ["APARTMENT ON", "WASHINGTON IS."], "REPORTED"),
+            ("TOWER NEST", "EGG", ["THROW ONE FOR", "A CUTSCENE"], "PLAYER CLIP")]
+    for i, (h, big, sub, tag) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 96, 224, 284) + t(cx, 140, h, 22 if len(h) > 12 else 24, SUN, font=L)
+        b += f'<text x="{cx}" y="244" font-family="{D}" font-size="84" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 290 + j * 28, line, 20, MUTED, font=L)
+        b += t(cx, 360, tag, 20, GOOD if tag == "2 OUTLETS" else PINK, font=L)
+    return fig(b, "Three launch-week GTA VI easter eggs: a Fast and Furious 1995 Eclipse on Vespucci Island, reported by two outlets; a Dexter-style apartment on Washington Island, reported; and a nest of eggs on a tower that triggers a cutscene, from a player clip")
+
+
+def dev_notes():
+    b = t(400, 62, "FROM ROCKSTAR'S DEVELOPER NOTES", 34)
+    cols = [("NPC ROUTINES", "1,000", ["ACTIVITY", "ANIMATION SETS"]),
+            ("ONE DOOR", "MONTHS", ["ON LUCIA'S", "HIP DOOR PUSH"]),
+            ("THE ASK", "NO", ["GUIDES OR", "CHECKLISTS"])]
+    for i, (h, big, sub) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 270) + t(cx, 146, h, 24, SUN, font=L)
+        size = 84 if len(big) <= 3 else 62
+        b += f'<text x="{cx}" y="250" font-family="{D}" font-size="{size}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 306 + j * 30, line, 22, MUTED, font=L)
+    return fig(b, "From Rockstar's GTA VI developer notes: about 1,000 activity animation sets for background characters, months of work on Lucia pushing a door open with her hip, and a hope that players set aside guides and checklists")
+
+
+def first_patch():
+    b = t(400, 62, "FIRST POST-LAUNCH PATCH: 01.002.002", 34)
+    cols = [("PS5 SIZE", "604", ["MB, IN THREE", "ROLLOUT WAVES"]),
+            ("XBOX SIZE", "1.6", ["GB, SERIES X|S", "VERSION 1.0.2.2"]),
+            ("PATCH NOTES", "7", ["FIXES, NOTES", "POSTED NOV 23"])]
+    for i, (h, big, sub) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 270) + t(cx, 148, h, 23, SUN, font=L)
+        b += f'<text x="{cx}" y="262" font-family="{D}" font-size="{96 if len(big) < 4 else 80}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 314 + j * 30, line, 22, MUTED, font=L)
+    return fig(b, "GTA VI's first post-launch patch, 01.002.002, released November 23: about 604 MB on PS5 in three rollout waves, about 1.6 GB on Xbox Series X|S as version 1.0.2.2, with Rockstar's notes listing seven fixes")
+
+
+def patch_notes():
+    b = t(400, 58, "PATCH 01.002.002: ROCKSTAR'S NOTES", 32)
+    b += panel(40, 86, 250, 290)
+    b += f'<text x="165" y="250" font-family="{D}" font-size="150" fill="url(#aNum)" text-anchor="middle">7</text>'
+    b += t(165, 300, "FIXES LISTED", 26, SUN, font=L)
+    b += t(165, 340, "NO FPS CHANGES", 22, PINK, font=L)
+    b += panel(310, 86, 450, 290)
+    fixes = ["CRASHES", "WEATHER STUCK", "AUTOSAVE", "STORY PHONE CALLS", "WANTED LEVEL", "GYM DEADLIFT BAR", "PARTNER BAG HANDOVER"]
+    for i, f in enumerate(fixes):
+        y = 128 + i * 36
+        b += f'<circle cx="344" cy="{y - 8}" r="7" fill="{GOOD}"/>' + t(364, y, f, 24, INK, anchor="start", font=L)
+    return fig(b, "Rockstar's notes for GTA VI update 01.002.002 list seven fixes: crashes, weather that stopped changing, autosave, story phone calls, wanted levels that could not be lost, the gym deadlift bar and partners not handing over bags. No frame rate or performance changes are listed")
+
+
+def side_secrets():
+    b = t(400, 62, "THREE SIDE SECRETS TO FIND", 34)
+    cols = [("OUT AT SEA", "DOG", ["COOL DOG'S", "JET SKI RESCUE"], "OUTLET TESTED"),
+            ("PORT GELLHORN", "3", ["MISSING PERSONS", "TO TRACK DOWN"], "OUTLET TESTED"),
+            ("BELVILLE", "SIM?", ["A GARAGE FULL", "OF RED STRING"], "PLAYER POST")]
+    for i, (h, big, sub, tag) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 96, 224, 284) + t(cx, 140, h, 24 if len(h) < 12 else 20, SUN, font=L)
+        b += f'<text x="{cx}" y="244" font-family="{D}" font-size="{96 if len(big) < 4 else 80}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 290 + j * 28, line, 20, MUTED, font=L)
+        b += t(cx, 360, tag, 18, GOOD if "TESTED" in tag else PINK, font=L)
+    return fig(b, "Three GTA VI side secrets: Cool Dog, who rescues you on a jet ski if you drift far out to sea, tested by GamesRadar; three missing persons to find around Port Gellhorn, tested by GamesRadar; and a Belville garage covered in simulation-theory notes, from a player post")
+
+
+def playstation_record():
+    b = t(400, 62, "PLAYSTATION'S BIGGEST LAUNCH", 34)
+    cols = [("UNIQUE PLAYERS", "39M+", ["ON PS5 IN", "FOUR DAYS"]),
+            ("HOURS PLAYED", "683M", ["ACROSS ALL", "PS5 PLAYERS"]),
+            ("PER PLAYER", "17.4", ["HOURS ON", "AVERAGE"])]
+    for i, (h, big, sub) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 96, 224, 250) + t(cx, 140, h, 20, SUN, font=L)
+        b += f'<text x="{cx}" y="244" font-family="{D}" font-size="80" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 290 + j * 28, line, 20, MUTED, font=L)
+    b += t(400, 378, "SONY FIGURES, NOVEMBER 19 TO 22, PS5 ONLY", 22, PINK, font=L)
+    return fig(b, "Sony says more than 39 million unique players played GTA VI on PS5 from November 19 to 22, for a total of 683 million hours, or 17.4 hours each on average. The figures cover PS5 only")
+
+
+def vice_portal():
+    b = t(400, 62, "THE SECRET VICE CITY PORTAL", 34)
+    cols = [("THE PUZZLE", "12", ["LPL POWER", "SUBSTATIONS"], "NO FAST TRAVEL"),
+            ("THE CLUE", "1986", ["SPELLS AN OLD", "VICE CITY CHEAT"], "FOUND NOV 23"),
+            ("THE TRIP", "2002", ["A PS2-STYLE", "VICE CITY SCENE"], "PLAYER VIDEO")]
+    for i, (h, big, sub, tag) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 96, 224, 284) + t(cx, 140, h, 22, SUN, font=L)
+        b += f'<ellipse cx="{cx}" cy="216" rx="92" ry="54" fill="none" stroke="{PINK}" stroke-opacity=".35" stroke-width="6"/>'
+        b += f'<text x="{cx}" y="244" font-family="{D}" font-size="{84 if len(big) < 3 else 64}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 290 + j * 28, line, 20, MUTED, font=L)
+        b += t(cx, 360, tag, 18, PINK, font=L)
+    return fig(b, "GTA VI's secret Vice City portal: a puzzle across 12 LPL power substations with no fast travel, a clue that spells a cheat from the 1986-set Vice City, and a trip to a PS2-style 2002 Vice City scene, shown so far in one player's video from November 23")
+
+
+def trading_cards():
+    b = t(400, 62, "GTA VI TRADING CARDS, FOR REAL", 34)
+    cols = [("EACH BOX", "16", ["FOUR PACKS OF", "FOUR CARDS"]),
+            ("RAREST", "1/1", ["GOLD LEGEND", "PARALLEL"]),
+            ("RELEASE", "DEC", ["2026, PRICE", "NOT ANNOUNCED"])]
+    for i, (h, big, sub) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 96, 224, 270)
+        b += f'<rect x="{cx - 46}" y="162" width="92" height="122" rx="8" fill="none" stroke="{SUN}" stroke-opacity=".35" stroke-width="3" transform="rotate(-8 {cx} 223)"/>'
+        b += t(cx, 140, h, 22, SUN, font=L)
+        b += f'<text x="{cx}" y="250" font-family="{D}" font-size="84" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 306 + j * 28, line, 20, MUTED, font=L)
+    b += t(400, 390, "PANINI AMERICA WITH ROCKSTAR GAMES", 18, PINK, font=L)
+    return fig(b, "Panini's GTA VI Sports Trading Card Collection: four packs of four cards per box, numbered parallels down to a one-of-one Gold Legend, out in December 2026 with no price announced yet")
+
+
+def hidden_hats():
+    b = t(400, 62, "TWO HATS WORTH HUNTING", 34)
+    cols = [("LUMMOX COUNTY", "J+L", ["A HIDDEN BLOCK,", "TWO PLUMBER CAPS"], "KOTAKU CONFIRMED", PINK),
+            ("PORT GELLHORN", "$35", ["A COWBOY HAT", "AT A YARD SALE"], "CHAPTER 2", SUN)]
+    for i, (h, big, sub, tag, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 96, 340, 284) + t(cx, 140, h, 24, SUN, font=L)
+        if i == 0:
+            b += f'<rect x="{cx - 52}" y="160" width="104" height="104" rx="10" fill="none" stroke="{SUN}" stroke-opacity=".35" stroke-width="4"/>'
+        else:
+            b += f'<path d="M{cx - 110} 236 Q{cx} 270 {cx + 110} 236 M{cx - 50} 236 Q{cx - 46} 168 {cx} 176 Q{cx + 46} 168 {cx + 50} 236" fill="none" stroke="{SUN}" stroke-opacity=".35" stroke-width="4"/>'
+        b += f'<text x="{cx}" y="244" font-family="{D}" font-size="80" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 296 + j * 28, line, 21, MUTED, font=L)
+        b += t(cx, 362, tag, 19, GOOD if "CONFIRMED" in tag else col, font=L)
+    return fig(b, "Two wearable GTA VI easter eggs: a hidden block in Lummox County that drops J and L caps in the style of Mario and Luigi, confirmed by Kotaku, and a $35 cowboy hat like Arthur Morgan's at a Port Gellhorn yard sale in Chapter 2")
+
+
+def xbox_glitch():
+    b = t(400, 62, "THE XBOX 60 FPS GLITCH, TESTED", 34)
+    cols = [("BEST CASE", "60", ["FLYING HIGH,", "LOOKING AT SKY"], GOOD),
+            ("FIRST HOUR", "36", ["AVERAGE FPS,", "SERIES X"], SUN),
+            ("BUSY STREETS", "30s", ["BARELY ABOVE", "THE NORMAL CAP"], PINK)]
+    for i, (h, big, sub, col) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 96, 224, 260) + t(cx, 140, h, 22, col, font=L)
+        b += f'<text x="{cx}" y="250" font-family="{D}" font-size="88" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 296 + j * 28, line, 20, MUTED, font=L)
+    b += t(400, 386, "AND THE WHOLE GAME RUNS FASTER", 20, PINK, font=L)
+    return fig(b, "Digital Foundry's test of the Xbox Quick Resume glitch: about 60 fps only when flying high and looking at the sky, about 36 fps on average over the first hour on Series X, and barely above 30 in busy streets, while the whole game runs faster than normal")
+
+
+def console_ranking():
+    b = t(400, 62, "DIGITAL FOUNDRY'S CONSOLE RANKING", 34)
+    rows = [("1", "PS5 PRO", "ROCK-SOLID 30", GOOD, 450),
+            ("2", "SERIES X", "FEWER DROPS + VRR", GOOD, 400),
+            ("3", "PS5", "MORE FREQUENT DROPS", SUN, 350),
+            ("4", "SERIES S", "720P, OFTEN BELOW 30", PINK, 280)]
+    for i, (n, name, note, col, w) in enumerate(rows):
+        y = 92 + i * 64
+        b += panel(60, y, 680, 52)
+        b += t(96, y + 38, n, 32, col)
+        b += f'<rect x="130" y="{y + 12}" width="{w - 130}" height="28" rx="6" fill="{col}" fill-opacity=".22"/>'
+        b += t(146, y + 34, name, 23, INK, anchor="start", font=L)
+        b += t(716, y + 33, note, 18, MUTED, anchor="end", font=L)
+    b += t(400, 370, "ALL FOUR ARE CAPPED AT 30 FPS", 20, SUN, font=L)
+    return fig(b, "Digital Foundry's GTA VI console ranking: PS5 Pro first with a rock-solid 30 fps, Xbox Series X second with fewer drops and VRR support, the standard PS5 third with more frequent drops, and Series S last at 720p and often below 30 fps. All four are capped at 30 fps")
+
+
+def design_choices():
+    b = t(400, 62, "WHY ROCKSTAR BUILT IT THIS WAY", 34)
+    cols = [("MISSION REPLAY", "NO", ["DROPPED: IT FELT AT", "ODDS WITH THE STORY"], "SCOTT BUTCHARD", PINK),
+            ("CRIMINAL PROFILE", "NPCs", ["NOTICE HOW YOU", "PLAY, NOT JUST GUNS"], "ROB NELSON", SUN)]
+    for i, (h, big, sub, tag, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 96, 340, 284) + t(cx, 140, h, 24, SUN, font=L)
+        b += f'<text x="{cx}" y="244" font-family="{D}" font-size="80" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 296 + j * 28, line, 20, MUTED, font=L)
+        b += t(cx, 362, tag, 19, col, font=L)
+    return fig(b, "Two GTA VI design choices Rockstar has explained: no mission replay, which senior design director Scott Butchard says was dropped because it felt at odds with the story, and the Criminal Profile, which Rob Nelson says makes NPCs react to how you play rather than only to a drawn gun")
+
+
+def uk_retail():
+    b = t(400, 62, "UK GAMES RETAIL, LAUNCH WEEK", 34)
+    cols = [("GAMES RETAIL", "£142M", ["UP 99% ON THE", "WEEK BEFORE"]),
+            ("GTA VI BOXED", "£32M", ["ABOUT 74% OF", "BOXED GAMES"]),
+            ("ACCESSORIES", "£21M", ["UP 123%", "PADS UP 194%"])]
+    for i, (h, big, sub) in enumerate(cols):
+        cx = 145 + i * 255
+        b += panel(cx - 120, 96, 240, 220) + t(cx, 138, h, 21, SUN, font=L)
+        b += f'<text x="{cx}" y="232" font-family="{D}" font-size="64" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 274 + j * 24, line, 17, MUTED, font=L)
+    b += t(400, 362, "NIELSENIQ, PHYSICAL RETAIL ONLY, NOVEMBER 19-21", 20, SUN, font=L)
+    return fig(b, "UK games retail in GTA VI's launch week, according to NielsenIQ: 142 million pounds across all games retail, up 99 percent on the week before; 32 million pounds of boxed GTA VI copies, about 74 percent of boxed game sales; and 21 million pounds of accessories, up 123 percent, with controllers up 194 percent. Physical retail only, November 19 to 21")
+
+
+def japan_version():
+    b = t(400, 62, "THE JAPANESE VERSION (CERO Z)", 34)
+    cols = [("WHAT CHANGES", ["NO NUDITY", "LESS BLOOD", "FEWER LANGUAGES"], PINK),
+            ("WHAT DOESN'T", ["SAME MISSIONS", "SAME MAP", "SAME GAMEPLAY"], GOOD)]
+    for i, (h, rows, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 96, 340, 230) + t(cx, 140, h, 26, SUN, font=L)
+        for j, line in enumerate(rows):
+            b += t(cx, 200 + j * 46, line, 30, col)
+    b += t(400, 368, "1.2 GB SMALLER DOWNLOAD. NO WORD FROM ROCKSTAR", 19, MUTED, font=L)
+    return fig(b, "The Japanese CERO Z version of GTA VI: no nudity, less blood and fewer language options, but the same missions, map and gameplay. The download is about 1.2 GB smaller and Rockstar hasn't commented")
+
+
+def music_releases():
+    b = t(400, 62, "TWO GTA VI ALBUMS", 34)
+    cols = [("THE ALBUM", "34", ["LICENSED SONGS", "OUT NOW (NOV 20)"], GOOD),
+            ("ORIGINAL SCORE", "30", ["COMPOSED BY JUSTICE", "OUT DECEMBER 11"], PINK)]
+    for i, (h, big, sub, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 96, 340, 230) + t(cx, 140, h, 26, SUN, font=L)
+        b += f'<text x="{cx}" y="228" font-family="{D}" font-size="72" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        b += t(cx, 256, "TRACKS", 18, MUTED, font=L)
+        for j, line in enumerate(sub):
+            b += t(cx, 284 + j * 26, line, 19, col, font=L)
+    b += t(400, 366, "SCORE: VINYL, CD AND DIGITAL, PLUS BONUS TRACKS", 19, MUTED, font=L)
+    return fig(b, "GTA VI's two music releases: The Album, 34 licensed songs released November 20 with Atlantic Records, and the Original Score by Justice, 30 tracks plus bonus digital tracks, out December 11 on vinyl, CD and digital")
+
+
+def union_vote():
+    b = t(400, 62, "ROCKSTAR UK UNION BALLOT", 34)
+    cols = [("AGAINST", "1,163", ["75.3% OF VOTES"], PINK),
+            ("FOR", "381", ["24.7% OF VOTES"], GOOD)]
+    for i, (h, big, sub, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 96, 340, 220) + t(cx, 140, h, 26, SUN, font=L)
+        b += f'<text x="{cx}" y="232" font-family="{D}" font-size="72" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 276 + j * 26, line, 20, col, font=L)
+    b += t(400, 362, "93.2% TURNOUT, FIVE UK STUDIOS, RESULT NOV 26", 19, MUTED, font=L)
+    return fig(b, "Result of the Rockstar UK union recognition ballot announced November 26, 2026: 1,163 votes against recognition (75.3 percent) and 381 for (24.7 percent), on a 93.2 percent turnout across five UK studios")
+
+
+def hidden_playlists():
+    b = t(400, 62, "TWO HIDDEN PLAYLISTS", 34)
+    cols = [("SNIPER OF LA PERLE", "4", ["POSTERS TO SCAN", "LA PERLE + CROSSTOWN"], PINK),
+            ("THE VAULT", "1", ["POSTER TO SCAN", "DOWNTOWN CLUB"], GOOD)]
+    for i, (h, big, sub, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 96, 340, 230) + t(cx, 140, h, 22, SUN, font=L)
+        b += f'<text x="{cx}" y="228" font-family="{D}" font-size="72" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 264 + j * 26, line, 18, col, font=L)
+    b += t(400, 366, "BOTH COUNT TOWARD 100% COMPLETION", 20, MUTED, font=L)
+    return fig(b, "GTA VI's two hidden playlists: The Sniper of La Perle, unlocked by scanning four posters in La Perle and Crosstown, and The Vault, unlocked by scanning one poster inside a Downtown nightclub. Both count toward 100 percent completion")
+
+
+def stat_missions():
+    b = t(400, 62, "HIDDEN STAT BOOST MISSIONS", 34)
+    cols = [("HEALTH", "2", ["ABDUCTION", "CIRCLES OF HELL"], PINK),
+            ("STAMINA", "4", ["ABDUCTION, FLUSH", "CROPS, MUSHROOMS"], GOOD),
+            ("FOCUS", "2", ["ABDUCTION", "IGUANA SHOOT"], SUN)]
+    for i, (h, big, sub, col) in enumerate(cols):
+        cx = 145 + i * 255
+        b += panel(cx - 115, 96, 230, 230) + t(cx, 140, h, 24, SUN, font=L)
+        b += f'<text x="{cx}" y="228" font-family="{D}" font-size="72" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 266 + j * 26, line, 16, col, font=L)
+    b += t(400, 366, "SIX MISSIONS, PERMANENT BOOSTS, NO MAP MARKERS", 19, MUTED, font=L)
+    return fig(b, "GTA VI's six hidden stat boost missions by stat: two raise max health (the alien abduction and Circles of Hell), four raise stamina (the abduction, The Final Flush, crop dusting and the mushroom obstacle course) and two raise Focus (the abduction and the iguana shooting bet)")
+
+
+def deep_roots():
+    b = t(400, 62, "DEEP ROOTS MEMORIAL SANCTUARY", 34)
+    b += panel(60, 92, 440, 250)
+    # a wall of small plaques; a few are lit to show the names developers have shared
+    lit = {(0, 1), (1, 3), (2, 0), (3, 2)}
+    for r in range(4):
+        for c in range(5):
+            x, y = 88 + c * 82, 112 + r * 56
+            on = (r, c) in lit
+            fill = SUN if on else "#ffffff"
+            op = ".85" if on else ".14"
+            b += f'<rect x="{x}" y="{y}" width="66" height="40" rx="6" fill="{fill}" fill-opacity="{op}"/>'
+    b += panel(530, 92, 210, 250)
+    b += f'<text x="635" y="190" font-family="{D}" font-size="72" fill="url(#aNum)" text-anchor="middle">4</text>'
+    for j, line in enumerate(["NAMES SHARED", "BY DEVELOPERS", "SO FAR"]):
+        b += t(635, 232 + j * 26, line, 18, PINK if j < 2 else MUTED, font=L)
+    b += t(400, 372, "FREE ROAM, NORTH OF HAMLET, MANY MORE NAMES ON THE WALL", 18, MUTED, font=L)
+    return fig(b, "Illustration of the memorial wall at GTA VI's Deep Roots Memorial Sanctuary north of Hamlet: a wall of many plaques, four of which have been identified publicly by Rockstar developers as honouring their own family members")
+
+
+def skunk_ape():
+    b = t(400, 62, "THE SKUNK APE QUESTLINE", 34)
+    parts = [("PART 1", "CHAPTER 1", ["SKUNK APEOLOGY", "101"], PINK),
+             ("PART 2", "EFFIGIES", ["SEARCH FOR TREE", "EFFIGIES"], GOOD),
+             ("PART 3", "CHAPTER 2", ["ADVANCED SKUNK", "APEONOMICS"], SUN)]
+    for i, (h, big, sub, col) in enumerate(parts):
+        cx = 145 + i * 255
+        b += panel(cx - 115, 96, 230, 230) + t(cx, 140, h, 24, SUN, font=L)
+        b += t(cx, 200, big, 34, INK)
+        for j, line in enumerate(sub):
+            b += t(cx, 252 + j * 26, line, 17, col, font=L)
+        if i < 2:
+            b += f'<path d="M{cx + 120} 211 l14 0 m-7 -7 l7 7 l-7 7" stroke="{SUN}" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    b += t(400, 366, "GIVEN BY KIRK, NIGHT ONLY, ENDS WITH A CHOICE", 19, MUTED, font=L)
+    return fig(b, "GTA VI's Skunk Ape side questline for the cryptid hunter Kirk, in three parts: Skunk Apeology 101 in Chapter 1 in the Mariana County swamps at night, Search for Tree Effigies, and Advanced Skunk Apeonomics in Chapter 2, which ends with a choice")
+
+
+def stash_glitch():
+    b = t(400, 62, "THE STASH BAG DUPLICATION GLITCH", 34)
+    steps = [("1", ["CROUCH,", "DON'T MOVE"], PINK),
+             ("2", ["DROP THE BAG", "FROM ITEMS"], GOOD),
+             ("3", ["TURN THE", "CAMERA ONLY"], SUN),
+             ("4", ["PICK IT UP,", "REPEAT"], PINK)]
+    for i, (n, sub, col) in enumerate(steps):
+        cx = 115 + i * 190
+        b += panel(cx - 82, 96, 164, 230) + t(cx, 138, "STEP", 22, SUN, font=L)
+        b += f'<text x="{cx}" y="222" font-family="{D}" font-size="72" fill="url(#aNum)" text-anchor="middle">{n}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 266 + j * 26, line, 17, col, font=L)
+        if i < 3:
+            b += f'<path d="M{cx + 86} 211 l12 0 m-6 -6 l6 6 l-6 6" stroke="{SUN}" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    b += t(400, 366, "THE BAG'S VALUE GOES UP EACH TIME, UNTIL IT CAPS", 19, MUTED, font=L)
+    return fig(b, "The four steps of GTA VI's stash bag duplication glitch as reported by VICE, Insider Gaming and ComicBook: crouch and stay still, drop a stash bag from the Items tab of the weapon wheel, turn only the camera, then pick the bag up again and repeat; the bag's value rises each time until it hits a cap")
+
+
+def patch_three():
+    b = t(400, 62, "SECOND PATCH: 01.003.000", 34)
+    cols = [("PS5 SIZE", "1.18", ["GB, IN THREE", "ROLLOUT WAVES"]),
+            ("XBOX SIZE", "2.34", ["GB, SERIES X|S", "VERSION 1.0.3.0"]),
+            ("PATCH NOTES", "117", ["ITEMS IN THE", "FULL NOTES"])]
+    for i, (h, big, sub) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 270) + t(cx, 148, h, 23, SUN, font=L)
+        b += f'<text x="{cx}" y="262" font-family="{D}" font-size="{96 if len(big) < 4 else 80}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 314 + j * 30, line, 22, MUTED, font=L)
+    return fig(b, "GTA VI's second post-launch update, 01.003.000, released November 30: about 1.18 GB on PS5 in three rollout waves, about 2.34 GB on Xbox Series X|S as version 1.0.3.0, with 117 items in the full notes as copied by GameRant")
+
+
+def patch_aftermath():
+    b = t(400, 62, "AFTER 01.003.000: WHAT STILL WORKS", 34)
+    cols = [("FIRST-PERSON", "PHONE GLITCH", "GONE", PINK),
+            ("XBOX FPS", "UNLOCK TRICK", "GONE", PINK),
+            ("STASH BAG", "DUPLICATION", "WORKS", GOOD)]
+    for i, (h1, h2, verdict, col) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 250) + t(cx, 146, h1, 23, SUN, font=L) + t(cx, 176, h2, 23, SUN, font=L)
+        b += f'<text x="{cx}" y="276" font-family="{D}" font-size="64" fill="{col}" text-anchor="middle" letter-spacing="1">{verdict}</text>'
+    b += t(400, 384, "STATUS AS REPORTED ON NOVEMBER 30", 19, MUTED, font=L)
+    return fig(b, "After GTA VI update 01.003.000: the phone first-person camera glitch is gone, the Xbox uncapped frame rate trick is reported gone, and the stash bag duplication glitch still works in GamesRadar's test")
+
+
+def turtle_drain():
+    b = t(400, 62, "THE STORM DRAIN SECRET", 34)
+    b += panel(60, 96, 680, 250)
+    # drain mouth
+    b += '<path d="M270 300 L270 200 A130 90 0 0 1 530 200 L530 300 Z" fill="#0a0418" stroke="#ffffff" stroke-opacity=".35" stroke-width="4"/>'
+    b += f'<path d="M290 300 Q400 270 510 300 L510 310 L290 310 Z" fill="{GOOD}" fill-opacity=".75"/>'
+    # four shells
+    for i, c in enumerate(["#3b82f6", "#ef4444", "#a855f7", "#f97316"]):
+        x = 330 + i * 46
+        b += f'<ellipse cx="{x}" cy="262" rx="18" ry="13" fill="#2f7d4a" stroke="{c}" stroke-width="4"/>'
+    # pizza boxes
+    b += f'<rect x="120" y="268" width="80" height="16" rx="3" fill="#c8a46a"/><rect x="128" y="250" width="80" height="16" rx="3" fill="#d9b77a"/>'
+    b += t(170, 230, "PIZZA", 20, SUN, font=L)
+    b += t(630, 230, "AFTER 10PM", 20, SUN, font=L) + t(630, 262, "SCAN THE", 20, MUTED, font=L) + t(630, 288, "GREEN OOZE", 20, MUTED, font=L)
+    b += t(400, 384, "EAST LUMMOX COUNTY, SOUTH OF LAKE TALLALOKO", 19, MUTED, font=L)
+    return fig(b, "Original illustration of GTA VI's storm drain easter egg: four turtles and pizza boxes by a sewer opening with green water, best seen after 10pm, in East Lummox County south of Lake Tallaloko")
+
+
+def playtime_share():
+    b = t(400, 62, "SHARE OF ALL CONSOLE PLAY TIME", 34)
+    rows = [("GTA VI", 40, "40%+", "url(#aBar)"), ("NBA 2K27*", 20, "~20%", "#6b4fa0"), ("ANY OTHER", 7, "UNDER 7%", "#6b4fa0")]
+    for i, (name, val, txt, fill) in enumerate(rows):
+        y = 104 + i * 80
+        b += t(40, y + 38, name, 28, anchor="start")
+        w = val * 11
+        b += f'<rect x="230" y="{y}" width="{w}" height="52" rx="10" fill="{fill}"/>'
+        b += t(230 + w + 14, y + 37, txt, 28, SUN, anchor="start")
+    b += t(400, 352, "CIRCANA, WEEK TO NOV 21: PS5 US, XBOX SERIES WORLDWIDE", 19, MUTED, font=L)
+    b += t(400, 380, "* NBA 2K27 IN ITS OWN LAUNCH WEEK", 19, MUTED, font=L)
+    return fig(b, "Bar chart from Circana data: GTA VI took over 40% of all play time on PS5 in the US and Xbox Series worldwide in the week ending November 21, 2026; NBA 2K27 reached about 20% in its launch week; no other title passed 7% that week")
+
+
+def sideways():
+    b = t(400, 62, "UP OR SIDEWAYS?", 34)
+    b += panel(60, 96, 300, 250) + panel(440, 96, 300, 250, dashed=True)
+    b += t(210, 140, "GTA V → GTA VI", 24, SUN, font=L)
+    b += f'<text x="210" y="250" font-family="{D}" font-size="88" fill="url(#aNum)" text-anchor="middle">~8</text>'
+    b += t(210, 300, "YEARS TO MAKE", 22, MUTED, font=L)
+    b += t(590, 140, "WHAT'S NEXT", 24, SUN, font=L)
+    b += f'<path d="M500 210 L660 210 m-18 -16 l18 16 l-18 16" stroke="{PINK}" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += t(590, 280, "“MORE STUFF,", 24, INK, font=L) + t(590, 308, "FASTER”", 24, INK, font=L)
+    b += t(590, 334, "NOTHING ANNOUNCED", 18, MUTED, font=L)
+    b += t(400, 384, "AS REPORTED BY BLOOMBERG'S JASON SCHREIER", 19, MUTED, font=L)
+    return fig(b, "GTA VI took about eight years to make; Bloomberg's Jason Schreier says Rockstar told him its plan now is sideways expansion, more stuff faster, though nothing has been announced")
+
+
+def album_no1():
+    b = t(400, 62, "BILLBOARD 200: FIRST WEEK", 34)
+    b += panel(40, 92, 230, 260)
+    b += f'<text x="155" y="230" font-family="{D}" font-size="120" fill="url(#aNum)" text-anchor="middle">#1</text>'
+    b += t(155, 280, "CHART DATED", 20, MUTED, font=L) + t(155, 306, "DEC 5", 26, SUN)
+    rows = [("SALES", 85, "85K", "url(#aBar)"), ("STREAMS", 78, "78K", "#6b4fa0"), ("TRACKS", 2, "2K", "#6b4fa0")]
+    for i, (name, val, txt, fill) in enumerate(rows):
+        y = 104 + i * 66
+        b += t(300, y + 32, name, 22, anchor="start", font=L)
+        w = max(int(val * 2.7), 6)
+        b += f'<rect x="445" y="{y}" width="{w}" height="44" rx="8" fill="{fill}"/>'
+        b += t(445 + w + 12, y + 32, txt, 24, SUN, anchor="start")
+    b += t(560, 336, "165,000 UNITS IN ALL", 24, INK, font=L)
+    b += t(400, 384, "PREVIOUS BEST FOR A GAME SOUNDTRACK: NO. 26", 19, MUTED, font=L)
+    return fig(b, "Grand Theft Auto VI: The Album debuted at number 1 on the Billboard 200 chart dated December 5, 2026, with 165,000 US units: 85,000 in album sales, 78,000 from streams and 2,000 from track sales. The best a game soundtrack had managed before was number 26")
+
+
+def horse_mystery():
+    b = t(400, 62, "THE FOUR HORSES MYSTERY", 34)
+    steps = [("1", "MONUMENT", ("MANIFEST", "CANYON")), ("2", "3 SYMBOLS", ("ACROSS", "LEONIDA")), ("3", "2 EMAILS", ("PHOTO", "BOTH")), ("4", "THE CABIN", ("LAKE", "TALLALOKO"))]
+    for i, (n, head, sub) in enumerate(steps):
+        x = 40 + i * 185
+        b += panel(x, 96, 165, 220)
+        b += f'<text x="{x + 82}" y="186" font-family="{D}" font-size="80" fill="url(#aNum)" text-anchor="middle">{n}</text>'
+        b += t(x + 82, 234, head, 24, INK, font=L) + t(x + 82, 266, sub[0], 21, MUTED, font=L) + t(x + 82, 292, sub[1], 21, MUTED, font=L)
+        if i < 3:
+            b += f'<path d="M{x + 168} 206 l12 0 m-6 -7 l7 7 l-7 7" stroke="{PINK}" stroke-width="4" fill="none" stroke-linecap="round"/>'
+    b += t(400, 352, "REWARD: TALLALOKO KNIFE + ABOUT $60,000 IN JEWELLERY", 22, SUN, font=L)
+    b += t(400, 384, "UNLOCKS AFTER CHAPTER 2", 19, MUTED, font=L)
+    return fig(b, "The four steps of GTA VI's four horses mystery: the Monument of Leonidan Supremacy in Manifest Canyon, three matching symbols across Leonida, two emails to photograph, and a locked room at Evergreen Cabin by Lake Tallaloko. The reward is the Tallaloko Knife and about $60,000 in jewellery, after Chapter 2")
+
+
+def holiday_ad():
+    b = t(400, 62, "NEW ON THE RADIO", 34)
+    b += panel(60, 96, 400, 250)
+    # radio body
+    b += f'<rect x="100" y="140" width="320" height="170" rx="22" fill="#2a1250" stroke="{SUN}" stroke-width="4"/>'
+    b += f'<circle cx="185" cy="225" r="52" fill="none" stroke="{PINK}" stroke-width="6"/><circle cx="185" cy="225" r="16" fill="{PINK}"/>'
+    b += f'<rect x="262" y="172" width="130" height="44" rx="8" fill="{BG}"/>' + t(327, 204, "WKTT", 26, GOOD)
+    for k in range(4):
+        b += f'<rect x="262" y="{236 + k * 14}" width="130" height="6" rx="3" fill="#ffffff" fill-opacity=".25"/>'
+    b += f'<path d="M150 140 L230 104" stroke="{MUTED}" stroke-width="4" stroke-linecap="round"/>'
+    b += panel(490, 96, 250, 250, dashed=True)
+    b += t(615, 140, "UNCLE JACK'S", 26, SUN, font=L) + t(615, 170, "LIQUOR", 26, SUN, font=L)
+    b += t(615, 214, "THANKSGIVING AD", 22, INK, font=L)
+    b += t(615, 262, "NOT AT LAUNCH", 20, MUTED, font=L) + t(615, 292, "NOT IN PATCH NOTES", 20, MUTED, font=L)
+    b += t(400, 384, "CHRISTMAS CONTENT: UNCONFIRMED", 19, MUTED, font=L)
+    return fig(b, "Original illustration of a radio tuned to WKTT next to a card reading Uncle Jack's Liquor Thanksgiving ad: not heard at launch and not in any patch notes. Christmas content is unconfirmed")
+
+
+def downgrade_test():
+    b = t(400, 62, "DID THE PATCH DOWNGRADE IT?", 34)
+    b += panel(40, 92, 470, 262)
+    b += t(185, 128, "LAUNCH VS PATCHED", 22, MUTED, font=L) + t(430, 128, "RESULT", 22, MUTED, font=L)
+    rows = ["SHADOWS", "RAY-TRACED LIGHTING", "TEXTURES", "CROWDS + TRAFFIC", "FRAME RATE"]
+    for i, name in enumerate(rows):
+        y = 168 + i * 38
+        b += t(70, y, name, 22, INK, anchor="start", font=L)
+        b += t(430, y, "SAME", 22, GOOD, font=L)
+    b += panel(530, 92, 230, 262, dashed=True)
+    b += t(645, 140, "WHAT DID", 24, MUTED, font=L) + t(645, 168, "CHANGE", 24, MUTED, font=L)
+    b += f'<circle cx="618" cy="222" r="22" fill="{SUN}"/>'
+    b += f'<path d="M600 262 h76 a20 20 0 0 0 0 -40 a28 28 0 0 0 -52 -6 a18 18 0 0 0 -24 46 z" fill="{MUTED}" fill-opacity=".85"/>'
+    b += t(645, 318, "THE WEATHER", 30, SUN)
+    b += t(400, 386, "DIGITAL FOUNDRY TESTS, DECEMBER 1, 2026", 19, MUTED, font=L)
+    return fig(b, "Digital Foundry compared GTA VI at launch with the patched game: shadows, ray-traced lighting, textures, crowds and traffic, and frame rate were all the same. The difference people noticed was the weather, which the first patch unstuck")
+
+
+def pc_takedown():
+    b = t(400, 62, "TAKE-TWO VS UNOFFICIAL PC PORTS", 32)
+    stats = [("11", "DMCA NOTICES", "DECEMBER 1"), ("7,855+", "GITHUB REPOS", "INCLUDING FORKS")]
+    for i, (num, head, sub) in enumerate(stats):
+        x = 40 + i * 250
+        b += panel(x, 96, 230, 220)
+        b += f'<text x="{x + 115}" y="196" font-family="{D}" font-size="{72 if len(num) < 4 else 58}" fill="url(#aNum)" text-anchor="middle">{num}</text>'
+        b += t(x + 115, 244, head, 24, INK, font=L) + t(x + 115, 278, sub, 20, MUTED, font=L)
+    b += panel(540, 96, 220, 220, dashed=True)
+    b += t(650, 150, "OFFICIAL PC", 24, INK, font=L) + t(650, 180, "VERSION", 24, INK, font=L)
+    b += t(650, 236, "NO DATE", 34, SUN)
+    b += t(650, 278, "NOT ANNOUNCED", 20, MUTED, font=L)
+    b += t(400, 360, "NOTICES MENTION A “COMMERCIAL RELEASE”", 24, SUN, font=L)
+    b += t(400, 390, "STILL PS5 AND XBOX SERIES X|S ONLY", 19, MUTED, font=L)
+    return fig(b, "Take-Two filed 11 DMCA notices on GitHub on December 1, 2026, covering more than 7,855 repositories including forks, aimed at unofficial GTA VI PC ports. The notices mention a commercial release, but no official PC version or date has been announced")
+
+
+def rivals_drop():
+    b = t(400, 58, "DAILY PLAYERS, 11 DAYS AFTER LAUNCH", 32)
+    rows = [("CYBERPUNK 2077", 63), ("BATTLEFIELD 6", 57), ("GHOST OF YŌTEI", 57), ("CALL OF DUTY", 56), ("ROBLOX", 26)]
+    for i, (name, val) in enumerate(rows):
+        y = 92 + i * 50
+        b += t(40, y + 30, name, 24, anchor="start", font=L)
+        w = val * 6
+        fill = "url(#aBar)" if val > 50 else "#6b4fa0"
+        b += f'<rect x="290" y="{y}" width="{w}" height="38" rx="8" fill="{fill}"/>'
+        b += t(290 + w + 12, y + 30, f"−{val}%", 26, SUN, anchor="start")
+    b += t(400, 358, "SENSOR TOWER, PLAYSTATION, NOV 19–29 VS 11 DAYS BEFORE", 19, MUTED, font=L)
+    b += t(400, 386, "GTA VI: ~55M COPIES, ~$4.81B BY NOV 30 (ESTIMATE)", 20, INK, font=L)
+    return fig(b, "Bar chart of Sensor Tower estimates: in the 11 days after GTA VI launched, daily players on PlayStation fell 63% for Cyberpunk 2077, 57% for Battlefield 6 and Ghost of Yotei, 56% for Call of Duty and 26% for Roblox. Sensor Tower estimates GTA VI at about 55 million copies and $4.81 billion by November 30")
+
+
+def three_eggs():
+    b = t(400, 62, "THREE NEW FINDS", 34)
+    cards = [("NOON–2PM", ("OCEAN BEACH", "APARTMENT"), "LITTLE FRIEND"), ("RANDOM", ("ON THE", "ROAD"), "2022 MODELS"), ("LUMMOX", ("COUNTY", "TOWN"), "GRAYSON")]
+    for i, (top, sub, foot) in enumerate(cards):
+        x = 40 + i * 245
+        b += panel(x, 92, 225, 250)
+        b += t(x + 112, 150, top, 30, SUN)
+        b += t(x + 112, 200, sub[0], 24, INK, font=L) + t(x + 112, 230, sub[1], 24, INK, font=L)
+        b += f'<line x1="{x + 40}" y1="262" x2="{x + 185}" y2="262" stroke="{PINK}" stroke-width="3"/>'
+        b += t(x + 112, 306, foot, 24, MUTED, font=L)
+    b += t(400, 384, "A SCARFACE NOD · THE 2022 LEAK MODELS · A REAL TOWN", 19, MUTED, font=L)
+    return fig(b, "Three GTA VI finds: a Scarface-style apartment in Ocean Beach between noon and 2pm with the Little Friend SMG, the 2022 leak versions of Jason and Lucia as a random roadside encounter, and the Lummox County town of Grayson, modelled on Bat Cave, North Carolina")
+
+
+def two_not_three():
+    b = t(400, 62, "HOW GTA VI GOT TWO LEADS", 34)
+    steps = [("3", "SEPARATE", "LIVES"), ("1", "BACK TO", "ONE LEAD"), ("2", "A COUPLE", "THE A-HA")]
+    for i, (num, a, c) in enumerate(steps):
+        x = 40 + i * 250
+        dashed = i < 2
+        b += panel(x, 92, 220, 230, dashed=dashed)
+        b += f'<text x="{x + 110}" y="200" font-family="{D}" font-size="88" fill="{"url(#aNum)" if not dashed else MUTED}" text-anchor="middle">{num}</text>'
+        b += t(x + 110, 252, a, 24, INK, font=L) + t(x + 110, 284, c, 22, SUN if not dashed else MUTED, font=L)
+        if i < 2:
+            b += f'<path d="M{x + 226} 207 l18 0 m-8 -9 l9 9 l-9 9" stroke="{PINK}" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
+    b += t(400, 362, "ROCKSTAR NORTH'S ROB NELSON", 24, SUN, font=L)
+    b += t(400, 390, "INTERVIEW WITH SLANT MAGAZINE, DEC 2026", 19, MUTED, font=L)
+    return fig(b, "Rockstar North's Rob Nelson says GTA VI was first planned with three protagonists living separate lives, then the team thought about going back to one lead, and the breakthrough was making the leads a couple, Jason and Lucia")
+
+
+def tga_noms():
+    b = t(400, 62, "THE GAME AWARDS 2026", 34)
+    b += panel(40, 92, 190, 250)
+    b += f'<text x="135" y="232" font-family="{D}" font-size="128" fill="url(#aNum)" text-anchor="middle">8</text>'
+    b += t(135, 290, "NOMINATIONS", 21, INK, font=L) + t(135, 322, "FOR GTA VI", 22, MUTED, font=L)
+    cats = ["GAME OF THE YEAR", "ACTION/ADVENTURE", "ART DIRECTION", "SCORE &amp; MUSIC", "GAME DIRECTION", "NARRATIVE", "AUDIO DESIGN", "PERFORMANCE"]
+    b += panel(250, 92, 510, 250, dashed=True)
+    for i, c in enumerate(cats):
+        col, row = i // 4, i % 4
+        x = 262 + col * 252
+        y = 140 + row * 54
+        b += star(x + 8, y - 8, 9) + t(x + 24, y, c, 19, INK, anchor="start", font=L)
+    b += t(400, 376, "WINNERS DECEMBER 10 · FAN VOTE CLOSES DECEMBER 9", 21, SUN, font=L)
+    return fig(b, "GTA VI has eight nominations at The Game Awards 2026: Game of the Year, Best Game Direction, Best Narrative, Best Art Direction, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez as Lucia, and Best Action/Adventure. Winners are announced on December 10, and fan voting closes on December 9")
+
+
+def music_fees():
+    b = t(400, 62, "WHAT GTA VI'S RADIO MUSIC REPORTEDLY COST", 30)
+    b += panel(40, 92, 330, 250)
+    b += t(205, 136, "ESTIMATED TOTAL", 22, SUN, font=L)
+    b += f'<text x="205" y="232" font-family="{D}" font-size="76" fill="url(#aNum)" text-anchor="middle">$11-16M+</text>'
+    b += t(205, 276, "LICENSED SONGS ONLY", 20, INK, font=L) + t(205, 306, "NO SCORE, NO NEW SONGS", 18, MUTED, font=L)
+    b += panel(390, 92, 370, 250, dashed=True)
+    b += t(575, 136, "FLAT FEE PER ARTIST", 22, SUN, font=L)
+    rows = [("LOWEST TIER", "BELOW GOLD", "$6,875"), ("TOP TIER", "10X PLATINUM", "$20,000")]
+    for i, (a, a2, v) in enumerate(rows):
+        y = 190 + i * 74
+        b += t(410, y, a, 20, INK, anchor="start", font=L) + t(410, y + 26, a2, 17, MUTED, anchor="start", font=L)
+        b += t(740, y + 22, v, 38, INK, anchor="end")
+    b += t(575, 330, "PAID TO ARTIST AND LABEL EACH", 17, MUTED, font=L)
+    b += t(400, 378, "THE ANKLER REPORT, DEC 3 · NOT CONFIRMED BY ROCKSTAR", 20, SUN, font=L)
+    return fig(b, "A December 3 report by The Ankler estimates that licensing GTA VI's existing radio songs cost Rockstar between 11 million and more than 16 million dollars, using flat fees per artist based on their biggest record, from 6,875 dollars at the lowest tier to 20,000 dollars at the top tier, paid to both the artist and the label. It excludes the original score and new songs. Rockstar hasn't confirmed the figures")
+
+
+def japan_charts():
+    b = t(400, 62, "GTA VI ON JAPAN'S FAMITSU CHART", 32)
+    cols = [("LAUNCH WEEK", "200,759", ["NOV 16-22", "NO. 1, PS5"], GOOD),
+            ("SECOND WEEK", "48,124", ["NOV 23-29", "STILL NO. 1"], PINK)]
+    for i, (h, big, sub, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 96, 340, 230) + t(cx, 140, h, 26, SUN, font=L)
+        b += f'<text x="{cx}" y="226" font-family="{D}" font-size="64" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        b += t(cx, 254, "BOXED COPIES", 18, MUTED, font=L)
+        for j, line in enumerate(sub):
+            b += t(cx, 284 + j * 26, line, 19, col, font=L)
+    b += t(400, 366, "PHYSICAL SALES ONLY · DIGITAL NOT COUNTED", 20, MUTED, font=L)
+    return fig(b, "GTA VI on Famitsu's Japanese chart: 200,759 boxed PS5 copies at number one in its launch week, November 16 to 22, and 48,124 more at number one in its second week, November 23 to 29. Physical sales only; digital isn't counted")
+
+
+def tenebrae_lux():
+    b = t(400, 58, "TENEBRAE LUX: THE ROAD TO THE SECRET ENDING", 28)
+    # small lighthouse, drawn in black and white like the minigame
+    b += f'<rect x="64" y="96" width="150" height="250" rx="12" fill="#0b0b0b" stroke="{INK}" stroke-opacity=".5" stroke-width="2"/>'
+    b += f'<polygon points="122,300 156,300 150,170 128,170" fill="{INK}"/>'
+    b += f'<rect x="124" y="148" width="30" height="22" fill="#0b0b0b" stroke="{INK}" stroke-width="3"/>'
+    b += f'<polygon points="120,148 158,148 139,128" fill="{INK}"/>'
+    b += f'<polygon points="154,156 214,130 214,184" fill="{INK}" fill-opacity=".25"/>'
+    b += f'<rect x="64" y="300" width="150" height="46" rx="0" fill="{MUTED}" fill-opacity=".25"/>'
+    b += t(139, 334, "IN-GAME GAME", 16, INK, font=L)
+    steps = [("1", "FIND 11 NOTES", "SOME SPAWN AT RANDOM"), ("2", "CRACK THE PHONE CODES", "MOON PHASES, PAGES, KABBALAH"),
+             ("3", "OPEN THE PIER DOOR", "THEN BEAT IT IN ABOUT 20 MIN")]
+    for i, (n, a, s) in enumerate(steps):
+        y = 96 + i * 86
+        b += panel(240, y, 520, 72)
+        b += f'<circle cx="282" cy="{y + 36}" r="22" fill="url(#aBar)"/>' + t(282, y + 47, n, 28, BG)
+        b += t(322, y + 34, a, 26, INK, anchor="start") + t(322, y + 60, s, 18, MUTED, anchor="start", font=L)
+    b += t(400, 382, "OPTIONAL MINIGAME SECRET · AS REPORTED BY KOTAKU, DEC 3", 20, SUN, font=L)
+    return fig(b, "How to reach the secret ending of Tenebrae Lux, the black-and-white puzzle game you can play on Jason's JoyStation in GTA VI: find 11 hidden notes, some of which appear at random; use them to crack phone codes based on moon phases, page numbers and Kabbalah terms; open the door at the end of the pier; then beat the game again in about 20 minutes")
