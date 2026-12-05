@@ -96,6 +96,7 @@ REVIEWS = page("/reviews/", "Before you buy", "GTA 6 reviews: what critics say",
     <li><b>Perfect scores:</b> IGN, VICE, Push Square and Cultured Vultures gave 10/10, and Creative Bloq gave 5/5.</li>
   </ul>
   <p>For comparison, GTA IV has a 98 and GTA V a 97.</p>
+  <p><b>Update, December 6:</b> GTA VI still has a 99, from 163 PS5 and 14 Xbox reviews as of December 1. Guinness World Records named it the most critically acclaimed game ever on December 1, but a few lower reviews have since put Ocarina of Time back at No. 1 on Metacritic's all-time list. Both show 99. <a href="/news/gta-6-guinness-world-record-metacritic-ocarina-of-time/">Why the order changed</a>.</p>
   <h2>In one line</h2>
   <p>Critics love the world, the driving and Jason and Lucia's story. The common complaints are fiddly controls, clunky small guns, slow later chapters and the 30 fps cap. Our <a href="/news/gta-6-reviews-metacritic-99/">full reviews round-up</a> has who said what.</p>
   <h2>What about bugs?</h2>

@@ -389,17 +389,18 @@ def trading_cards():
     b = t(400, 62, "GTA VI TRADING CARDS, FOR REAL", 34)
     cols = [("EACH BOX", "16", ["FOUR PACKS OF", "FOUR CARDS"]),
             ("RAREST", "1/1", ["GOLD LEGEND", "PARALLEL"]),
-            ("RELEASE", "DEC", ["2026, PRICE", "NOT ANNOUNCED"])]
+            ("OUT", "DEC 18", ["EXPECTED · BOXES", "$250 TO $300"])]
     for i, (h, big, sub) in enumerate(cols):
         cx = 152 + i * 248
         b += panel(cx - 112, 96, 224, 270)
         b += f'<rect x="{cx - 46}" y="162" width="92" height="122" rx="8" fill="none" stroke="{SUN}" stroke-opacity=".35" stroke-width="3" transform="rotate(-8 {cx} 223)"/>'
         b += t(cx, 140, h, 22, SUN, font=L)
-        b += f'<text x="{cx}" y="250" font-family="{D}" font-size="84" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        size = 84 if len(big) <= 3 else 60
+        b += f'<text x="{cx}" y="250" font-family="{D}" font-size="{size}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
         for j, line in enumerate(sub):
             b += t(cx, 306 + j * 28, line, 20, MUTED, font=L)
-    b += t(400, 390, "PANINI AMERICA WITH ROCKSTAR GAMES", 18, PINK, font=L)
-    return fig(b, "Panini's GTA VI Sports Trading Card Collection: four packs of four cards per box, numbered parallels down to a one-of-one Gold Legend, out in December 2026 with no price announced yet")
+    b += t(400, 390, "PANINI AMERICA WITH ROCKSTAR GAMES · PRE-ORDERS OPEN", 18, PINK, font=L)
+    return fig(b, "Panini's GTA VI Sports Trading Card Collection: four packs of four cards per box, numbered parallels down to a one-of-one Gold Legend, pre-orders open since December 4 at about $250 to $300 a box, with boxes expected on December 18, 2026")
 
 
 def hidden_hats():
@@ -905,3 +906,40 @@ def marbelle_hotel():
         b += t(336, y + 34, a, 24, INK, anchor="start") + t(336, y + 60, s, 18, MUTED, anchor="start", font=L)
     b += t(400, 382, "OPTIONAL SECRET · NO STORY SPOILERS", 20, SUN, font=L)
     return fig(b, "The Marbelle Hotel secret in GTA VI: an abandoned, boarded-up hotel in Crosstown, Vice City. Go in through the side door because the front is barred, climb to the top floor where the lights go out and fog covers the city, then open the ground-floor safe with the code 955214 for a Crowex watch and some cash")
+
+
+def bnf_archive():
+    b = t(400, 58, "GTA VI GOES INTO THE ARCHIVE", 34)
+    # a hard drive on a library shelf
+    b += panel(52, 92, 300, 280)
+    for i in range(9):
+        x, h = 84 + i * 26, 76 + (i * 37) % 24
+        b += f'<rect x="{x}" y="{228 - h}" width="20" height="{h}" rx="3" fill="{PINK if i == 6 else MUTED}" fill-opacity="{.85 if i == 6 else .2 + (i % 3) * .06}"/>'
+    b += f'<line x1="70" y1="230" x2="334" y2="230" stroke="{SUN}" stroke-width="4" stroke-opacity=".6"/>'
+    b += f'<rect x="124" y="250" width="156" height="92" rx="12" fill="#2a1446" stroke="{SUN}" stroke-width="3"/>'
+    b += f'<circle cx="202" cy="296" r="28" fill="none" stroke="{SUN}" stroke-width="3" stroke-opacity=".7"/><circle cx="202" cy="296" r="6" fill="{SUN}"/>'
+    b += f'<circle cx="262" cy="330" r="4" fill="{GOOD}"/>'
+    facts = [("WHAT", "SKETCHES, WORKING BUILDS", "AND JUSTICE'S MUSIC"), ("WHERE", "BnF, FRANÇOIS-MITTERRAND", "PARIS · DECEMBER 3"),
+             ("WHO SEES IT", "ACCREDITED RESEARCHERS", "FROM EARLY 2027")]
+    for i, (h, a, s) in enumerate(facts):
+        y = 92 + i * 96
+        b += panel(376, y, 384, 82)
+        b += t(396, y + 26, h, 18, SUN, anchor="start", font=L)
+        b += t(396, y + 52, a, 20, INK, anchor="start", font=L) + t(396, y + 74, s, 18, MUTED, anchor="start", font=L)
+    return fig(b, "Rockstar has deposited GTA VI development material at the National Library of France: sketches, working builds and Justice's music, handed over at the François-Mitterrand site in Paris on December 3, 2026, and open to accredited researchers from early 2027")
+
+
+def metacritic_99():
+    b = t(400, 58, "TWO 99s, ONE TOP SPOT", 34)
+    cols = [("GTA VI (2026)", "99", ["163 PS5 + 14 XBOX", "CRITIC REVIEWS"], "GUINNESS: MOST ACCLAIMED", PINK),
+            ("OCARINA OF TIME (1998)", "99", ["22 CRITIC", "REVIEWS"], "METACRITIC LIST: NO. 1 AGAIN", SUN)]
+    for i, (h, big, sub, tag, col) in enumerate(cols):
+        cx = 210 + i * 380
+        b += panel(cx - 170, 92, 340, 280) + t(cx, 132, h, 22, SUN, font=L)
+        b += f'<rect x="{cx - 62}" y="150" width="124" height="112" rx="16" fill="none" stroke="{col}" stroke-width="4"/>'
+        b += f'<text x="{cx}" y="244" font-family="{D}" font-size="88" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 292 + j * 26, line, 20, MUTED, font=L)
+        b += t(cx, 356, tag, 18, col, font=L)
+    b += t(400, 392, "SAME ROUNDED SCORE · ORDER SET BY UNROUNDED AVERAGE", 16, MUTED, font=L)
+    return fig(b, "GTA VI and The Legend of Zelda: Ocarina of Time both have a 99 Metascore. Guinness World Records named GTA VI the most critically acclaimed game on December 1, but by December 5 Metacritic's all-time list had Ocarina back at No. 1, because the order is set by the unrounded average")

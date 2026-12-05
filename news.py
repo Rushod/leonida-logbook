@@ -8,6 +8,51 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-national-library-of-france-bnf-development-archive",
+        date="2026-12-06",
+        title="Rockstar has handed GTA 6's development files to the National Library of France",
+        desc="On December 3, Rockstar deposited a hard drive of unreleased GTA VI material at the Bibliothèque nationale de France in Paris, along with the game and Justice's music. What's in it, who can see it, and why it's a first for Rockstar.",
+        fig=art.bnf_archive,
+        body="""
+  <p>GTA VI now has a place in the same library as Victor Hugo's manuscripts. On <b>Thursday, December 3</b>, Rockstar deposited part of the game's development archive at the <b>Bibliothèque nationale de France</b> (BnF), France's national library, at a ceremony at its François-Mitterrand site in Paris, Euronews reports.</p>
+  <h2>What Rockstar handed over</h2>
+  <ul>
+    <li><b>A hard drive of development material.</b> The BnF describes it as sketches, intermediate stages and working versions of the game, material that has never been made public.</li>
+    <li><b>The finished game</b>, which French publishers have had to deposit with the BnF since 1992 anyway.</li>
+    <li><b>The music.</b> Xavier de Rosnay of Justice, who wrote the game's score, deposited it with Rockstar's VP of music Ivan Pavlovich, according to GTABoom.</li>
+  </ul>
+  <p>Rockstar's VP of technology, Alex Hadjadj, handed the files to BnF director general Philippe Lonné. Hadjadj said having the studio's work kept alongside Hugo, Proust and Colette was "an immense source of pride".</p>
+  <h2>Can you see it?</h2>
+  <p>Not online, and not yet. The BnF says the hard drive will be open to <b>researchers from early 2027</b>. Its existing game collection works the same way: titles are available to accredited researchers in the library's research rooms, not to the public on the web. Nobody has said how large the archive is or how much of the development history it covers.</p>
+  <h2>Why it matters</h2>
+  <p>The BnF has been collecting video games since 1992 and holds more than 22,000 titles. Depositing a finished game is routine. Depositing the internal files behind it is not. GTABoom points out that every earlier look at unreleased Rockstar material came from leaks. This is the first time Rockstar has chosen to hand over its own development files. For a studio that says almost nothing about how it works, that's a notable change.</p>
+  <p class="note">If you're in Paris, GTABoom says a free GTA VI display at the MK2 Bibliothèque cinema next to the library runs until December 30. Justice's <a href="/news/gta-6-justice-original-score-december-11/">GTA VI Original Score</a> is out on December 11.</p>""",
+        sources=[("Euronews: GTA VI design documents join the collections of France's national library", "https://euronews.com/2026/12/03/gta-vi-design-documents-join-collections-of-frances-national-library"),
+                 ("GTABoom: France's national library now hosts never-seen GTA 6 development files", "https://gtaboom.com/france-national-library-now-hosts-never-seen-gta-6-development-files-97d9"),
+                 ("Konbini: GTA VI, secret archives of the game are kept in a French library (French)", "https://konbini.com/internet/gta-vi-des-archives-secretes-du-jeu-sont-conservees-dans-une-bibliotheque-francaise")],
+    ),
+    dict(
+        slug="gta-6-guinness-world-record-metacritic-ocarina-of-time",
+        date="2026-12-06",
+        title="Guinness calls GTA 6 the most critically acclaimed game ever, but Ocarina of Time is back on top at Metacritic",
+        desc="Guinness World Records says GTA VI has beaten Ocarina of Time as the most critically acclaimed game. Four days later, Metacritic's all-time list put Zelda back at No. 1. Both still show a 99. Here's why the order changed.",
+        fig=art.metacritic_99,
+        body="""
+  <p>For a few weeks, GTA VI sat at the top of Metacritic's all-time list. Two things have happened since. On <b>December 1</b>, Guinness World Records published a record for GTA VI as the <b>most critically acclaimed video game ever</b>. Then on <b>December 5</b>, Screen Rant and TheGamer reported that <i>The Legend of Zelda: Ocarina of Time</i> had taken the No. 1 spot on Metacritic's "Best Games of All Time" list back.</p>
+  <h2>What Guinness counted</h2>
+  <p>Guinness bases the record on Metacritic: a <b>99</b> from <b>163 reviews on PS5</b> and <b>14 on Xbox Series X</b>, with no PC version to count yet. It says GTA VI is only the second game to reach 99, after Ocarina of Time in 1998. The 2026 Ocarina remake on Switch 2 has a 95.</p>
+  <h2>Why Metacritic's order changed</h2>
+  <p>Both games still show a <b>99</b>. Metacritic shows rounded scores but ranks games by the unrounded figure, which VGC noted when GTA VI first went ahead of Zelda on launch week. Since then, a few lower reviews have come in. Screen Rant names KeenGamer (9.3 out of 10), Metro GameCentral (9 out of 10) and Cubed3 (8 out of 10). That was enough to pull GTA VI's unrounded average just below Ocarina's, which has only 22 reviews and hasn't moved in years.</p>
+  <p>So GTA VI hasn't been "downgraded". It's the same 99, and one more strong review could swap the order again.</p>
+  <h2>User scores are a different story</h2>
+  <p>Players' scores on Metacritic tell a different story. Screen Rant puts GTA VI's user score at 6.1, against 9.1 for Ocarina. Dexerto reported on November 21 that both games were being hit with zero-score user reviews, apparently from rival fan groups, and that Metacritic doesn't check whether reviewers own the game. The PlayStation Store, where only owners can rate, showed GTA VI at 4.84 out of 5 at the time.</p>
+  <p class="note">Metacritic hasn't published the unrounded scores, so the exact gap between the two games isn't known. Our <a href="/reviews/">reviews page</a> has what critics said.</p>""",
+        sources=[("Guinness World Records: GTA VI beats Ocarina of Time to become the most critically acclaimed game ever", "https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever"),
+                 ("Screen Rant: Zelda: Ocarina of Time overtakes GTA 6 in surprise upset", "https://screenrant.com/gta-6-zelda-ocarina-time-metacritic-score-upset/"),
+                 ("VGC: Grand Theft Auto 6 is currently the highest scoring video game of all time, according to Metacritic", "https://www.videogameschronicle.com/news/grand-theft-auto-6-is-currently-the-highest-scoring-video-game-of-all-time-according-to-metacritic/"),
+                 ("Dexerto: GTA 6 and Ocarina of Time remake caught in Metacritic review bomb war", "https://dexerto.com/gaming/gta-6-and-ocarina-of-time-remake-caught-in-metacritic-review-bomb-war-3430280")],
+    ),
+    dict(
         slug="gta-6-marbelle-hotel-silent-hill-easter-egg-safe-code",
         date="2026-12-05",
         title="GTA 6's Silent Hill hotel: how to trigger the Marbelle Hotel scare and open its safe",
@@ -967,7 +1012,7 @@ POSTS = [
         slug="gta-6-panini-trading-cards-december",
         date="2026-11-24",
         title="GTA 6's in-game trading cards are becoming real Panini cards in December",
-        desc="Panini and Rockstar Games have announced an official GTA VI Sports Trading Card Collection based on the fictional athletes you collect in the game. Here's what's in a box, the rare parallels, and what isn't known yet.",
+        desc="Panini and Rockstar Games' official GTA VI Sports Trading Card Collection is up for pre-order at about $250 to $300 a box, with boxes expected on December 18. What's in a box, the rare parallels, and what isn't known yet.",
         fig=art.trading_cards,
         body="""
   <p>The trading cards you find around Leonida are getting a physical version. On November 24, Panini America announced the <b>GTA VI: Sports Trading Card Collection</b>, made with Rockstar Games. It recreates the game's fictional sports stars and teams, and VGC calls it the first officially licensed Grand Theft Auto trading card set. The news came from Panini's blog and social accounts, which tag Rockstar. We haven't seen a separate Rockstar Newswire post.</p>
@@ -980,13 +1025,16 @@ POSTS = [
     <li>Sample players named so far include Dartanyon Pearson, Carl Kasey and Maleek Rivers.</li>
   </ul>
   <h2>What isn't known yet</h2>
-  <p>Panini says the set comes out in <b>December 2026</b> but hasn't given an exact date, a price, pack odds or a list of shops. VGC notes that "there isn't currently a way to place a pre-order". Panini's product page lists it as coming soon. We'll update this post when pricing is out.</p>
+  <p><b>Update, December 6:</b> pre-orders opened on <b>December 4</b> at selected US shops, including GameStop. A hobby box is <b>$299.99 at GameStop</b> and from about $250 elsewhere, and a sealed case of 16 boxes is about $4,000 to $4,800 depending on the shop (Game Rant, Cardlines). Boxes are expected on <b>December 18</b>, though Game Rant says the date could move. You can't order directly from Panini yet, and international shipping depends on the retailer.</p>
+  <p>Cardlines says the base set has <b>70 cards</b>, including 12 short-printed Wrestling cards, and adds Dusty Pink to the parallels. The autographs and memorabilia shown on the cards are printed facsimiles, not real signatures, and there's no promise of a numbered card in every box. A full checklist and official pack odds are still to come.</p>
   <h2>The cards in the game</h2>
   <p>In GTA VI, trading cards are one of the collectibles you pick up around the map, and rare ones can be sold at pawn shops. Dexerto reports 480 cards across 18 sets, covering sports stars, comic characters and nightclub dancers. The Panini set covers only the sports side. For other ways to make money from things you find, see our <a href="/fences/">fences guide</a>.</p>""",
         sources=[("VGC: Official GTA 6 trading cards are coming next month", "https://www.videogameschronicle.com/news/official-gta-6-trading-cards-are-coming-next-month/"),
                  ("RockstarINTEL: GTA VI official trading cards announced by Panini", "https://rockstarintel.com/gta-vi-official-trading-cards-announced-by-panini/"),
                  ("Heavy: GTA 6 Panini trading cards, release date, parallels and details", "https://heavy.com/sports/cards/gta-6-panini-trading-cards/"),
-                 ("Dexerto: Rockstar is turning GTA 6's in-game trading cards into real collectibles", "https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/")],
+                 ("Dexerto: Rockstar is turning GTA 6's in-game trading cards into real collectibles", "https://www.dexerto.com/gta/rockstar-is-turning-gta-6s-in-game-trading-cards-into-real-collectibles-3431102/"),
+                 ("Game Rant: GTA 6 trading cards can be pre-ordered now", "https://gamerant.com/gta-6-trading-cards-panini-preorder-price-release/"),
+                 ("Cardlines: 2026 Panini Grand Theft Auto VI Trading Card Collection checklist", "https://cardlines.com/2026-panini-grand-theft-auto-vi-trading-card-collection-checklist/")],
     ),
     dict(
         slug="gta-6-biggest-playstation-launch-39-million-players",
