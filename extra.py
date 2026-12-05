@@ -47,6 +47,7 @@ ACTIVITIES = page("/activities/", "Things to do", "GTA 6 activities and mini-gam
     <li><b>Hidden hats.</b> A secret block in Lummox County drops Mario and Luigi-style caps for Jason and Lucia, and a Port Gellhorn yard sale sells an Arthur Morgan-style cowboy hat. See <a href="/news/gta-6-mario-luigi-caps-arthur-morgan-hat/">where to find them</a>.</li>
     <li><b>A storm drain with four turtles.</b> At night in East Lummox County, south of Lake Tallaloko, four turtles and a rat share pizza beside a drain of green ooze. See <a href="/news/gta-6-ninja-turtles-storm-drain-easter-egg/">where to find it</a>.</li>
     <li><b>The Scarface apartment.</b> Between 12pm and 2pm, a locked door in an East Ocean Beach apartment block starts a short scene and opens a room with the Little Friend W-10 SMG. Not for the squeamish. See <a href="/news/gta-6-scarface-little-friend-leak-jason-lucia-grayson-bat-cave/">how it works</a>.</li>
+    <li><b>The Marbelle Hotel.</b> Climb to the top floor of a boarded-up hotel in Crosstown for a Silent Hill-style scare, then open the ground-floor safe for a Crowex watch. See <a href="/news/gta-6-marbelle-hotel-silent-hill-easter-egg-safe-code/">how to trigger it</a>.</li>
     <li><b>Eating out.</b> Burger Shot and Cluckin' Bell have drive-thrus, or you can walk inside.</li>
   </ul>
   <p>Tick activities off as you try them in the <a href="/tracker/">progress tracker</a>.</p>""")

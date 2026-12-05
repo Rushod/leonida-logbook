@@ -8,6 +8,42 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-marbelle-hotel-silent-hill-easter-egg-safe-code",
+        date="2026-12-05",
+        title="GTA 6's Silent Hill hotel: how to trigger the Marbelle Hotel scare and open its safe",
+        desc="An abandoned hotel in Crosstown hides GTA VI's most Silent Hill-like secret: the lights die, red writing covers the walls and fog swallows Vice City. Where it is, how to trigger it, the safe code and what's inside.",
+        fig=art.marbelle_hotel,
+        body="""
+  <p>Not every GTA VI secret needs a puzzle chain. The <b>Marbelle Hotel</b> just needs you to walk upstairs. It's an abandoned, boarded-up hotel in Vice City, and what happens on its top floor is a short, scripted horror scene that guide writers at VGC, GTABoom and Gfinity all compare to <i>Silent Hill</i>. There are no enemies and no fight, and at the end there's a safe with a reward in it.</p>
+  <h2>Where it is</h2>
+  <p>The hotel is in southern <b>Crosstown</b>, on NW 8th Street. Look for a three-storey building with boarded-up windows and a For Sale sign. VGC puts it near the Nine1Nine nightclub and about a block east of the Pawn &amp; Gun store, and GTABoom and Gfinity both mention the Pizza Pete next door. The front entrance is barred, so go round to the side door off the alley. It's dark inside, so bring a flashlight.</p>
+  <h2>How to trigger it</h2>
+  <ol>
+    <li>Go in through the side door. Note the keypad safe by the stairs on the ground floor.</li>
+    <li>Climb to the top floor and head for the stairwell up to the roof.</li>
+    <li>Keep going until a door opens or shuts by itself. The scene starts on its own.</li>
+    <li>When it's over, kick the door open and go out onto the roof. A realtor's notepad there has the safe code.</li>
+  </ol>
+  <p>None of the guides found a time-of-day or story requirement. GTABoom triggered it at about 7:40pm in-game, as Lucia.</p>
+  <details class="spoiler"><summary>Spoiler: what happens on the top floor</summary>
+  <p>The lights flicker and go out, red writing and a circular symbol appear on the walls and ceiling, and you hear whispers. From the roof, Vice City has disappeared under thick fog, which fades as you move away from the building. GTABoom says that if your partner was with you, they vanish from your side and start texting you, worried.</p>
+  </details>
+  <h2>The safe code and what's inside</h2>
+  <p>The code is <b>955214</b>. It's painted in red on the left stairwell wall during the scene and written on the notepad on the roof. VGC and GTABoom both give 955214. Gfinity prints an extra digit, which looks like a typo. Go back to the ground floor and enter it on the keypad.</p>
+  <ul>
+    <li><b>A Crowex Ambassador "Breakfast" watch.</b> All three guides list it.</li>
+    <li><b>Cash:</b> a few hundred dollars. GTABoom got $386 and Gfinity $234, so the amount may vary.</li>
+    <li><b>A Death of Swallow trading card</b> upstairs, which GTABoom says counts towards the Legends of Ratface set. Gfinity also lists it, plus a steel pipe you can pick up as a melee weapon.</li>
+  </ul>
+  <p>If you only want the reward, you can type the code in as soon as you walk in. Every guide we read says the scare is worth seeing once first.</p>
+  <p class="note">This is an optional secret, not part of the story. Rockstar hasn't commented on it, and the exact cash amount and any trophy link aren't confirmed.</p>
+  <p>More of Leonida's horror side: the <a href="/news/gta-6-hidden-stat-boost-missions/">Circles of Hell garage in Port Gellhorn</a>, the <a href="/news/gta-6-bigfoot-skunk-ape-kirk-questline/">Skunk Ape questline</a> and <a href="/news/gta-6-leonidan-supremacy-mystery-evergreen-cabin/">the four horses mystery</a>.</p>""",
+        sources=[("VGC: GTA 6 Marbelle Hotel location and safe code, how to find the Silent Hill Easter egg", "https://www.videogameschronicle.com/guide/gta-6-marbelle-hotel-location-and-safe-code-how-to-find-the-silent-hill-easter-egg/"),
+                 ("GTABoom: How to trigger the GTA 6 Silent Hill Easter egg at the Marbelle Hotel", "https://www.gtaboom.com/how-to-trigger-the-gta-6-silent-hill-easter-egg-at-the-marbelle-hotel-4f21"),
+                 ("Gfinity: GTA 6, how to find the Silent Hill Easter egg and Marbelle Hotel safe code", "https://www.gfinityesports.com/article/gta-6-how-to-find-the-silent-hill-easter-egg-marbelle-hotel-safe-code"),
+                 ("Dread Central: GTA VI is hiding a horror game", "https://www.dreadcentral.com/gaming/598519/gta-6-horror-easter-eggs-2/")],
+    ),
+    dict(
         slug="gta-6-tenebrae-lux-secret-ending-11-notes",
         date="2026-12-05",
         title="GTA 6's in-game puzzle game Tenebrae Lux has a secret ending: 11 notes, three phone codes and a 20-minute run",
@@ -638,8 +674,9 @@ POSTS = [
   </details>
   <h2>Circles of Hell: health</h2>
   <p>Around midnight, look for an open garage in Port Gellhorn lit up in red. Go inside with the people there. As well as the health boost, you get a shotgun and a T-shirt.</p>
+  <p><b>Update, December 5:</b> GTABase has a full walkthrough. The garage belongs to a brown-yellow house one block south of the water tower in northern Port Gellhorn, and two metalheads, Belzabub and Dave, are inside late at night (GTABase says around midnight to 1am; Dread Central says between midnight and 4am). Pick the "Having Fun?" option, get in the back of the van that turns up, then choose "Look Into the Fire". You don't need your own weapons. The shotgun is the <b>Hellspawn Comshot 12</b>, the T-shirt is the Circles of Hell top, and Satan-themed tattoos unlock at tattoo parlours. If the garage stays shut, GTABase suggests a nearby random event may be blocking it: leave, sleep until midnight and try again, or come back another day.</p>
   <details class="spoiler"><summary>Spoiler: what's in the garage</summary>
-  <p>The mission ends with a fight against "the devil".</p>
+  <p>The mission ends with a fight against "the devil". You shoot your way through a hellscape, through a green portal and past giant ribcages to a throne. GTABase says the boss can only be hurt while his health bar is red: when it's black, clear the minions around him first, and repeat. If you die, an "Eat" option at the throne restarts the fight. The shotgun is beside the ruined throne when you come round.</p>
   </details>
   <h2>Mushroom obstacle course: stamina and a tattoo</h2>
   <p>Go to the logging yard at Lake Tallaloko, north of Milliport, and climb into the yellow shipping crate. GamesRadar's writer found it open, but says a reader needed a cutting tool to get in. Finishing the course gives a stamina boost and a new tattoo.</p>
@@ -651,7 +688,9 @@ POSTS = [
         sources=[("GamesRadar+: All the GTA 6 stat boost missions we've found", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/"),
                  ("GamesRadar+: GTA 6 alien abduction mission", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/"),
                  ("Windows Central: How to start and complete The Final Flush hidden side mission in GTA 6", "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase"),
-                 ("GTABase: The Final Flush", "https://www.gtabase.com/gta-6/strangers/the-final-flush")],
+                 ("GTABase: The Final Flush", "https://www.gtabase.com/gta-6/strangers/the-final-flush"),
+                 ("GTABase: How to fight Satan in GTA 6", "https://gtabase.com/gta-6/articles/how-to-fight-satan-in-gta-6"),
+                 ("Dread Central: GTA VI is hiding a horror game", "https://www.dreadcentral.com/gaming/598519/gta-6-horror-easter-eggs-2/")],
     ),
     dict(
         slug="gta-6-rockstar-uk-union-vote-result",

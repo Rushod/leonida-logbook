@@ -878,3 +878,30 @@ def tenebrae_lux():
         b += t(322, y + 34, a, 26, INK, anchor="start") + t(322, y + 60, s, 18, MUTED, anchor="start", font=L)
     b += t(400, 382, "OPTIONAL MINIGAME SECRET · AS REPORTED BY KOTAKU, DEC 3", 20, SUN, font=L)
     return fig(b, "How to reach the secret ending of Tenebrae Lux, the black-and-white puzzle game you can play on Jason's JoyStation in GTA VI: find 11 hidden notes, some of which appear at random; use them to crack phone codes based on moon phases, page numbers and Kabbalah terms; open the door at the end of the pier; then beat the game again in about 20 minutes")
+
+
+def marbelle_hotel():
+    b = t(400, 58, "THE MARBELLE HOTEL, CROSSTOWN", 32)
+    # boarded-up three-storey hotel in the fog
+    b += f'<rect x="64" y="96" width="170" height="250" rx="12" fill="{BG}" fill-opacity=".6" stroke="#ffffff" stroke-opacity=".28" stroke-width="2"/>'
+    b += f'<rect x="92" y="150" width="114" height="170" fill="#2a1446" stroke="{MUTED}" stroke-width="3"/>'
+    for r in range(3):
+        for c in range(2):
+            x, y = 104 + c * 52, 162 + r * 50
+            b += f'<rect x="{x}" y="{y}" width="38" height="34" fill="#0b0618"/>'
+            b += f'<line x1="{x - 2}" y1="{y + 8}" x2="{x + 40}" y2="{y + 26}" stroke="{SUN}" stroke-width="4" stroke-opacity=".7"/>'
+    b += f'<rect x="92" y="132" width="114" height="20" fill="{PINK}" fill-opacity=".85"/>'
+    b += t(149, 148, "MARBELLE", 16, BG, font=L)
+    b += f'<circle cx="190" cy="120" r="9" fill="{PINK}"/><circle cx="114" cy="120" r="5" fill="{PINK}" fill-opacity=".7"/>'
+    for i in range(3):
+        y = 296 + i * 16
+        b += f'<rect x="64" y="{y}" width="170" height="14" fill="{INK}" fill-opacity="{.12 + i * .08}"/>'
+    steps = [("1", "GO IN THE SIDE DOOR", "THE FRONT IS BARRED"), ("2", "CLIMB TO THE TOP FLOOR", "LIGHTS OUT, FOG ROLLS IN"),
+             ("3", "OPEN THE GROUND-FLOOR SAFE", "CODE 955214 · WATCH AND CASH")]
+    for i, (n, a, s) in enumerate(steps):
+        y = 96 + i * 86
+        b += panel(258, y, 502, 72)
+        b += f'<circle cx="298" cy="{y + 36}" r="22" fill="url(#aBar)"/>' + t(298, y + 47, n, 28, BG)
+        b += t(336, y + 34, a, 24, INK, anchor="start") + t(336, y + 60, s, 18, MUTED, anchor="start", font=L)
+    b += t(400, 382, "OPTIONAL SECRET · NO STORY SPOILERS", 20, SUN, font=L)
+    return fig(b, "The Marbelle Hotel secret in GTA VI: an abandoned, boarded-up hotel in Crosstown, Vice City. Go in through the side door because the front is barred, climb to the top floor where the lights go out and fog covers the city, then open the ground-floor safe with the code 955214 for a Crowex watch and some cash")
