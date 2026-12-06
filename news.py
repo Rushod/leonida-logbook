@@ -8,6 +8,62 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-horror-secrets-la-llorona-christine-gliding-man",
+        date="2026-12-07",
+        title="GTA 6 after dark: a crying ghost on a Lummox County road, Stephen King's Christine and the unsolved Gliding Man",
+        desc="Three of GTA VI's creepiest secrets: how to meet the La Llorona-style ghost woman and get rid of the haunted car she leaves you, where the red 'possessed' car sits, and what the fire tower logbooks say about the Gliding Man.",
+        fig=art.horror_secrets,
+        body="""
+  <p>Rockstar has never been shy about horror in an open world, and Leonida's north has turned out to be the spooky part of the map. Players have already found <a href="/news/gta-6-bigfoot-skunk-ape-kirk-questline/">Bigfoot</a> and a <a href="/news/gta-6-marbelle-hotel-silent-hill-easter-egg-safe-code/">Silent Hill-style hotel</a>. Here are three more, all optional and free of story spoilers.</p>
+  <h2>The crying woman (Lummox County)</h2>
+  <p>Players call her the Ghost Lady or <b>La Llorona</b>, after the weeping woman of Latin American folklore. GTA BOOM and NoobFeed give the same steps:</p>
+  <ul>
+    <li><b>Where:</b> the road directly north of the <b>Killtelligence Provisions</b> marker in Lummox County, near Mount Kalaga. Bret Vogel's marker shows up after he texts Jason in Chapter 2. Some players have also met her on back roads around Grayson.</li>
+    <li><b>When:</b> between <b>1am and 4am</b> on the game clock.</li>
+    <li><b>How:</b> use Split Up so you're alone, then drive the road slowly in a car. The engine cuts out, a pale woman crawls onto the bonnet and up to the windscreen, and she vanishes. Get out to use the Call Out prompt, then get back in for one last scare from the passenger seat.</li>
+  </ul>
+  <p>There's no cash or trophy for it. GTA BOOM says the car you were driving stays haunted, and she can turn up in it again. The only fixes found so far are selling the car or destroying it, so don't do this in a car you've paid to register.</p>
+  <h2>Christine (North Leonard County)</h2>
+  <p>Dread Central and Dexerto found a nod to Stephen King's <i>Christine</i>, and John Carpenter's 1983 film of it, in a small garage across from a farmhouse in <b>North Leonard County</b>. Open the door and there's a cherry-red car with chrome trim, a white roof and headlights that glow red. The plate reads <b>P05 ESD</b>. Read it out loud. Dread Central says you can take it for a drive.</p>
+  <h2>The Gliding Man (Mount Kalaga)</h2>
+  <p>This one has no ending yet. Gfinity has followed the trail across four fire lookout towers around Mount Kalaga: <b>Stone Hills</b>, <b>Kalaga</b>, <b>Switchback</b> and <b>Moreau</b>. Their rangers' logbooks tell a story over a week in June: strange radio signals from Moreau, campfires nobody can explain, a ranger asking who "the gliding man" is, and then a fire at Moreau at 3am on June 16. Moreau's radio only works at night, and the noises get louder towards 3am.</p>
+  <ul>
+    <li>A note at the top of Stone Hills tower gives a shed code. Gfinity says the shed keypads only worked for them at night.</li>
+    <li>The towers give small rewards: tattoo designs to scan at Stone Hills, and cash plus a trading card at Kalaga.</li>
+  </ul>
+  <p class="note">As of December 6, nobody has found an encounter or a reward at the end of the Gliding Man trail. Some players link it to Leonida's UFO sightings, but nothing in the game confirms that yet. We'll update this post if someone solves it.</p>
+  <p>More secrets are listed on <a href="/activities/">things to do in Leonida</a>.</p>""",
+        sources=[("GTA BOOM: How to trigger the GTA 6 Ghost Lady in Lummox County", "https://www.gtaboom.com/how-to-trigger-the-gta-6-ghost-lady-in-lummox-county-9d7f"),
+                 ("NoobFeed: How to find the Ghost Lady easter egg in GTA 6", "https://www.noobfeed.com/articles/gta-6-ghost-lady-easter-egg"),
+                 ("Dread Central: GTA VI hides a Christine easter egg, and the license plate gives it away", "https://www.dreadcentral.com/gaming/599646/gta-vi-christine-car-easter-egg/"),
+                 ("Dexerto: Christine (Stephen King) easter egg", "https://dexerto.com/wikis/gta-6/easter-eggs/christine-stephen-king"),
+                 ("Gfinity: GTA 6 Gliding Man easter egg explained, all clues and locations so far", "https://www.gfinityesports.com/article/gta-6-gliding-man-easter-egg-explained-all-clues-and-locations-so-far")],
+    ),
+    dict(
+        slug="gta-6-33000-unique-npcs-1000-enterable-buildings",
+        date="2026-12-07",
+        title="Rockstar puts numbers on Leonida: more than 33,000 unique NPCs and 1,000 buildings you can enter",
+        desc="Rockstar's Rob Nelson gave The Washington Post the first hard figures for GTA VI's world: 33,000+ unique NPCs, 1,000+ enterable buildings and 100+ bars. What the numbers mean, and what they don't.",
+        fig=art.npc_numbers,
+        body="""
+  <p>Rockstar rarely gives out numbers about its worlds, but Rob Nelson, its head of development, has now done it for GTA VI. In an interview with The Washington Post's Gene Park, reported by GTA BOOM and Notebookcheck on December 3, he gave three figures:</p>
+  <ul>
+    <li><b>More than 33,000 unique NPCs</b> who can start an interaction with you on their own, not just walk past.</li>
+    <li><b>More than 1,000 buildings</b> you can go inside.</li>
+    <li><b>More than 100 bars.</b></li>
+  </ul>
+  <p>Nelson's summary of the idea, as GTA BOOM quotes it: "There's no background characters. There's only foreground that you're not looking at right now."</p>
+  <h2>How Rockstar got there</h2>
+  <p>Nelson said the bars and clubs came out of research, including trips to Miami that started in 2015, and that the team watched how people in different Miami neighbourhoods behave. He also said Rockstar stopped adding new places to the map about a year before launch.</p>
+  <p>This fits what other Rockstar developers have said since launch. The animation team told IGN it built a separate team so characters of very different sizes and body types could share animations, and Rockstar's own <a href="/news/gta-6-rockstar-developer-notes-play-without-guides/">developer notes</a> mention more than 1,000 NPC routines.</p>
+  <h2>What the numbers don't tell you</h2>
+  <p class="note">Rockstar hasn't said how it counts a "unique" NPC, so 33,000 may not mean 33,000 completely different people with their own faces and voices. It's also a different figure from the 600,000+ NPC animations Rockstar mentioned before launch. And "enterable" can mean anything from a corner shop to a full mansion.</p>
+  <p>Still, it explains why players keep stumbling into side stories. Our <a href="/activities/">things to do</a> page collects the ones worth finding, and the <a href="/map/">map</a> has the places.</p>""",
+        sources=[("GTA BOOM: Rob Nelson puts a number on GTA 6 NPCs and enterable buildings for the first time", "https://www.gtaboom.com/rob-nelson-puts-a-number-on-gta-6-npcs-and-enterable-buildings-for-the-first-time-aba6"),
+                 ("Notebookcheck: GTA 6 unique NPC count revealed", "https://www.notebookcheck.net/GTA-6-unique-NPC-count-revealed-and-it-s-insane.1467166.0.html"),
+                 ("PC Gamer: GTA 6 needed a dedicated team to make sure all its different body types could share animations", "https://www.pcgamer.com/uk/games/grand-theft-auto/gta-6-needed-a-dedicated-team-to-make-sure-all-its-different-body-types-could-share-animations-it-was-a-huge-team-effort/")],
+    ),
+    dict(
         slug="gta-6-special-cars-spiderweb-coquette-growler-gold-cars",
         date="2026-12-06",
         title="GTA 6's special cars behind locked doors: the Spiderweb Coquette, Vanessa's Growler and three gold cars",

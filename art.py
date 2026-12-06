@@ -967,3 +967,40 @@ def special_cars():
         b += t(344, y + 36, a, 24, INK, anchor="start") + t(344, y + 64, s, 18, MUTED, anchor="start", font=L)
     b += t(400, 392, "FREE TO TAKE · NO STORY SPOILERS", 18, SUN, font=L)
     return fig(b, "Special cars hidden behind locked doors in GTA VI: the Spiderweb Coquette in a Key Lento garage opened with a date from a picture, Vanessa's Growler in a La Perle garage unlocked through a Chapter 3 laptop puzzle, and three gold cars, the Lustrous Toros, Gold Rush Tempesta and Gilded Dubsta, taken with the key cloner")
+
+
+def horror_secrets():
+    b = t(400, 58, "LEONIDA AFTER DARK", 36)
+    # a moon over dark pines
+    b += panel(40, 92, 220, 280)
+    b += f'<circle cx="150" cy="170" r="46" fill="{INK}" fill-opacity=".9"/><circle cx="170" cy="158" r="40" fill="#2a1446"/>'
+    for i in range(5):
+        x = 62 + i * 40
+        h = 90 + (i * 23) % 40
+        b += f'<polygon points="{x},{352} {x + 18},{352 - h} {x + 36},{352}" fill="#0b0618" stroke="{PINK}" stroke-opacity=".5" stroke-width="2"/>'
+    rows = [("THE CRYING WOMAN", "LUMMOX COUNTY ROAD · 1 TO 4 AM"),
+            ("A RED CAR CALLED CHRISTINE", "FARM GARAGE · N. LEONARD COUNTY"),
+            ("THE GLIDING MAN", "FOUR FIRE TOWERS · STILL UNSOLVED")]
+    for i, (a, s) in enumerate(rows):
+        y = 92 + i * 96
+        b += panel(284, y, 476, 82)
+        b += f'<circle cx="316" cy="{y + 41}" r="12" fill="{[PINK, SUN, MUTED][i]}"/>'
+        b += t(344, y + 36, a, 24, INK, anchor="start") + t(344, y + 64, s, 18, MUTED, anchor="start", font=L)
+    b += t(400, 392, "OPTIONAL SECRETS · NO STORY SPOILERS", 18, SUN, font=L)
+    return fig(b, "Three horror secrets in GTA VI: a crying ghost woman on a Lummox County road between 1 and 4 in the morning, a red car styled on Stephen King's Christine in a North Leonard County farm garage, and the still-unsolved Gliding Man mystery across four fire lookout towers around Mount Kalaga")
+
+
+def npc_numbers():
+    b = t(400, 58, "LEONIDA BY THE NUMBERS", 36)
+    cols = [("33,000+", "UNIQUE NPCs", "WHO CAN START SOMETHING"),
+            ("1,000+", "BUILDINGS", "YOU CAN WALK INTO"),
+            ("100+", "BARS", "BUILT FROM MIAMI RESEARCH")]
+    for i, (big, a, s) in enumerate(cols):
+        cx = 146 + i * 254
+        b += panel(cx - 116, 96, 232, 262)
+        b += f'<text x="{cx}" y="208" font-family="{D}" font-size="{60 if i == 0 else 68}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        b += t(cx, 262, a, 26, INK)
+        b += t(cx, 300, s.split(" ", 2)[0] + " " + s.split(" ", 2)[1], 18, MUTED, font=L)
+        b += t(cx, 324, s.split(" ", 2)[2], 18, MUTED, font=L)
+    b += t(400, 392, "ROB NELSON, ROCKSTAR, TO THE WASHINGTON POST", 18, SUN, font=L)
+    return fig(b, "Rockstar's Rob Nelson told The Washington Post that GTA VI has more than 33,000 unique NPCs who can engage the player on their own, more than 1,000 buildings you can enter and more than 100 bars")
