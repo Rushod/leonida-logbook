@@ -8,6 +8,49 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-special-cars-spiderweb-coquette-growler-gold-cars",
+        date="2026-12-06",
+        title="GTA 6's special cars behind locked doors: the Spiderweb Coquette, Vanessa's Growler and three gold cars",
+        desc="Some of GTA VI's best cars aren't for sale. They sit in garages that open with a code or a cloned key. Where to find the Spider-Man-style Spiderweb Coquette, the pink Growler and the gold Toros, Tempesta and Dubsta, and how to keep them.",
+        fig=art.special_cars,
+        body="""
+  <p>GTA VI hides a few one-off cars around Leonida that you won't find in traffic or in a showroom. Over the past two weeks, several guide sites have tracked them down. Here are five of them, with the outlets that found them. They're free to take, and you don't need story spoilers to find them.</p>
+  <h2>Spiderweb Coquette (Key Lento)</h2>
+  <p>A Corvette-style <b>Invetero Coquette</b> with a custom spiderweb finish, which HotCars calls the game's Spider-Man car. Gfinity and Gamesfuze both put it in a locked garage under a <b>party house on Dolphin Drive in Key Lento</b>, in the Leonida Keys.</p>
+  <ul>
+    <li>Take the outside stairs up into the house. A framed picture inside is dated <b>9/23/19</b>.</li>
+    <li>Type that date into the garage keypad downstairs as <b>092319</b>, and the car is yours.</li>
+    <li>Gfinity says registering it costs <b>$8,750</b>, and a fence pays $11,200 for it. It's one of the quickest cars in the game, so keep it.</li>
+  </ul>
+  <h2>Vanessa's Growler (La Perle)</h2>
+  <p>A pink <b>Pfister Growler</b> in a garage on <b>Del Rio Boulevard in La Perle</b>, right next to Auntie's Place and across the freeway from Bayside. KeenGamer says the keypad sits under the pink bow graffiti beside the door. The code comes from a laptop puzzle in the Bayside Apartments flat, which you can do from <b>Chapter 3</b>: clues around the flat give you the password, and a message on the laptop gives you the garage code.</p>
+  <details class="spoiler"><summary>Show the garage code</summary><p>KeenGamer and GTABoom both give the code as <b>92665</b>.</p></details>
+  <h2>The three gold cars</h2>
+  <p>Three solid gold cars are parked at expensive addresses. All three need the <b>key cloner</b>, which Randy gives you in the Chapter 3 mission <a href="/walkthrough/steal-the-zorrusso-for-randy/">Steal the Zorrusso for Randy</a>.</p>
+  <ul>
+    <li><b>Pegassi Lustrous Toros</b>, an Urus-style SUV. KeenGamer puts it in a mansion garage on <b>Casanova Island</b> in Vice-Dale County. Climb the black gate and lift the white garage door on the left of the house.</li>
+    <li><b>Pegassi Gold Rush Tempesta</b>, a Huracán-style supercar. KeenGamer finds it in the covered parking at the top of the <b>Crimson Palms Condominiums</b> in Washington Beach, or outside the Cirque de Cuisine restaurant on Shore Drive, Ocean Beach. Scan it with the WAiNK app to make sure it's the gold one.</li>
+    <li><b>Benefactor Gilded Dubsta</b>, a gold SUV. Insider Gaming says it's on <b>Starfish Island</b>, in a garage on the left side of the lake behind a mansion (not the first building). Force the double door and it's behind the right-hand side. Before the end of Chapter 3, island security is a problem, so come in by boat from the back or take a taxi.</li>
+  </ul>
+  <h3>Keeping them</h3>
+  <p>The Toros and the Tempesta have <b>Advanced Trackers</b>, so you can't register them straight away. KeenGamer says you first need Randy's job to steal a '64 Declasse Mamba GT, which lets Pay 'n' Spray register tracked cars. Then lose your wanted level and register the car from the Services menu. The Toros costs <b>$29,900</b> to register. Insider Gaming says the Dubsta has no tracker, so you can register it at once.</p>
+  <p class="note">Insider Gaming says the three gold cars together complete a challenge called <b>Blinged Up</b>, and that it counts toward the platinum. We haven't seen that in a second source. PowerPyx says the game's 280 "Standout" vehicles, the group these special cars belong to, aren't needed for any trophy. Our <a href="/100-percent/">100% checklist</a> needs 70 of the 80 challenges, so even if Blinged Up counts, you can skip it.</p>
+  <h2>More cars you can't buy</h2>
+  <ul>
+    <li>A <b>Fast &amp; Furious-style green tuner</b> in a Vespucci Island garage. See <a href="/news/gta-6-easter-eggs-fast-furious-dexter/">our easter egg round-up</a>.</li>
+    <li><b>Tommy Vercetti's motorbike</b>, your reward for the Vice City portal puzzle. See <a href="/news/gta-6-secret-vice-city-portal-easter-egg/">how the portal works</a>.</li>
+  </ul>
+  <p>The <a href="/vehicles/">vehicles guide</a> lists all of them in one place, and <a href="/register-cars/">how to register cars</a> explains Pay 'n' Spray and trackers.</p>""",
+        sources=[("Gfinity: GTA 6, how to find the Spider-Man car (Spiderweb Coquette)", "https://www.gfinityesports.com/article/gta-6-how-to-find-the-spider-man-car-spiderweb-coquette"),
+                 ("Gamesfuze: GTA 6 Spiderweb Coquette car location and garage code", "https://gamesfuze.com/locations/gta-6-spiderweb-coquette-car-location-and-garage-code/"),
+                 ("Dexerto: Spiderweb Coquette (GTA 6 wiki)", "https://www.dexerto.com/wikis/gta-6/vehicles/standout/retro/spiderweb-coquette/"),
+                 ("KeenGamer: GTA 6 La Perle garage code, location and free car", "https://www.keengamer.com/articles/guides/gta-6-la-perle-garage-code-location-and-free-car/"),
+                 ("GTABoom: GTA 6 Vanessa's garage and pink Growler", "https://www.gtaboom.com/gta-6-vanessas-garage-and-pink-growler-7339"),
+                 ("KeenGamer: GTA 6 gold Lamborghini Urus and Huracan locations", "https://www.keengamer.com/articles/guides/gta-6-gold-lamborghini-urus-and-huracan-locations/"),
+                 ("Insider Gaming: How to find the gold Benefactor Gilded Dubsta in GTA 6", "https://insider-gaming.com/how-to-find-the-gold-benefactor-gilded-dubsta-in-gta-6/"),
+                 ("PowerPyx: GTA 6 all vehicles (cars)", "https://www.powerpyx.com/?p=380595")],
+    ),
+    dict(
         slug="gta-6-national-library-of-france-bnf-development-archive",
         date="2026-12-06",
         title="Rockstar has handed GTA 6's development files to the National Library of France",

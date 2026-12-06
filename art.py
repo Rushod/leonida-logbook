@@ -943,3 +943,27 @@ def metacritic_99():
         b += t(cx, 356, tag, 18, col, font=L)
     b += t(400, 392, "SAME ROUNDED SCORE · ORDER SET BY UNROUNDED AVERAGE", 16, MUTED, font=L)
     return fig(b, "GTA VI and The Legend of Zelda: Ocarina of Time both have a 99 Metascore. Guinness World Records named GTA VI the most critically acclaimed game on December 1, but by December 5 Metacritic's all-time list had Ocarina back at No. 1, because the order is set by the unrounded average")
+
+
+def special_cars():
+    b = t(400, 58, "SPECIAL CARS BEHIND LOCKED DOORS", 34)
+    # a garage door with a keypad
+    b += panel(40, 92, 220, 280)
+    b += f'<path d="M64 186 L150 128 L236 186" fill="none" stroke="{MUTED}" stroke-width="4" stroke-opacity=".6" stroke-linejoin="round"/>'
+    b += f'<rect x="76" y="186" width="148" height="160" rx="6" fill="#2a1446" stroke="{SUN}" stroke-width="3"/>'
+    for i in range(5):
+        b += f'<line x1="80" y1="{214 + i * 28}" x2="220" y2="{214 + i * 28}" stroke="{MUTED}" stroke-width="2" stroke-opacity=".35"/>'
+    b += f'<rect x="196" y="140" width="34" height="44" rx="6" fill="{BG}" stroke="{PINK}" stroke-width="3"/>'
+    for r in range(3):
+        for c in range(2):
+            b += f'<circle cx="{206 + c * 14}" cy="{152 + r * 11}" r="3" fill="{SUN if (r + c) % 2 else PINK}"/>'
+    cars = [("SPIDERWEB COQUETTE", "KEY LENTO · DATE ON A PICTURE"),
+            ("VANESSA'S GROWLER", "LA PERLE · CHAPTER 3 LAPTOP"),
+            ("TOROS, TEMPESTA, DUBSTA", "THREE GOLD CARS · KEY CLONER")]
+    for i, (a, s) in enumerate(cars):
+        y = 92 + i * 96
+        b += panel(284, y, 476, 82)
+        b += f'<circle cx="316" cy="{y + 41}" r="12" fill="{[PINK, PINK, SUN][i]}"/>'
+        b += t(344, y + 36, a, 24, INK, anchor="start") + t(344, y + 64, s, 18, MUTED, anchor="start", font=L)
+    b += t(400, 392, "FREE TO TAKE · NO STORY SPOILERS", 18, SUN, font=L)
+    return fig(b, "Special cars hidden behind locked doors in GTA VI: the Spiderweb Coquette in a Key Lento garage opened with a date from a picture, Vanessa's Growler in a La Perle garage unlocked through a Chapter 3 laptop puzzle, and three gold cars, the Lustrous Toros, Gold Rush Tempesta and Gilded Dubsta, taken with the key cloner")
