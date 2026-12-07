@@ -1004,3 +1004,29 @@ def npc_numbers():
         b += t(cx, 324, s.split(" ", 2)[2], 18, MUTED, font=L)
     b += t(400, 392, "ROB NELSON, ROCKSTAR, TO THE WASHINGTON POST", 18, SUN, font=L)
     return fig(b, "Rockstar's Rob Nelson told The Washington Post that GTA VI has more than 33,000 unique NPCs who can engage the player on their own, more than 1,000 buildings you can enter and more than 100 bars")
+
+
+def crab_clown_tunnel():
+    b = t(400, 58, "THREE MORE SECRETS", 36)
+    # a painted tunnel on a wall: brick panel, dark arch, road narrowing into it
+    b += panel(40, 92, 220, 280)
+    for r in range(7):
+        y = 110 + r * 34
+        off = 0 if r % 2 == 0 else 26
+        for c in range(5):
+            x = 52 + off + c * 52
+            if x + 44 <= 252:
+                b += f'<rect x="{x}" y="{y}" width="44" height="26" rx="3" fill="#2a1446" stroke="{PINK}" stroke-opacity=".25"/>'
+    b += f'<path d="M86 352 L86 220 A64 64 0 0 1 214 220 L214 352 Z" fill="#0b0618" stroke="{SUN}" stroke-width="3"/>'
+    b += f'<polygon points="104,352 196,352 160,236 140,236" fill="#3a3a4a"/>'
+    b += f'<line x1="150" y1="352" x2="150" y2="240" stroke="{SUN}" stroke-width="4" stroke-dasharray="14 12"/>'
+    rows = [("A GIANT CRAB", "PELICAN VALLEY · A UNIQUE SMG"),
+            ("A CLOWN IN THE LIFT", "OCEAN BEACH HOTEL · AT NIGHT"),
+            ("A TUNNEL THAT ISN'T", "VICE DECOR DISTRICT · SOLID WALL")]
+    for i, (a, s) in enumerate(rows):
+        y = 92 + i * 96
+        b += panel(284, y, 476, 82)
+        b += f'<circle cx="316" cy="{y + 41}" r="12" fill="{[PINK, SUN, MUTED][i]}"/>'
+        b += t(344, y + 36, a, 24, INK, anchor="start") + t(344, y + 64, s, 18, MUTED, anchor="start", font=L)
+    b += t(400, 392, "OPTIONAL SECRETS · NO STORY SPOILERS", 18, SUN, font=L)
+    return fig(b, "Three GTA VI secrets: a giant crab at a swamp research outpost in Pelican Valley that guards the Crabshack VF5 SMG, a killer clown scare in an Ocean Beach hotel elevator at night, and a painted tunnel on a solid wall in Vice City's Vice Decor District")

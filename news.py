@@ -8,6 +8,46 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-giant-crab-pennywise-elevator-painted-tunnel",
+        date="2026-12-07",
+        title="Three GTA 6 secrets we hadn't covered: a giant crab with a unique SMG, a killer clown in an elevator and a fake tunnel",
+        desc="A swamp research outpost in Pelican Valley hides a giant crab, two keypad codes and the Crabshack VF5 SMG. Plus the IT-style clown in an Ocean Beach hotel elevator and the Road Runner-style painted tunnel in Vice City.",
+        fig=art.crab_clown_tunnel,
+        body="""
+  <p>Players found these three in GTA VI's first week, and guides have since agreed on how they work. None of them touches the main story.</p>
+  <h2>The giant crab (Pelican Valley)</h2>
+  <p>This is the one worth your time, because it ends with a weapon you can't buy. Gfinity and KeenGamer describe the same steps.</p>
+  <ul>
+    <li><b>Where:</b> an abandoned research outpost on a small island in the swamps southwest of the Pelican Valley label on the map, north of the Keys. KeenGamer calls it Pelican Valley Outpost in Gullet Marsh, Mariana County. Take a boat, because the water is full of alligators.</li>
+    <li><b>Power first:</b> the shack is dark. Turn on the breaker box on the outside wall near the blue crab cages.</li>
+    <li><b>The puzzle:</b> a password carved into the bedroom floorboards gets you into the researcher's computer, and a note there tells you how to work out the safe code from the lab's records. The safe holds some cash and a second code for the boathouse at the end of the walkway.</li>
+    <li><b>The crab:</b> on your way out, a giant crab attacks in a short scene. You can't kill her. Break free with the on-screen prompts and she disappears into the swamp.</li>
+  </ul>
+  <details class="spoiler"><summary>Puzzle solution: the codes and the reward</summary>
+  <p>The computer password is <b>CLEAVES</b>. The note says the safe code is "double success", and the lab's records show only experiment 36 worked, so the safe code is <b>0072</b>. The note in the safe gives the boathouse code, <b>0212</b>. Inside the boathouse, next to a body, are the <b>Crabshack VF5</b> SMG and a bag of marked bills. KeenGamer puts the safe cash at about $1,100 and the marked bills at up to about $10,000, depending on where you sell them, and says there's a jet ski in the boathouse too.</p>
+  </details>
+  <h2>The clown in the elevator (Ocean Beach)</h2>
+  <p>Dread Central, VICE and NoobFeed all describe a nod to Stephen King's <i>IT</i> in a hotel on the bay side of Ocean Beach. VICE and Dread Central name it as the <b>Haymarket</b> building.</p>
+  <ul>
+    <li>Go into the lobby at night and find the elevator with an "out of order" sign and a red balloon.</li>
+    <li>Call the elevator next to it and ride it up. Balloons fill the car, the lights flicker, and a clown with a blade lunges at you before everything goes dark.</li>
+    <li>When the doors open you're in an ordinary hallway. VICE says a Carnival Ticket on the floor is a coupon for free underpants. That's the whole reward.</li>
+  </ul>
+  <p class="note">The guides disagree on the time window: VICE says 10pm to 2am, NoobFeed says 2am to 4am. If the out-of-order sign isn't there, come back at a different hour.</p>
+  <h2>The fake tunnel (Vice City)</h2>
+  <p>A mural in the <b>Vice Decor District</b> shows a road running under a bridge, painted to line up with the real street. Players compared it to Wile E. Coyote's painted tunnel in the Road Runner cartoons as soon as clips spread on November 23. Dexerto's directions: start at the Fufu clothing store and head about 160 metres southeast, towards a gas station.</p>
+  <p>It's a solid wall. Drive into it fast and you'll wreck your car and hurt Jason or Lucia. There's no reward and no hidden passage, so this one is only a joke (and a good way to fool a friend).</p>
+  <p class="note">Rockstar hasn't commented on any of these three, and it hasn't said which films or cartoons it was thinking of. The links to <i>IT</i> and the Road Runner cartoons are what players and the outlets above saw in them.</p>
+  <p>For more, see our <a href="/news/gta-6-horror-secrets-la-llorona-christine-gliding-man/">horror secrets</a>, the <a href="/weapons/">weapons guide</a> for other unique weapons, and <a href="/activities/">things to do in Leonida</a>.</p>""",
+        sources=[("Gfinity: GTA 6, how to find the giant mutant crab", "https://www.gfinityesports.com/article/gta-6-how-to-find-the-giant-mutant-crab"),
+                 ("KeenGamer: GTA 6 giant crab location and safe code", "https://www.keengamer.com/articles/guides/gta-6-giant-crab-location-and-safe-code/"),
+                 ("Dread Central: GTA 6 pays homage to IT with a creepy clown elevator encounter", "https://www.dreadcentral.com/gaming/598700/gta-6-pennywise-clown-elevator/"),
+                 ("VICE: GTA 6 Pennywise IT easter egg", "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/"),
+                 ("NoobFeed: How to find the Pennywise easter egg in GTA 6", "https://www.noobfeed.com/articles/gta-6-pennywise-easter-egg"),
+                 ("Dexerto: GTA 6 Looney Tunes easter egg, where to find the fake tunnel wall", "https://www.dexerto.com/wikis/gta-6/easter-eggs/looney-tunes-easter-egg/"),
+                 ("Analytics Insight: GTA 6's funniest easter egg can be its most unexpected road hazard", "https://www.analyticsinsight.net/news/gta-6s-funniest-easter-egg-can-be-its-most-unexpected-road-hazard")],
+    ),
+    dict(
         slug="gta-6-horror-secrets-la-llorona-christine-gliding-man",
         date="2026-12-07",
         title="GTA 6 after dark: a crying ghost on a Lummox County road, Stephen King's Christine and the unsolved Gliding Man",
@@ -1693,7 +1733,7 @@ def post_page(p):
     srcs = ""
     if p["sources"]:
         srcs = "<h2>Sources</h2><ul>" + "".join(f'<li><a href="{e(u)}" rel="noopener">{e(t)}</a></li>' for t, u in p["sources"]) + "</ul>"
-    more = "".join(f'<a class="tile" href="/news/{q["slug"]}/"><em>{nice_date(q["date"])}</em><h3>{e(q["title"])}</h3></a>' for q in POSTS if q is not p)[:4000]
+    more = "".join(f'<a class="tile" href="/news/{q["slug"]}/"><em>{nice_date(q["date"])}</em><h3>{e(q["title"])}</h3></a>' for q in [q for q in POSTS if q is not p][:18])
     return f"""
   <article class="prose news">
   <span class="eyebrow">News</span><h1>{e(p["title"])}</h1>
