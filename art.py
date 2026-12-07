@@ -1030,3 +1030,55 @@ def crab_clown_tunnel():
         b += t(344, y + 36, a, 24, INK, anchor="start") + t(344, y + 64, s, 18, MUTED, anchor="start", font=L)
     b += t(400, 392, "OPTIONAL SECRETS · NO STORY SPOILERS", 18, SUN, font=L)
     return fig(b, "Three GTA VI secrets: a giant crab at a swamp research outpost in Pelican Valley that guards the Crabshack VF5 SMG, a killer clown scare in an Ocean Beach hotel elevator at night, and a painted tunnel on a solid wall in Vice City's Vice Decor District")
+
+
+def paper_map():
+    b = t(400, 58, "A PAPER MAP AGAIN", 36)
+    # a folded map: three panels with fold shading, a made-up coastline and a route
+    b += panel(40, 90, 380, 270)
+    xs = [64, 176, 288]
+    for i, x in enumerate(xs):
+        shade = "#2c1550" if i % 2 == 0 else "#241044"
+        b += f'<rect x="{x}" y="112" width="112" height="226" fill="{shade}" stroke="#ffffff" stroke-opacity=".18"/>'
+    b += f'<path d="M96 330 C110 280 90 240 130 210 C170 180 150 140 200 126 C250 116 270 150 300 140 C340 128 360 170 372 200 L380 338 Z" fill="#3c8f7a" fill-opacity=".55" stroke="{GOOD}" stroke-width="3"/>'
+    b += f'<path d="M140 300 C180 270 220 250 250 210 C270 185 300 180 330 170" fill="none" stroke="{SUN}" stroke-width="4" stroke-dasharray="10 8"/>'
+    b += f'<circle cx="330" cy="170" r="10" fill="{PINK}"/>'
+    rows = [("$0.99", "ON ITS OWN + SHIPPING", SUN),
+            ("FREE", "IN A PHYSICAL ORDER", GOOD),
+            ("FREE", "PRINT-AT-HOME FILES", MUTED)]
+    for i, (a, s, c) in enumerate(rows):
+        y = 90 + i * 94
+        b += panel(444, y, 316, 80)
+        b += t(466, y + 38, a, 26, c, anchor="start") + t(466, y + 66, s, 18, INK, anchor="start", font=L)
+    b += t(400, 390, "ROCKSTAR STORE · WHILE SUPPLIES LAST", 18, SUN, font=L)
+    return fig(b, "Original illustration of a folded paper map of an invented coastline with a dotted route, next to three ways to get GTA VI's Leonida map: 99 cents on its own plus shipping, free with a physical Rockstar Store order, or free as print-at-home files")
+
+
+def christmas_house():
+    b = t(400, 58, "CHRISTMAS IN THE KEYS", 36)
+    b += panel(40, 90, 400, 270)
+    # stilt house with string lights, a palm and a boat
+    b += f'<rect x="60" y="318" width="360" height="30" rx="6" fill="#1d4f7a" fill-opacity=".7"/>'
+    for x in (130, 200, 270, 340):
+        b += f'<rect x="{x}" y="270" width="8" height="58" fill="{MUTED}" fill-opacity=".6"/>'
+    b += f'<rect x="118" y="196" width="236" height="78" fill="#2a1250" stroke="{SUN}" stroke-width="3"/>'
+    for k in range(6):
+        b += f'<rect x="{126 + k * 38}" y="204" width="18" height="66" fill="{PINK if k % 2 == 0 else INK}" fill-opacity=".35"/>'
+    b += f'<polygon points="106,198 236,128 366,198" fill="#3a1a5c" stroke="{SUN}" stroke-width="3"/>'
+    cols = [PINK, SUN, GOOD, INK]
+    for k in range(11):
+        x = 112 + k * 23
+        y = 196 - (70 * (1 - abs(x - 236) / 130))
+        b += f'<circle cx="{x:.0f}" cy="{y + 6:.0f}" r="6" fill="{cols[k % 4]}"/>'
+    b += f'<path d="M84 318 L84 230" stroke="#7a5a3a" stroke-width="7"/>'
+    b += f'<path d="M84 232 C64 214 54 218 46 226 M84 232 C100 210 114 214 122 222 M84 232 C76 206 82 196 92 190" fill="none" stroke="{GOOD}" stroke-width="5" stroke-linecap="round"/>'
+    b += f'<path d="M300 330 L396 330 L386 346 L308 346 Z" fill="{GOOD}" fill-opacity=".8"/>'
+    rows = [("KEY LENTO", "SUNSET DRIVE", SUN),
+            ("1 OF 35", "WAiNK CURIOSITIES", GOOD),
+            ("SCAN 3 THINGS", "HOUSE · POODLE · BOAT", PINK)]
+    for i, (a, s, c) in enumerate(rows):
+        y = 90 + i * 94
+        b += panel(464, y, 296, 80)
+        b += t(484, y + 38, a, 26, c, anchor="start") + t(484, y + 66, s, 18, INK, anchor="start", font=L)
+    b += t(400, 390, "GO AT NIGHT FOR THE LIGHTS · NO SNOW", 18, MUTED, font=L)
+    return fig(b, "Original illustration of a stilt house in the Keys strung with Christmas lights, with a palm tree and a green boat, next to facts: Key Lento, Sunset Drive on the north coast; one of 35 WAiNK curiosities; scan the house, the poodle and the boat")

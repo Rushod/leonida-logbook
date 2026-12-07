@@ -8,6 +8,64 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-paper-map-rockstar-store-99-cents",
+        date="2026-12-08",
+        title="GTA 6's paper map is on the Rockstar Store: 99 cents, or free with any physical order",
+        desc="Rockstar now sells a printed, double-sided Leonida map and cover art poster for $0.99 / £0.99, and puts one free in physical store orders while supplies last. What it costs to ship, the free print-at-home files, and the new merch that arrived with it.",
+        fig=art.paper_map,
+        body="""
+  <p>Every Grand Theft Auto from GTA III to GTA V came with a fold-out map in the box. GTA VI's boxed edition doesn't have one, and GamesRadar+ pointed that out when Rockstar first described its plans before launch. The printed map Rockstar promised then is now on sale. RockstarINTEL and TechRadar reported it on December 3 and 4.</p>
+  <h2>What you get</h2>
+  <ul>
+    <li><b>The item:</b> the "Double-Sided Leonida Map and Cover Art Poster": Rockstar's map of Leonida on one side and the GTA VI cover art on the other.</li>
+    <li><b>Size and paper:</b> 18½ × 25<sup>15</sup>⁄<sub>16</sub> inches on gloss paper. RockstarINTEL says it ships <b>folded</b>, not rolled, so it will have creases, like the old in-box maps.</li>
+    <li><b>Price:</b> $0.99 in the US, £0.99 in the UK, or the local equivalent. You can buy up to four at a time.</li>
+  </ul>
+  <h2>How to get it for free</h2>
+  <p>For a limited time, the Rockstar Store adds <b>one free map to any order with a physical item</b> in it, while supplies last. RockstarINTEL's tip: don't put the map in your basket yourself if you're already buying something physical, or you'll pay for it.</p>
+  <p>If you only want the map, shipping is the catch. TechRadar found UK delivery at £6.91 (Royal Mail Tracked 48), so about £7.90 in total, and US delivery at around $10. Readers on Reddit reported much more elsewhere: about $32 to Canada and about AU$29 to Australia. TechRadar's headline sums up how many fans feel: "what a joke, we used to get them for free".</p>
+  <h2>Or print it yourself</h2>
+  <p>Rockstar has offered the same map and cover art as free high-resolution files since launch day. TechRadar says they're on the official GTA VI site under <b>Media</b>, then <b>Artwork</b>. Our <a href="/map/">interactive map</a> also uses Rockstar's official map file as its base layer, with every location we've checked marked on top.</p>
+  <h2>Christmas timing and new merch</h2>
+  <p>RockstarINTEL says Rockstar advises ordering by <b>December 17</b> if you want items before Christmas. The store's GTA VI collection was also restocked on December 3. GameLeap lists a Golden Bear varsity jacket, a Winmau dartboard set, Vice City Manatees sports gear (a cap, jerseys, a football and a manatee plush), "I Heart VC" souvenirs, and new tees and hoodies.</p>
+  <p class="note">The map is official Rockstar merchandise, but supplies of the free one are limited and Rockstar hasn't said how many there are. Prices and shipping costs above are the ones the outlets saw on December 3 and 4, and they vary by country.</p>
+  <p>For what's on the map, see <a href="/map-size/">Leonida's five counties and size</a>.</p>""",
+        sources=[("RockstarINTEL: Physical GTA VI paper map is now available from Rockstar as a free gift", "https://rockstarintel.com/official-gta-vi-paper-map-is-finally-available-to-buy-from-rockstar/"),
+                 ("TechRadar: Rockstar's official GTA 6 map is now on sale, but shipping is ridiculous", "https://www.techradar.com/gaming/what-a-joke-we-used-to-get-them-for-free-rockstars-official-gta-6-map-is-now-on-sale-but-shipping-is-ridiculous-although-some-gamers-have-workarounds"),
+                 ("GamesRadar+: The Grand Theft Auto bonus that used to be free with every physical game is now a separate $1 purchase", "https://gamesradar.com/games/grand-theft-auto/the-grand-theft-auto-bonus-that-used-to-be-free-with-every-physical-game-is-now-a-separate-usd1-purchase-for-gta-6"),
+                 ("BGR: You can get your own physical GTA 6 map for $1", "https://www.bgr.com/2322430/how-to-get-physical-gta-6-map/"),
+                 ("GameLeap: New Rockstar Store merch adds Manatees gear and varsity jacket", "https://www.gameleap.com/articles/gta-6-new-rockstar-store-merch-adds-manatees-gear-and-varsity-jacket")],
+    ),
+    dict(
+        slug="gta-6-christmas-house-key-lento",
+        date="2026-12-08",
+        title="GTA 6's Christmas house: where to find Key Lento's festive stilt house, its Santa poodle and the Rudolph Tao",
+        desc="Leonida has no snow and no holiday event, but one house in Key Lento is decorated for Christmas all year. Where it is, the three things to scan there, and how to take the boat.",
+        fig=art.christmas_house,
+        body="""
+  <p>Rockstar hasn't announced any holiday content for GTA VI, and it doesn't snow in Leonida. If you want some Christmas spirit this month, though, there's one house in the Keys that never takes its decorations down. Gfinity, Push Square and Critical Hits all describe it the same way.</p>
+  <h2>Where it is</h2>
+  <ul>
+    <li><b>Key Lento</b>, in the Leonida Keys. Push Square puts it on <b>Sunset Dr</b>.</li>
+    <li>Gfinity says it's southwest of the <b>Badger R&amp;D Tower</b>, near Key Lento's Fleeca branch. Critical Hits puts it on Key Lento's north coast, about 800 metres southwest of Jason's first house.</li>
+    <li>It's a house on stilts with a deck all the way round, covered in string lights, candy canes, snowmen and Santa figures, with a sleigh and reindeer on the roof. Go at night to see the lights on. You can climb up and stand on the sleigh.</li>
+  </ul>
+  <p>It's in the starting area, so you can visit early in the story.</p>
+  <h2>Three things to scan</h2>
+  <ul>
+    <li><b>The house.</b> Scan it with the WAiNK app and it's added to your Curiosities. Push Square counts 35 Curiosities in total, and scanning them counts toward the "You WAiNKer" trophy. WAiNK scans also count toward <a href="/100-percent/">100% completion</a>.</li>
+    <li><b>The festive poodle.</b> A dog in a Santa outfit wanders outside. Pet it and scan it for your animal log.</li>
+    <li><b>The boat.</b> The green boat out front is called the <b>Rudolph Tao</b>. Scan it for your vehicle log.</li>
+  </ul>
+  <h2>Taking the boat</h2>
+  <p>The Rudolph Tao sits out of the water in front of the house. Gfinity and Critical Hits say you can tow it away with any vehicle that has a tow hitch and launch it. It's locked and has an alarm, but no tracker.</p>
+  <p class="note">This is a permanent part of the map, not a seasonal event: it's been there since launch. The only seasonal change players have spotted so far is a <a href="/news/gta-6-thanksgiving-radio-ad-holiday-content/">Thanksgiving radio ad</a>. If a Christmas ad or anything else festive turns up in December, we'll report it.</p>
+  <p>More things to find are on <a href="/activities/">things to do in Leonida</a> and the <a href="/collectibles/">collectibles page</a>.</p>""",
+        sources=[("Gfinity: GTA 6 Christmas House location and all collectibles", "https://www.gfinityesports.com/article/gta-6-christmas-house-location-all-collectibles"),
+                 ("Push Square: GTA 6 WAiNK Curiosities locations", "https://pushsquare.com/guides/gta-6-waink-curiosities-locations"),
+                 ("Critical Hits: GTA 6, como encontrar a Casa de Natal em Key Lento", "https://criticalhits.com.br/dicas/gta-6-como-encontrar-a-casa-de-natal-em-key-lento/")],
+    ),
+    dict(
         slug="gta-6-giant-crab-pennywise-elevator-painted-tunnel",
         date="2026-12-07",
         title="Three GTA 6 secrets we hadn't covered: a giant crab with a unique SMG, a killer clown in an elevator and a fake tunnel",
@@ -846,6 +904,10 @@ POSTS = [
   <details class="spoiler"><summary>Spoiler: how the abduction mission ends</summary>
   <p>The dreams are a set of puzzles: a keypad code (random each time, so write yours down) and a four-light panel. Avoid the middle door. Back in the real world, go to the radio tower above Shoeless Keys, enter the code from your dream, solve the light panel again and finish the rescue. Move quickly near the end, because gas drains your health. The permanent health, stamina and Focus boost comes when the rescue is done, not when you wake up.</p>
   </details>
+  <p><b>Update, December 8:</b> don't shoot what you find at the end. PlayStation LifeStyle, following a ComingSoon report, has written up a player clip posted on X that shows the other way the rescue can go. Gfinity also says both Jason and Lucia get the stat boost when you finish it the right way.</p>
+  <details class="spoiler"><summary>Spoiler: the bad ending</summary>
+  <p>If you shoot the alien instead of carrying it out, alarms go off and the facility fills with nerve gas. You can still reach the surface, but a UFO arrives and kills the character who fired, and you get the "Wasted" screen with no stat boost. Carry it out and the UFO takes it back and deals with the police for you. This comes from a single player clip, and we haven't tested it ourselves.</p>
+  </details>
   <h2>The Final Flush: stamina</h2>
   <p>Find a "Stop, Don't Flush!" poster in a public restroom and scan its QR code with the WAiNK app. GTABase lists three spots: the men's room at the Corsair Key restroom block (the easiest early on), the Watson Bay campground restrooms, and the ladies' room at the Nine1Nine club in Vice City. Reply to the message, then go to Frank's Waffles in Tequesta at <b>night</b>. During the day the icon shows a padlock. GTABase says only one of the two protagonists can do it, and the stamina boost goes to whoever does.</p>
   <details class="spoiler"><summary>Spoiler: what happens in The Final Flush</summary>
@@ -871,6 +933,9 @@ POSTS = [
   <p>For the rest of what there is to do, see the <a href="/activities/">activities list</a>.</p>""",
         sources=[("GamesRadar+: All the GTA 6 stat boost missions we've found", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/"),
                  ("GamesRadar+: GTA 6 alien abduction mission", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/"),
+                 ("PlayStation LifeStyle: GTA 6's alien easter egg takes a horrifying turn nobody expected", "https://www.playstationlifestyle.net/2026/12/07/gta-6-alien-easter-egg-secret-bunker"),
+                 ("ComingSoon: GTA 6's alien easter egg takes a horrifying turn", "https://www.comingsoon.net/games/news/2239633-gta-6-alien-easter-egg-secret-bunker"),
+                 ("Gfinity: GTA 6, how to save the alien", "https://www.gfinityesports.com/article/gta-6-how-to-save-the-alien"),
                  ("Windows Central: How to start and complete The Final Flush hidden side mission in GTA 6", "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase"),
                  ("GTABase: The Final Flush", "https://www.gtabase.com/gta-6/strangers/the-final-flush"),
                  ("GTABase: How to fight Satan in GTA 6", "https://gtabase.com/gta-6/articles/how-to-fight-satan-in-gta-6"),

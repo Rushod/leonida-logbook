@@ -152,7 +152,7 @@ RADIO = page("/radio-stations/", "Music", "GTA 6 radio stations and hosts",
   <h2>Is the full soundtrack out?</h2>
   <p>Not as a full radio track list. Rockstar released <b>Grand Theft Auto VI: The Album</b>, 34 songs made with Atlantic Records, on November 20. Justice's <b>Original Score</b> (30 tracks plus a three-hour bonus suite) follows on December 11. See <a href="/news/gta-6-justice-original-score-december-11/">our post on both albums</a>. The Album debuted at No. 1 on the US Billboard 200, the first game soundtrack ever to do it (<a href="/news/gta-6-the-album-number-one-billboard-200/">the chart numbers</a>). A December report from The Ankler puts the cost of licensing the existing radio songs at $11 million to $16 million or more; Rockstar hasn't confirmed it (<a href="/news/gta-6-music-licensing-cost-11-16-million-report/">what the report says</a>).</p>
   <h2>Are there holiday ads?</h2>
-  <p>At least one. Around Thanksgiving, players started hearing a Thanksgiving ad for Uncle Jack's Liquor on WKTT that wasn't there at launch, and no patch notes mention it. Rockstar hasn't said whether more seasonal content is coming. See <a href="/news/gta-6-thanksgiving-radio-ad-holiday-content/">what we know</a>.</p>""")
+  <p>At least one. Around Thanksgiving, players started hearing a Thanksgiving ad for Uncle Jack's Liquor on WKTT that wasn't there at launch, and no patch notes mention it. Rockstar hasn't said whether more seasonal content is coming. See <a href="/news/gta-6-thanksgiving-radio-ad-holiday-content/">what we know</a>. For Christmas, there's no event, but a house in Key Lento is decorated all year. See <a href="/news/gta-6-christmas-house-key-lento/">where to find it</a>.</p>""")
 
 MAP = page("/map-size/", "The world", "How big is the GTA 6 map?",
            "Leonida is Rockstar's biggest world so far: about 16 km from north to south and 10.9 km across, by PowerPyx's measurement of the in-game map, split into five counties. Rockstar's official map shows them all.",
@@ -185,6 +185,7 @@ MAP = page("/map-size/", "The world", "How big is the GTA 6 map?",
     <li>Areas you haven't visited stay hidden under fog. See <a href="/map-fog/">how to clear it fast</a>.</li>
     <li>There's no map-menu teleport: you fast travel by taxi or RydeMe. See <a href="/fast-travel/">fast travel</a>.</li>
     <li>Explore every location on our <a href="/map/">interactive map</a>, and tick off regions in the <a href="/tracker/">progress tracker</a>.</li>
+    <li>Want it on paper? Rockstar sells a printed, double-sided map and cover art poster for $0.99 (free with any physical Rockstar Store order while supplies last), and the print-at-home files are free. See <a href="/news/gta-6-paper-map-rockstar-store-99-cents/">how to get it</a>.</li>
   </ul>""")
 
 CAST = page("/characters/", "The story", "GTA 6 characters: who's who",

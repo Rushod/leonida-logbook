@@ -50,6 +50,7 @@ ACTIVITIES = page("/activities/", "Things to do", "GTA 6 activities and mini-gam
     <li><b>The Marbelle Hotel.</b> Climb to the top floor of a boarded-up hotel in Crosstown for a Silent Hill-style scare, then open the ground-floor safe for a Crowex watch. See <a href="/news/gta-6-marbelle-hotel-silent-hill-easter-egg-safe-code/">how to trigger it</a>.</li>
     <li><b>Horror on the back roads.</b> A crying ghost woman on a Lummox County road between 1am and 4am (she haunts your car afterwards), a red Stephen King-style Christine in a North Leonard County farm garage, and the unsolved Gliding Man logbooks in Mount Kalaga's fire towers. See <a href="/news/gta-6-horror-secrets-la-llorona-christine-gliding-man/">how to find them</a>.</li>
     <li><b>Three more oddities.</b> A giant crab at a swamp research outpost in Pelican Valley (two keypad codes, and a unique SMG at the end), an IT-style clown in an Ocean Beach hotel elevator at night, and a painted Road Runner-style tunnel on a solid wall in the Vice Decor District. See <a href="/news/gta-6-giant-crab-pennywise-elevator-painted-tunnel/">where to find them</a>.</li>
+    <li><b>A Christmas house in the Keys.</b> A stilt house on Sunset Dr in Key Lento is covered in lights, snowmen and a rooftop sleigh. Scan it (it's one of 35 WAiNK Curiosities), the Santa-suited poodle and the Rudolph Tao boat, which you can tow away. See <a href="/news/gta-6-christmas-house-key-lento/">where it is</a>.</li>
     <li><b>Eating out.</b> Burger Shot and Cluckin' Bell have drive-thrus, or you can walk inside.</li>
   </ul>
   <p>Tick activities off as you try them in the <a href="/tracker/">progress tracker</a>.</p>""")
@@ -182,6 +183,7 @@ COLLECTIBLES = page("/collectibles/", "Completion", "GTA 6 collectibles and 100%
     <li><b>Wildlife.</b> Every species can be studied for a checklist. See <a href="/wildlife/">wildlife</a>.</li>
     <li><b>Hidden areas.</b> Unexplored parts of the map stay hidden until you visit them.</li>
     <li><b>Hideouts.</b> In-game social media posts can reveal them.</li>
+    <li><b>WAiNK scans.</b> Scan landmarks, curiosities and sculptures with the WAiNK phone app. Push Square counts 35 Curiosities, which count toward the "You WAiNKer" trophy, and 100 WAiNK scans count toward 100%. Example: the <a href="/news/gta-6-christmas-house-key-lento/">Christmas house in Key Lento</a>.</li>
   </ul>
   <h2>How long does 100% take?</h2>
   <p>GTABase estimates about 200 hours for the platinum trophy, which needs 100% completion. See the <a href="/news/gta-6-trophy-list-platinum-100-percent/">full trophy list news</a> and the <a href="/story-length/">story length guide</a>.</p>
