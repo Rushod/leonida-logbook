@@ -1082,3 +1082,36 @@ def christmas_house():
         b += t(484, y + 38, a, 26, c, anchor="start") + t(484, y + 66, s, 18, INK, anchor="start", font=L)
     b += t(400, 390, "GO AT NIGHT FOR THE LIGHTS · NO SNOW", 18, MUTED, font=L)
     return fig(b, "Original illustration of a stilt house in the Keys strung with Christmas lights, with a palm tree and a green boat, next to facts: Key Lento, Sunset Drive on the north coast; one of 35 WAiNK curiosities; scan the house, the poodle and the boat")
+
+
+def patch_four():
+    b = t(400, 62, "THIRD PATCH: 01.003.001", 34)
+    cols = [("PS5 SIZE", "612", ["MB, ROLLING", "OUT IN WAVES"]),
+            ("XBOX SIZE", "1.77", ["GB, SERIES X|S", "VERSION 1.0.3.1"]),
+            ("MISSIONS", "3", ["STORY MISSIONS", "UNBLOCKED"])]
+    for i, (h, big, sub) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 270) + t(cx, 148, h, 23, SUN, font=L)
+        b += f'<text x="{cx}" y="262" font-family="{D}" font-size="{96 if len(big) < 4 else 80}" fill="url(#aNum)" text-anchor="middle">{big}</text>'
+        for j, line in enumerate(sub):
+            b += t(cx, 314 + j * 30, line, 22, MUTED, font=L)
+    return fig(b, "GTA VI's third post-launch update, 01.003.001, released December 8: about 612 MB on PS5 in staged waves, about 1.77 GB on Xbox Series X|S as version 1.0.3.1, with fixes for three story missions that could not be completed")
+
+
+def three_albums():
+    b = t(400, 62, "GTA VI'S THIRD ALBUM", 34)
+    cols = [("THE ALBUM", ["34 SONGS", "OUT NOV 20"], GOOD),
+            ("JUSTICE SCORE", ["30 TRACKS", "OUT DEC 11"], PINK),
+            ("VC DREAMIN'", ["CIRCOLOCO RADIO", "MARCH 2027"], SUN)]
+    for i, (h, sub, col) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 230, dashed=(i == 2))
+        # a record
+        b += f'<circle cx="{cx}" cy="186" r="52" fill="#0a0418" stroke="{col}" stroke-width="4"/>'
+        b += f'<circle cx="{cx}" cy="186" r="34" fill="none" stroke="#ffffff" stroke-opacity=".15" stroke-width="2"/>'
+        b += f'<circle cx="{cx}" cy="186" r="14" fill="{col}"/>'
+        b += t(cx, 270, h, 23, INK, font=L)
+        for j, line in enumerate(sub):
+            b += t(cx, 298 + j * 24, line, 19, col, font=L)
+    b += t(400, 368, "FIRST SINGLE OUT NOW: \"ADDICTED\" BY LARRY LATENIGHT", 19, MUTED, font=L)
+    return fig(b, "GTA VI's three official albums: The Album, 34 songs out November 20; Justice's Original Score, 30 tracks out December 11; and Vice City Dreamin', the CircoLoco Records Radio album, due March 2027, whose first single Addicted by Larry Latenight is out now")

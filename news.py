@@ -8,6 +8,78 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-update-01-003-001-patch-notes",
+        date="2026-12-08",
+        title="GTA 6 update 01.003.001 is out: three stuck story missions fixed, and another go at autosave",
+        desc="GTA VI's third post-launch update is small: about 612 MB on PS5 and 1.77 GB on Xbox. Rockstar's notes fix Fully Catered, Power Play and The Cartel Heist, improve autosave again and clear up invisible player models, the Joey's Mod Shop trap and wanted levels.",
+        fig=art.patch_four,
+        body="""
+  <p>Eight days after <a href="/news/gta-6-update-01-003-000-patch-notes/">the 100-plus fixes in 01.003.000</a>, Rockstar released GTA VI's third update today, December 8. It's version <b>01.003.001</b> on PS5 and <b>1.0.3.1</b> on Xbox Series X|S. The notes are on Rockstar's support site, and VGC, VICE, GameRant and PlayStation LifeStyle all list the same fixes. It's a short list this time, aimed mostly at missions that wouldn't finish.</p>
+  <h2>Size and rollout</h2>
+  <ul>
+    <li><b>PS5:</b> about 612 MB (RockstarINTEL; VICE and VGC say about 600 MB). It goes out in stages again. RockstarINTEL reports a third of players at 10am GMT, another third at 1pm and everyone else at 4pm, the same pattern as last time. If it hasn't arrived, press Options on GTA VI's tile and choose Check for Update.</li>
+    <li><b>Xbox Series X|S:</b> about 1.77 GB, available to everyone at once, per RockstarINTEL and VICE.</li>
+    <li>Earlier patches came out on Mondays. This one came on a Tuesday, a day later than some sites had predicted.</li>
+  </ul>
+  <h2>Three story missions fixed</h2>
+  <ul>
+    <li><b>Fully Catered:</b> it could appear twice in your mission list and crash the game when you finished it. Both are fixed. On 01.003.000 the advice was to restart the game to clear the duplicate. Now the patch handles it.</li>
+    <li><b>Power Play:</b> some players couldn't photograph the items the mission asks for, or flip the whiteboard, so they couldn't finish it. Fixed.</li>
+    <li><b><a href="/walkthrough/the-cartel-heist/">The Cartel Heist</a>:</b> if you died during the mission, the explosive bags could vanish from the van and leave you stuck. Fixed.</li>
+  </ul>
+  <p>If you've been stuck on one of these, update, then load your last save before the mission and start it again.</p>
+  <h2>Everything else</h2>
+  <ul>
+    <li><b>Autosave:</b> "improved", in Rockstar's word. This is the third patch in a row to touch autosave, and VGC notes players have reported losing early progress. The notes don't say every save problem is gone, so keep making manual saves (<a href="/how-to-save/">how to save</a>).</li>
+    <li><b>Player models</b> that appeared merged together or turned invisible.</li>
+    <li>Getting <b>stuck in Joey's Mod Shop</b>.</li>
+    <li>Falling <b>through the map while using the phone</b>.</li>
+    <li><b>Wanted levels</b> not being applied correctly.</li>
+    <li>A <b>heat haze</b> graphics glitch, <b>LOD pop-in</b> (objects swapping detail as you get closer), wrong links on Store page tiles, and text errors in some languages.</li>
+  </ul>
+  <h2>What isn't in it</h2>
+  <ul>
+    <li><b>No performance changes.</b> There's still no 60 fps mode on any console. See <a href="/frame-rate/">our frame rate page</a>.</li>
+    <li><b>Nothing on the <a href="/news/gta-6-stash-bag-duplication-money-glitch/">stash bag glitch</a></b>, and nobody has tested it on the new version yet. Make a manual save before you try it.</li>
+    <li><b>No new content.</b> No holiday event, no new vehicles or missions, and still no word on PC or an online mode.</li>
+  </ul>
+  <p class="note">RockstarINTEL reports, citing a community dataminer, that this build was made on December 4. That's a detail about when the build was made, not about what's in it. We haven't used anything from the game files.</p>
+  <p>Earlier patches: <a href="/news/gta-6-update-01-003-000-patch-notes/">01.003.000</a> (November 30) and <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">01.002.002</a> (November 23).</p>""",
+        sources=[("Rockstar Support: GTA VI title update notes (PS5, Xbox Series X|S)", "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"),
+                 ("VGC: GTA 6 has a new update which fixes more autosave issues and other mission bugs", "https://videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs"),
+                 ("VICE: GTA 6 Update 1.003.001 Is Live Today", "https://vice.com/en/article/gta-6-update-1-003-001-patch-notes"),
+                 ("RockstarINTEL: New GTA VI Update Released, 1.0.3.1 Rollout Details", "https://rockstarintel.com/new-gta-vi-update-released-1-0-3-1-rollout-details/"),
+                 ("GameRant: GTA 6 Issues Official Patch Notes for December 8 Update", "https://gamerant.com/gta-6-update-patch-notes-december-8-2026/"),
+                 ("PlayStation LifeStyle: GTA 6 PS5 Update 1.003.001 Rolling Out, Patch Notes Released", "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"),
+                 ("PlayStationInfo: GTA 6 gets a new update and Rockstar once again tackles a particularly annoying issue", "https://www.playstationinfo.de/en/2026/12/08/gta-6-gets-a-new-update-and-rockstar-once-again-tackles-a-particularly-annoying-issue/")],
+    ),
+    dict(
+        slug="gta-6-vice-city-dreamin-circoloco-records-album-march-2027",
+        date="2026-12-08",
+        title="GTA 6's third album: Vice City Dreamin' collects the CircoLoco Records Radio station, out in March 2027",
+        desc="Rockstar and CircoLoco Records are releasing Vice City Dreamin', the full set of tracks from GTA VI's CircoLoco Records Radio, in March 2027. The first single, Larry Latenight's \"Addicted\", is streaming now.",
+        fig=art.three_albums,
+        body="""
+  <p>GTA VI is getting a third official album. Rockstar announced on its Newswire that <b>CircoLoco Records</b> will release <b>Vice City Dreamin'</b> in <b>March 2027</b>. The album has the full set of tracks you hear on <b>CircoLoco Records Radio</b>, the game's underground house and techno station.</p>
+  <h2>What we know</h2>
+  <ul>
+    <li><b>What's on it:</b> Rockstar calls it "the complete collection" of tracks from CircoLoco Records Radio. Gamers Heroes names Skream, Prospa, ANOTR, Jimi Jules, PAWSA and Jamback among the artists.</li>
+    <li><b>First single:</b> "Addicted" by <b>Larry Latenight</b> is already on the big streaming services. The label calls it the track's official debut.</li>
+    <li><b>The station:</b> in the game it's hosted by Antonio and DJ Seth, who play music from the label's past, present and future (Gamers Heroes).</li>
+    <li><b>Not announced yet:</b> an exact date, the track list, and whether there'll be vinyl or CD as well as digital.</li>
+  </ul>
+  <h2>How it fits with the other two albums</h2>
+  <ul>
+    <li><b>GTA VI: The Album</b> (November 20): 34 licensed songs made with Atlantic Records. It went to <a href="/news/gta-6-the-album-number-one-billboard-200/">No. 1 on the Billboard 200</a>.</li>
+    <li><b>Original Score by Justice</b> (December 11): the music Justice composed for the game itself, not radio songs. <a href="/news/gta-6-justice-original-score-december-11/">Formats and prices</a>.</li>
+    <li><b>Vice City Dreamin'</b> (March 2027): the first album to cover a whole in-game station. Rockstar hasn't said whether albums of other stations will follow.</li>
+  </ul>
+  <p>The CircoLoco album was announced on December 4, the same day Geoff Keighley confirmed a <a href="/news/gta-6-game-awards-2026-eight-nominations/">live "Music of Grand Theft Auto VI" performance</a> for The Game Awards on December 10. For every station and host, see our <a href="/radio-stations/">radio stations guide</a>.</p>""",
+        sources=[("Rockstar Newswire: CircoLoco Records Presents Vice City Dreamin'", "https://www.rockstargames.com/newswire/article/o3953831k8932o/circoloco-records-presents-vice-city-dreamin"),
+                 ("Gamers Heroes: Vice City Dreamin' album from CircoLoco Records launching in March", "https://www.gamersheroes.com/gaming-news/vice-city-dreamin-album-from-circoloco-records-launching-in-march/"),
+                 ("SavePoint: GTA 6: Vice City Dreamin', the CircoLoco Records Radio album, arrives in March 2027", "https://savepointmag.com/2026/12/06/gta-6-vice-city-dreamin-circoloco-records-album-march-2027/")],
+    ),
+    dict(
         slug="gta-6-paper-map-rockstar-store-99-cents",
         date="2026-12-08",
         title="GTA 6's paper map is on the Rockstar Store: 99 cents, or free with any physical order",
@@ -391,6 +463,8 @@ POSTS = [
   <p><b>New on December 4:</b> host Geoff Keighley announced on X a one-night-only performance called "The Music of Grand Theft Auto VI" for the show. He didn't say who is performing. Several sites expect Justice, who wrote the game's <a href="/news/gta-6-justice-original-score-december-11/">original score</a>, but that's their guess, not an announcement.</p>
   <h2>How the winners are picked</h2>
   <p>A jury of media outlets decides 90% of the result, and the public vote counts for 10%. Fan voting is open at thegameawards.com until 6pm PT on December 9.</p>
+  <h2>Players' Voice: GTA VI is in the final five</h2>
+  <p><b>New on December 8:</b> the Players' Voice award is decided by fans alone, and after three rounds of voting the original 30 games are down to five: <b>GTA VI</b>, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time and Wuthering Waves. Rockstar asked fans on X to vote. In this final round you get <b>one vote</b>, and it closes at <b>6pm PT (9pm ET) on Wednesday, December 9</b>, which is 2am GMT on December 10. The winner is announced at the show.</p>
   <h2>Will Rockstar announce anything?</h2>
   <p>Nothing is confirmed. Rockstar hasn't said it will be at the show, and it hasn't announced an online mode, a PC version or any expansion. Treat any "reveal at The Game Awards" posts as guesses until the night. What Rockstar has said about the future is in <a href="/news/gta-6-sideways-expansion-schreier-no-eight-year-wait/">Schreier's "sideways expansion" report</a>.</p>
   <p>Critics' scores are on the <a href="/reviews/">reviews page</a>, and the cast so far is on the <a href="/characters/">characters page</a>.</p>""",
@@ -400,7 +474,10 @@ POSTS = [
                  ("The Game Awards: TGA returns December 10, 2026", "https://thegameawards.com/news/tga-returns-december-10-2026"),
                  ("Insider Gaming: The Music of GTA 6 gets a live show at The Game Awards", "https://insider-gaming.com/music-of-gta-6-live-game-awards/"),
                  ("Final Weapon: The Game Awards 2026 to feature 'The Music of Grand Theft Auto VI' performance", "https://finalweapon.net/2026/12/04/the-game-awards-2026-grand-theft-auto-vi-performance/"),
-                 ("VGTimes: GTA 6 music gets a live performance at The Game Awards 2026", "https://vgtimes.com/gaming-news/176787-gta-6-music-gets-a-live-performance-at-the-game-awards-2026.html")],
+                 ("VGTimes: GTA 6 music gets a live performance at The Game Awards 2026", "https://vgtimes.com/gaming-news/176787-gta-6-music-gets-a-live-performance-at-the-game-awards-2026.html"),
+                 ("Beebom: The Game Awards 2026 Players' Voice finalists are in", "https://beebom.com/the-game-awards-2026-players-voice-finalists/"),
+                 ("VGTimes: GTA 6, Pragmata and Resident Evil Requiem make the Players' Voice final five", "https://vgtimes.com/news/177084-gta-6-pragmata-and-resident-evil-requiem-make-the-game-awards-2026-players-voice-final-five.html"),
+                 ("Rockstar Games on X: GTA VI advances to the final round of Players' Voice", "https://x.com/RockstarGames/status/2130034971037364673")],
     ),
     dict(
         slug="gta-6-rob-nelson-three-protagonists-love-story-money",
