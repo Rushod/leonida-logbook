@@ -103,6 +103,7 @@ REVIEWS = page("/reviews/", "Before you buy", "GTA 6 reviews: what critics say",
   <p>Players have posted plenty of clips of clipping, falls through the map and cars flying after crashes, and PlayStation Network had two outages in launch week. The first post-launch update, 01.002.002, started rolling out on November 23, and Rockstar's notes list seven fixes, among them crashes, autosave and story phone calls, but no performance changes. The second, 01.003.000, followed on November 30 with a much longer list: stuck missions in every chapter, more crashes and an Xbox frame rate bug after resuming. The third, 01.003.001 (December 8), is smaller: it unblocks three story missions and improves autosave again. See <a href="/news/gta-6-update-01-003-001-patch-notes/">the 01.003.001 notes</a>, <a href="/news/gta-6-update-01-003-000-patch-notes/">the 01.003.000 notes</a>, <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">the 01.002.002 notes</a> and <a href="/news/gta-6-launch-bugs-psn-outages/">what's been reported and what to do</a>.</p>
   <h2>Awards</h2>
   <p>GTA VI has eight nominations at The Game Awards 2026, including Game of the Year. It's also one of the five finalists for the fan-voted Players' Voice award (voting closes December 9). Winners are announced on December 10. <a href="/news/gta-6-game-awards-2026-eight-nominations/">All eight categories and how to watch</a>.</p>
+  <p>It also leads the <b>2027 BAFTA Games Awards longlist</b> with 12 entries, among them Best Game and British Game. BAFTA's nominations follow on March 11, and the winners are named on April 14. <a href="/news/gta-6-bafta-games-awards-2027-longlist-12/">GTA VI's BAFTA entries</a>.</p>
   <h2>Where to check the latest scores</h2>
   <ul>
     <li><b>Metacritic and OpenCritic</b> collect critic scores in one place. Look at how many reviews a score is based on.</li>
@@ -211,7 +212,7 @@ CAST = page("/characters/", "The story", "GTA 6 characters: who's who",
   <h2>Why two leads?</h2>
   <p>Rockstar North's Rob Nelson says GTA VI was first planned with three protagonists, then briefly with one, before the team settled on a couple. <a href="/news/gta-6-rob-nelson-three-protagonists-love-story-money/">What he said</a>.</p>
   <h2>Who are the voice actors?</h2>
-  <p>Rockstar hasn't published a cast list. The Game Awards 2026 names <b>Manni L. Perez</b> as Lucia in its Best Performance nominations (<a href="/news/gta-6-game-awards-2026-eight-nominations/">GTA VI's eight nominations</a>). Other names circulating online, including Jason's actor, aren't listed here until there's an official source.</p>""")
+  <p>Rockstar hasn't published a cast list. The Game Awards 2026 names <b>Manni L. Perez</b> as Lucia in its Best Performance nominations (<a href="/news/gta-6-game-awards-2026-eight-nominations/">GTA VI's eight nominations</a>). BAFTA's 2027 Games Awards longlist names <b>Dylan Rourke</b> and Manni L. Perez as GTA VI's leading performers, and Rourke confirmed on launch day that he plays Jason. The same list names <b>Bobby Moynihan</b> as a supporting performer, without saying which character (<a href="/news/gta-6-bafta-games-awards-2027-longlist-12/">GTA VI's BAFTA entries</a>). Other names circulating online aren't listed here until there's an official source.</p>""")
 
 PLATFORMS = page("/platforms/", "Platforms", "Can you play GTA 6 on PS4, Xbox One or PC?",
                  "GTA VI launches on November 19, 2026 for PS5 and Xbox Series X|S. Xbox One owners can stream it through Xbox Cloud Gaming. There is no PS4 or PC version.",
@@ -224,6 +225,7 @@ PLATFORMS = page("/platforms/", "Platforms", "Can you play GTA 6 on PS4, Xbox On
     <tr><td><b>Xbox Series X</b></td><td>Yes</td></tr>
     <tr><td><b>Xbox Series S</b></td><td>Yes, but check storage: the game needs up to 212 GB</td></tr>
     <tr><td><b>Xbox One</b></td><td>Streaming only, through Xbox Cloud Gaming from November 19 at 1am ET. You must buy the game. <a href="/news/gta-6-xbox-one-cloud-gaming/">Details</a></td></tr>
+    <tr><td><b>Samsung smart TVs</b></td><td>Streaming through Xbox Cloud Gaming on supported models from December 8, if you own the game digitally on Xbox. No console needed, but some older Samsung TVs aren't supported. <a href="https://windowscentral.com/gaming/xbox/gta-6-is-live-with-xbox-cloud-gaming-on-samsung-tvs-no-console-required" rel="noopener">Windows Central</a></td></tr>
     <tr><td><b>PS4</b></td><td>No</td></tr>
     <tr><td><b>PC</b></td><td>Not announced. See <a href="/pc-release/">the PC page</a></td></tr>
     <tr><td><b>Nintendo Switch 2</b></td><td>Not announced</td></tr>

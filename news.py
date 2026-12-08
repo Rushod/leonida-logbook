@@ -8,6 +8,73 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-bafta-games-awards-2027-longlist-12",
+        date="2026-12-09",
+        title="GTA 6 leads the 2027 BAFTA Games Awards longlist with 12 entries, including Best Game and British Game",
+        desc="BAFTA's longlist for its 2027 Games Awards puts GTA VI in nine categories plus three performer slots for Dylan Rourke, Manni L. Perez and Bobby Moynihan. Nominations follow on March 11, and the winners are named in London on April 14.",
+        fig=art.bafta_longlist,
+        body="""
+  <p>Two days before The Game Awards, GTA VI has picked up its first big British awards recognition. BAFTA published the longlist for the <b>2027 BAFTA Games Awards</b> on December 8, and Rockstar's game has more entries than anything else: <b>12</b>. VGC, Variety and GameRant all report the same count.</p>
+  <h2>GTA VI's 12 entries</h2>
+  <ul>
+    <li><b>Best Game</b></li>
+    <li><b>British Game</b></li>
+    <li><b>Animation</b></li>
+    <li><b>Artistic Achievement</b></li>
+    <li><b>Audio Achievement</b></li>
+    <li><b>Game Design</b></li>
+    <li><b>Music</b></li>
+    <li><b>Narrative</b></li>
+    <li><b>Technical Achievement</b></li>
+    <li><b>Performer in a Leading Role</b>: <b>Dylan Rourke</b> (Jason) and <b>Manni L. Perez</b> (Lucia), two separate entries</li>
+    <li><b>Performer in a Supporting Role</b>: <b>Bobby Moynihan</b></li>
+  </ul>
+  <p>That's the first time an awards body has named Jason's actor. At The Game Awards, only Manni L. Perez is nominated. Rourke had already confirmed the role himself in a launch-day Instagram post with Perez. BAFTA's list doesn't say which character Moynihan plays, and Rockstar hasn't said either, so we're leaving that out.</p>
+  <h2>Who else is on it</h2>
+  <p>Counting from VGC's lists, the games with the most entries after GTA VI are <b>007 First Light</b> (11), <b>Star Wars: Galactic Racer</b> (10), <b>Control Resonant</b> (9) and <b>Resident Evil Requiem</b> (8). VGC also points out that <b>The Legend of Zelda: Ocarina of Time</b>, one of GTA VI's Game of the Year rivals at The Game Awards, isn't in BAFTA's Best Game list, because BAFTA doesn't allow remakes and remasters in its biggest categories.</p>
+  <h2>A longlist, not the nominations</h2>
+  <p>Some headlines call these "nominations", but BAFTA's own timetable calls this stage the longlist. The games still have to make the shortlist:</p>
+  <ul>
+    <li><b>Eligibility:</b> games released in the UK between November 15, 2025 and November 19, 2026, so GTA VI qualified on its launch day.</li>
+    <li><b>Voting:</b> VGC says BAFTA members vote on Best Game and British Game from February. Juries decide the other categories.</li>
+    <li><b>Nominations:</b> Thursday, March 11, 2027.</li>
+    <li><b>Ceremony:</b> Wednesday, April 14, 2027, in London.</li>
+  </ul>
+  <h2>Before then: The Game Awards</h2>
+  <p>GTA VI's next awards night is much sooner. <a href="/news/gta-6-game-awards-2026-eight-nominations/">The Game Awards</a> is on Thursday, December 10, where it has eight nominations, including Game of the Year, and is one of five Players' Voice finalists. Fan voting closes at 6pm PT on December 9. Critics' scores are on the <a href="/reviews/">reviews page</a>.</p>""",
+        sources=[("VGC: GTA 6 leads BAFTA Games Awards 2027 longlist with 12 nominations", "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/"),
+                 ("Variety: 'GTA 6' Tops 2027 BAFTA Game Awards Nominations With 12 Nods", "https://variety.com/2026/awards/news/gta-6-nominations-2027-bafta-game-awards-1236968840/"),
+                 ("GameRant: BAFTA Announces 2027 Games Awards Longlist, GTA 6 Gets 12 Nominations", "https://gamerant.com/bafta-2027-games-awards-longlist-gta-6-nominations/"),
+                 ("BAFTA: 2027 BAFTA Games Awards now open for entries (key dates)", "https://www.bafta.org/media-centre/press-releases/2027-bafta-games-awards-entries-open/"),
+                 ("BAFTA: BAFTA announces 2027 BAFTA Games Awards Longlist", "https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/"),
+                 ("GGRecon: Dylan Rourke finally confirms he plays Jason in GTA 6", "https://www.ggrecon.com/articles/gta-6-jason-actor-dylan-rourke-confirmed/")],
+    ),
+    dict(
+        slug="gta-6-stash-bag-glitch-patched-01-003-001",
+        date="2026-12-09",
+        title="Rockstar has quietly patched GTA 6's stash bag money glitch in update 01.003.001",
+        desc="The stash bag duplication trick survived GTA VI's second patch but not the third. GamesRadar tested it on PS5 after the December 8 update and it no longer works, even though Rockstar's patch notes don't mention it.",
+        fig=art.stash_patched,
+        body="""
+  <p>When <a href="/news/gta-6-update-01-003-001-patch-notes/">update 01.003.001</a> came out on December 8, its notes said nothing about the <a href="/news/gta-6-stash-bag-duplication-money-glitch/">stash bag duplication glitch</a>, and nobody had tested it yet. Now they have. The glitch is gone.</p>
+  <h2>What the tests show</h2>
+  <ul>
+    <li><b>GamesRadar+</b> tried it on PS5 after updating and says it no longer works: dropping a stash bag and picking it up again doesn't add anything to it. Its verdict: "Rest in peace, GTA 6 money glitch".</li>
+    <li><b>ComicBook</b>, <b>GTABoom</b> and <b>VGTimes</b> report the same thing from player tests. VGTimes says it has been confirmed on both PS5 and Xbox Series X.</li>
+    <li>The fix isn't in Rockstar's patch notes. The update only lists mission, autosave and graphics fixes. That's the same thing that happened with the first-person phone glitch, which 01.003.000 removed without mentioning it.</li>
+  </ul>
+  <p>The trick lasted 19 days: players found it at the end of launch week, and it <a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">survived 01.003.000</a> on November 30.</p>
+  <h2>Do you lose the money you made?</h2>
+  <p>No outlet reports that money is being taken back. GamesRadar, ComicBook and VGTimes don't mention anything being removed from BuckMe or from players' cash, and Rockstar hasn't commented. GTA VI is a single-player game, so there's no online economy for the glitch to affect.</p>
+  <h2>Is there another money glitch?</h2>
+  <p>Not one that's confirmed. ComicBook says players are already hunting for a replacement, but nobody has reported a working one on 01.003.001. GTABoom adds that the Apollo Aggregates loot loop stopped respawning loot after 01.003.000. Be careful with "new money glitch" videos for now. If you want to try one, make a <a href="/how-to-save/">manual save</a> first.</p>
+  <p>The honest ways to make money still work, and robberies, fences and BuckMe interest are all covered in our <a href="/make-money/">money guide</a>.</p>""",
+        sources=[("GamesRadar+: It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit", "https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/"),
+                 ("ComicBook: New GTA 6 Update Just Removed the Game's Infinite Money Glitch", "https://comicbook.com/gaming/news/new-gta-6-update-just-removed-the-games-infinite-money-glitch-but-players-are-already-scrambling-to-find-another/"),
+                 ("GTABoom: Update 1.003.001: Rockstar finally fixed the GTA 6 stash bag money glitch", "https://www.gtaboom.com/update-1003001-rockstar-finally-fixed-the-gta-6-stash-bag-money-glitch-2640"),
+                 ("VGTimes: Rockstar quietly patches out infinite money glitch in GTA 6", "https://vgtimes.com/gaming-news/177231-rockstar-quietly-patches-out-infinite-money-glitch-in-gta-6.html")],
+    ),
+    dict(
         slug="gta-6-update-01-003-001-patch-notes",
         date="2026-12-08",
         title="GTA 6 update 01.003.001 is out: three stuck story missions fixed, and another go at autosave",
@@ -40,7 +107,7 @@ POSTS = [
   <h2>What isn't in it</h2>
   <ul>
     <li><b>No performance changes.</b> There's still no 60 fps mode on any console. See <a href="/frame-rate/">our frame rate page</a>.</li>
-    <li><b>Nothing on the <a href="/news/gta-6-stash-bag-duplication-money-glitch/">stash bag glitch</a></b>, and nobody has tested it on the new version yet. Make a manual save before you try it.</li>
+    <li><b>Nothing on the <a href="/news/gta-6-stash-bag-duplication-money-glitch/">stash bag glitch</a></b> in the notes. <i>Update, December 9:</i> it's been fixed anyway. GamesRadar tested it on PS5 after updating and it no longer works. <a href="/news/gta-6-stash-bag-glitch-patched-01-003-001/">The stash bag glitch is patched</a>.</li>
     <li><b>No new content.</b> No holiday event, no new vehicles or missions, and still no word on PC or an online mode.</li>
   </ul>
   <p class="note">RockstarINTEL reports, citing a community dataminer, that this build was made on December 4. That's a detail about when the build was made, not about what's in it. We haven't used anything from the game files.</p>
@@ -465,6 +532,7 @@ POSTS = [
   <p>A jury of media outlets decides 90% of the result, and the public vote counts for 10%. Fan voting is open at thegameawards.com until 6pm PT on December 9.</p>
   <h2>Players' Voice: GTA VI is in the final five</h2>
   <p><b>New on December 8:</b> the Players' Voice award is decided by fans alone, and after three rounds of voting the original 30 games are down to five: <b>GTA VI</b>, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time and Wuthering Waves. Rockstar asked fans on X to vote. In this final round you get <b>one vote</b>, and it closes at <b>6pm PT (9pm ET) on Wednesday, December 9</b>, which is 2am GMT on December 10. The winner is announced at the show.</p>
+  <p class="note"><b>Update, December 9:</b> GTA VI also leads the 2027 BAFTA Games Awards longlist with 12 entries, including Best Game and a Leading Role entry for Jason's actor, Dylan Rourke. <a href="/news/gta-6-bafta-games-awards-2027-longlist-12/">GTA VI's BAFTA entries</a>.</p>
   <h2>Will Rockstar announce anything?</h2>
   <p>Nothing is confirmed. Rockstar hasn't said it will be at the show, and it hasn't announced an online mode, a PC version or any expansion. Treat any "reveal at The Game Awards" posts as guesses until the night. What Rockstar has said about the future is in <a href="/news/gta-6-sideways-expansion-schreier-no-eight-year-wait/">Schreier's "sideways expansion" report</a>.</p>
   <p>Critics' scores are on the <a href="/reviews/">reviews page</a>, and the cast so far is on the <a href="/characters/">characters page</a>.</p>""",
@@ -774,7 +842,7 @@ POSTS = [
   <ul>
     <li><b>Wanted first person?</b> The phone trick is gone, but a new garage glitch works for now (see the December 2 update above).</li>
     <li><b>On Xbox?</b> Expect a locked 30 fps again after updating.</li>
-    <li><b>Need money?</b> The stash bag trick was still working on 01.003.000 as of November 30.</li>
+    <li><b>Need money?</b> The stash bag trick was still working on 01.003.000 as of November 30. <i>Update, December 9:</i> <a href="/news/gta-6-stash-bag-glitch-patched-01-003-001/">01.003.001 has since patched it</a>.</li>
   </ul>""",
         sources=[("Kotaku: Some GTA 6 Players Are Sad After Rockstar Patches Out First-Person Bug", "https://kotaku.com/some-gta-6-players-are-sad-after-rockstar-patches-out-first-person-bug-why-would-they-do-that-2001001904"),
                  ("Dexerto: GTA 6 players demand first-person mode after Rockstar patches out glitch to access it", "https://www.dexerto.com/gaming/gta-6-players-demand-first-person-mode-after-rockstar-patches-out-glitch-to-access-it-3432167/"),
@@ -885,7 +953,8 @@ POSTS = [
   </ul>
   <p>We haven't tested the glitch ourselves, so treat the amounts as reported, not guaranteed. We'll update this post if Rockstar patches it.</p>
   <p class="note"><i>Update, November 30:</i> update 01.003.000 is out, and its notes don't mention the duplication glitch. Nobody has reported yet whether it still works on the new version. <a href="/news/gta-6-update-01-003-000-patch-notes/">What the update fixes</a>.</p>
-  <p class="note"><i>Update, November 30 (later):</i> GamesRadar tested it after installing 01.003.000 and says it still works. <a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">What the patch killed and what survived</a>.</p>""",
+  <p class="note"><i>Update, November 30 (later):</i> GamesRadar tested it after installing 01.003.000 and says it still works. <a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">What the patch killed and what survived</a>.</p>
+  <p class="note"><i>Update, December 9:</i> update 01.003.001 (December 8) has closed the glitch. GamesRadar tested it on PS5 and it no longer works, though Rockstar's notes don't mention it. <a href="/news/gta-6-stash-bag-glitch-patched-01-003-001/">What we know about the fix</a>.</p>""",
         sources=[("VICE: New GTA 6 Money Glitch Lets You Duplicate Millions in Minutes", "https://www.vice.com/en/article/new-gta-6-money-glitch-lets-you-duplicate-millions-in-minutes/"),
                  ("ComicBook: Ultra-Fast GTA 6 Stash Bag Money Glitch Lets Users Make $1.5 Million in 5 Minutes", "https://comicbook.com/gaming/news/ultra-fast-gta-6-stash-bag-money-glitch-lets-users-make-1-5-million-in-5-minutes/"),
                  ("Insider Gaming: GTA 6 Stash Bag Money Glitch", "https://insider-gaming.com/how-to-gta-6-money-glitch-stash-bag-duplication/"),

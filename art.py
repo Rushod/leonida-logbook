@@ -1115,3 +1115,30 @@ def three_albums():
             b += t(cx, 298 + j * 24, line, 19, col, font=L)
     b += t(400, 368, "FIRST SINGLE OUT NOW: \"ADDICTED\" BY LARRY LATENIGHT", 19, MUTED, font=L)
     return fig(b, "GTA VI's three official albums: The Album, 34 songs out November 20; Justice's Original Score, 30 tracks out December 11; and Vice City Dreamin', the CircoLoco Records Radio album, due March 2027, whose first single Addicted by Larry Latenight is out now")
+
+
+def bafta_longlist():
+    b = t(400, 62, "BAFTA GAMES AWARDS 2027 LONGLIST", 34)
+    rows = [("GTA VI", 12), ("007 FIRST LIGHT", 11), ("STAR WARS: GALACTIC RACER", 10), ("CONTROL RESONANT", 9), ("RE REQUIEM", 8)]
+    for i, (name, n) in enumerate(rows):
+        y = 96 + i * 52
+        col = SUN if i == 0 else INK
+        b += t(40, y + 32, name, 22, col, anchor="start", font=L)
+        w = n * 28
+        b += f'<rect x="372" y="{y + 8}" width="{w}" height="34" rx="8" fill="url(#aBar)" fill-opacity="{1 if i == 0 else .55}"/>'
+        b += t(372 + w + 14, y + 35, str(n), 28, col, anchor="start")
+    b += t(400, 376, "NOMINATIONS MARCH 11 · CEREMONY APRIL 14, 2027", 21, SUN, font=L)
+    return fig(b, "Bar chart of the 2027 BAFTA Games Awards longlist entries: GTA VI 12, 007 First Light 11, Star Wars: Galactic Racer 10, Control Resonant 9, Resident Evil Requiem 8. Nominations are announced March 11 and the ceremony is April 14, 2027")
+
+
+def stash_patched():
+    b = t(400, 62, "STASH BAG GLITCH: PATCHED", 34)
+    cols = [("NOV 29", "WORKS", "FOUND", GOOD), ("NOV 30", "WORKS", "01.003.000", GOOD), ("DEC 8", "FIXED", "01.003.001", PINK)]
+    for i, (d, state, ver, col) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 100, 224, 230, dashed=(i == 2))
+        b += t(cx, 150, d, 26, SUN, font=L)
+        b += f'<text x="{cx}" y="236" font-family="{D}" font-size="58" fill="{col}" text-anchor="middle" letter-spacing="1">{state}</text>'
+        b += t(cx, 292, ver, 22, MUTED, font=L)
+    b += t(400, 372, "NOT IN ROCKSTAR'S PATCH NOTES · 19 DAYS AFTER LAUNCH", 20, MUTED, font=L)
+    return fig(b, "Timeline of GTA VI's stash bag duplication glitch: found November 29, still working after update 01.003.000 on November 30, and fixed by update 01.003.001 on December 8, although Rockstar's patch notes don't mention it")
