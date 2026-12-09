@@ -18,10 +18,11 @@ def page(path, eyebrow, h1, lede, figure, body):
 
 
 PC = page("/pc-release/", "Platforms", "Is GTA 6 coming to PC?",
-          "Not at launch. GTA VI releases on November 19, 2026 for PS5 and Xbox Series X|S only, and no PC version or PC date has been announced.",
+          "Not yet. GTA VI came out on November 19, 2026 for PS5 and Xbox Series X|S only. No PC version or date has been announced, though Take-Two's December 1 takedown notices refer to a future \"commercial release\".",
           art.pc_gap(), """
   <h2>What Take-Two has said</h2>
   <p>In a May 2026 interview with Bloomberg, Take-Two chief executive Strauss Zelnick explained the console-first plan by saying Rockstar is judged on serving its core audience first. He did not give a PC date.</p>
+  <p><b>Update, December 3:</b> Take-Two's December 1 takedown notices against unofficial PC port projects on GitHub say those projects were building a PC version "prior to Take-Two's commercial release". It's the closest thing to an official hint that a PC version is planned, but it gives no date or window, and nothing has been announced. <a href="/news/gta-6-pc-commercial-release-take-two-github-takedowns/">Our story</a>.</p>
   <h2>What past Rockstar games did</h2>
   <ul>
     <li><b>GTA V</b> reached PC 19 months after its first console release.</li>
@@ -47,6 +48,7 @@ ONLINE = page("/online/", "Multiplayer", "Does GTA 6 have online at launch?",
   </ul>
   <h2>What is only reported</h2>
   <p>In September 2026, Bloomberg reported comments from Twitch chief executive Dan Clancy suggesting Rockstar would launch multiplayer the following year. Rockstar has not confirmed that, so treat 2027 as a report and nothing more.</p>
+  <p>After launch, Bloomberg's Jason Schreier said on a podcast on November 28 that he expects an online component "probably next year", but that nobody knows exactly when, and he says Rockstar told him it plans to keep expanding GTA VI faster than past games. That is still his reporting, not an announcement. See <a href="/news/gta-6-sideways-expansion-schreier-no-eight-year-wait/">our story</a>.</p>
   <h2>What happens to GTA Online?</h2>
   <p>Rockstar has not announced any shutdown of the current GTA Online, which runs on GTA V. For now it remains the way to play Grand Theft Auto with other people.</p>
   <h2>Can you play with a friend at all?</h2>
@@ -60,18 +62,22 @@ FPS = page("/frame-rate/", "Performance", "Is GTA 6 30 or 60 fps?",
     <tr><th>Console</th><th>What testing shows</th></tr>
     <tr><td><b>PS5 Pro</b></td><td>30 fps, held almost perfectly. Digital Foundry played for more than 50 hours without a noticeable dip. Renders at 1440p and upscales with PSSR for a sharper, near-4K look</td></tr>
     <tr><td><b>PS5</b></td><td>30 fps target with small dips throughout, and longer drops below 30 in heavy action such as big explosions. Renders at 1440p</td></tr>
-    <tr><td><b>Xbox Series X</b></td><td>30 fps target it mostly holds, with dropped frames in especially busy chases and firefights. Renders at about 1440p. Close to the standard PS5</td></tr>
+    <tr><td><b>Xbox Series X</b></td><td>30 fps target it mostly holds, with dropped frames in especially busy chases and firefights. Renders at about 1440p. Drops less often than the standard PS5, and supports 120Hz VRR</td></tr>
     <tr><td><b>Xbox Series S</b></td><td>Often below 30: mid-to-upper 20s when driving, mid-20s in combat, about 20 fps in the hardest fights. Renders at 720p, output at 1080p</td></tr>
   </table></div>
-  <p class="note">All results from Digital Foundry's launch testing, reported November 18, 2026 by TweakTown (PS5), VGC and Pure Xbox (Xbox). Details: <a href="/news/gta-6-xbox-series-x-s-digital-foundry/">our Xbox test story</a>.</p>
+  <p class="note">All results from Digital Foundry's launch testing, reported November 18, 2026 by TweakTown (PS5), VGC and Pure Xbox (Xbox). Details: <a href="/news/gta-6-xbox-series-x-s-digital-foundry/">our Xbox test story</a>. Updated November 25 with Digital Foundry's full four-console comparison: <a href="/news/gta-6-digital-foundry-series-x-beats-ps5/">our story</a>.</p>
   <h2>Which console plays best?</h2>
-  <p>PS5 Pro first, then the standard PS5 and Xbox Series X, which are close. Series S is the weakest version by a clear margin: Digital Foundry advises playing on another console for now if you can.</p>
+  <p>PS5 Pro first, then Xbox Series X, then the standard PS5. At launch the two looked close, but Digital Foundry's full comparison found the standard PS5 "suffers substantially more frequent frame-rate drops than Series X", mostly in fast driving and crowded scenes, and Series X can use 120Hz VRR to smooth small dips. Series S is the weakest version by a clear margin: Digital Foundry advises playing on another console for now if you can.</p>
   <h2>How bad are the drops?</h2>
   <p>On PS5 Pro, the only drop Digital Foundry found was to 24 fps, and only when the tester deliberately set off huge numbers of explosions at once. On the standard PS5, the dips are minor in normal play but noticeable, and heavy fights can keep it below 30 until you leave the area. Some reviewers also mention frame rate dips in chases on PS5.</p>
   <h2>Why not 60?</h2>
   <p>A world this dense leans on the processor, and the PS5 Pro has the same CPU as the standard PS5, so its stronger graphics chip does not lift that limit. Digital Foundry's John Linneman doubts 60 fps is possible in a game of this scope on current consoles.</p>
+  <h2>What about the Xbox "60 fps glitch"?</h2>
+  <p>A Quick Resume trick on Xbox Series X|S removes the 30 fps cap, but Digital Foundry's test found it averages only about 36 fps on Series X, reaches 60 only in very light scenes like flying with mostly sky in view, and makes the whole game run faster because game speed is tied to frame rate. It's an unintended glitch, not a mode. Update 01.003.000 (November 30) fixes "an incorrect frame rate after resuming" on Xbox Series X|S, and Kotaku reports this has seemingly removed the trick (<a href="/news/gta-6-update-01-003-000-first-person-glitch-removed-stash-glitch-survives/">details</a>). Digital Foundry hasn't retested it yet. Details: <a href="/news/gta-6-xbox-60fps-glitch-digital-foundry-tested/">our story on the test</a>.</p>
+  <h2>Did a patch downgrade the graphics?</h2>
+  <p>No. Digital Foundry compared launch and patched versions on December 1 and found shadows, ray-traced lighting, textures, crowds and frame rate unchanged. What people noticed was the weather: the first patch unstuck it, so skies are cloudier more often than in launch week. <a href="/news/gta-6-no-graphics-downgrade-digital-foundry-weather/">Our story</a>. Many players still report long stretches of clear sky after 01.003.001, which lists no weather fix (<a href="/news/gta-6-weather-still-stuck-after-01-003-001/">what we know</a>).</p>
   <h2>Could a 40 or 60 fps mode come later?</h2>
-  <p>Nothing has been announced. Any site that promises a patch date is guessing.</p>
+  <p>Nothing has been announced. Any site that promises a patch date is guessing: a widely shared claim of a November 25 performance patch turned out to have no Rockstar source, and no patch came. The November 30 update, 01.003.000, didn't add one either, and neither did 01.003.001 on December 8.</p>
   <h2>Get the smoothest picture you can</h2>
   <ul>
     <li><b>Switch your TV to Game Mode.</b> It cuts the delay between pressing a button and seeing the result.</li>
@@ -90,10 +96,14 @@ REVIEWS = page("/reviews/", "Before you buy", "GTA 6 reviews: what critics say",
     <li><b>Perfect scores:</b> IGN, VICE, Push Square and Cultured Vultures gave 10/10, and Creative Bloq gave 5/5.</li>
   </ul>
   <p>For comparison, GTA IV has a 98 and GTA V a 97.</p>
+  <p><b>Update, December 6:</b> GTA VI still has a 99, from 163 PS5 and 14 Xbox reviews as of December 1. Guinness World Records named it the most critically acclaimed game ever on December 1, but a few lower reviews have since put Ocarina of Time back at No. 1 on Metacritic's all-time list. Both show 99. <a href="/news/gta-6-guinness-world-record-metacritic-ocarina-of-time/">Why the order changed</a>.</p>
   <h2>In one line</h2>
   <p>Critics love the world, the driving and Jason and Lucia's story. The common complaints are fiddly controls, clunky small guns, slow later chapters and the 30 fps cap. Our <a href="/news/gta-6-reviews-metacritic-99/">full reviews round-up</a> has who said what.</p>
   <h2>What about bugs?</h2>
-  <p>Players have posted plenty of clips of clipping, falls through the map and cars flying after crashes, and PlayStation Network had two outages in launch week. Rockstar hasn't released patch notes or commented yet. See <a href="/news/gta-6-launch-bugs-psn-outages/">what's been reported and what to do</a>.</p>
+  <p>Players have posted plenty of clips of clipping, falls through the map and cars flying after crashes, and PlayStation Network had two outages in launch week. The first post-launch update, 01.002.002, started rolling out on November 23, and Rockstar's notes list seven fixes, among them crashes, autosave and story phone calls, but no performance changes. The second, 01.003.000, followed on November 30 with a much longer list: stuck missions in every chapter, more crashes and an Xbox frame rate bug after resuming. The third, 01.003.001 (December 8), is smaller: it unblocks three story missions and improves autosave again, but doesn't mention weather, and many players still report days of clear sky (<a href="/news/gta-6-weather-still-stuck-after-01-003-001/">the weather complaints</a>). See <a href="/news/gta-6-update-01-003-001-patch-notes/">the 01.003.001 notes</a>, <a href="/news/gta-6-update-01-003-000-patch-notes/">the 01.003.000 notes</a>, <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">the 01.002.002 notes</a> and <a href="/news/gta-6-launch-bugs-psn-outages/">what's been reported and what to do</a>.</p>
+  <h2>Awards</h2>
+  <p>GTA VI has eight nominations at The Game Awards 2026, including Game of the Year. It's also one of the five finalists for the fan-voted Players' Voice award (voting closes December 9). Winners are announced on December 10. <a href="/news/gta-6-game-awards-2026-eight-nominations/">All eight categories and how to watch</a>.</p>
+  <p>It also leads the <b>2027 BAFTA Games Awards longlist</b> with 12 entries, among them Best Game and British Game. BAFTA's nominations follow on March 11, and the winners are named on April 14. <a href="/news/gta-6-bafta-games-awards-2027-longlist-12/">GTA VI's BAFTA entries</a>.</p>
   <h2>Where to check the latest scores</h2>
   <ul>
     <li><b>Metacritic and OpenCritic</b> collect critic scores in one place. Look at how many reviews a score is based on.</li>
@@ -138,8 +148,14 @@ RADIO = page("/radio-stations/", "Music", "GTA 6 radio stations and hosts",
     <li><b>Podcasts on demand.</b> The radio menu has a podcast section you can play whenever you like.</li>
     <li><b>Streamer-safe music.</b> Previews describe a toggle for copyright-free music, made for people who record or stream.</li>
   </ul>
+  <h2>Are there hidden stations?</h2>
+  <p>Yes, two hidden playlists that you unlock by scanning posters: <b>The Sniper of La Perle</b> (four posters in La Perle and Crosstown; VICE reports Kodak Black hosts it) and <b>The Vault</b> (one poster inside the Downtown nightclub). Both count toward 100% completion. See <a href="/news/gta-6-hidden-playlists-sniper-of-la-perle-the-vault/">where the posters are</a>.</p>
+  <h2>Is there a hidden message on the radio?</h2>
+  <p>Players think so. About 1:48 into Michael Bibi's "Rhythm of the Night" on <b>CircoLoco Records Radio</b>, a quiet, distorted voice talks about a road past the marshes, a town that shouldn't exist and a burning lighthouse. As of December 9 nobody has found where it leads, and Rockstar hasn't commented. See <a href="/news/gta-6-hidden-radio-message-rhythm-of-the-night/">what it says and where players are looking</a>.</p>
   <h2>Is the full soundtrack out?</h2>
-  <p>No. Rockstar has not published a track list, and more stations are expected. Song lists you see before launch are guesses or leaks.</p>""")
+  <p>Not as a full radio track list. Rockstar released <b>Grand Theft Auto VI: The Album</b>, 34 songs made with Atlantic Records, on November 20. Justice's <b>Original Score</b> (30 tracks plus a three-hour bonus suite) follows on December 11. See <a href="/news/gta-6-justice-original-score-december-11/">our post on both albums</a>. A third album, <b>Vice City Dreamin'</b>, collects every track from the in-game house and techno station <b>CircoLoco Records Radio</b> and comes out in March 2027 (<a href="/news/gta-6-vice-city-dreamin-circoloco-records-album-march-2027/">what we know</a>). The Album debuted at No. 1 on the US Billboard 200, the first game soundtrack ever to do it (<a href="/news/gta-6-the-album-number-one-billboard-200/">the chart numbers</a>). A December report from The Ankler puts the cost of licensing the existing radio songs at $11 million to $16 million or more; Rockstar hasn't confirmed it (<a href="/news/gta-6-music-licensing-cost-11-16-million-report/">what the report says</a>).</p>
+  <h2>Are there holiday ads?</h2>
+  <p>At least one. Around Thanksgiving, players started hearing a Thanksgiving ad for Uncle Jack's Liquor on WKTT that wasn't there at launch, and no patch notes mention it. Rockstar hasn't said whether more seasonal content is coming. See <a href="/news/gta-6-thanksgiving-radio-ad-holiday-content/">what we know</a>. For Christmas, there's no event, but a house in Key Lento is decorated all year. See <a href="/news/gta-6-christmas-house-key-lento/">where to find it</a>.</p>""")
 
 MAP = page("/map-size/", "The world", "How big is the GTA 6 map?",
            "Leonida is Rockstar's biggest world so far: about 16 km from north to south and 10.9 km across, by PowerPyx's measurement of the in-game map, split into five counties. Rockstar's official map shows them all.",
@@ -159,6 +175,7 @@ MAP = page("/map-size/", "The world", "How big is the GTA 6 map?",
     <tr><td><b>Lummox</b></td><td>North</td><td>Mount Kalaga National Park, Grayson, Bonanza, Millport</td></tr>
   </table></div>
   <p>Rockstar's marketing before launch talked about six areas instead: Vice City, the Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia and Mount Kalaga. They're all on the official map, inside the five counties.</p>
+  <p>Some towns borrow from real places outside Florida too. Grayson's church and general store closely match buildings in Bat Cave, North Carolina, a mountain town hit hard by Hurricane Helene in 2024. Rockstar hasn't confirmed it. See <a href="/news/gta-6-scarface-little-friend-leak-jason-lucia-grayson-bat-cave/">the comparison</a>.</p>
   <h2>How it compares</h2>
   <ul>
     <li><b>Whole map:</b> people at Rockstar's preview events reported it at about three times Red Dead Redemption 2's playable area.</li>
@@ -171,6 +188,7 @@ MAP = page("/map-size/", "The world", "How big is the GTA 6 map?",
     <li>Areas you haven't visited stay hidden under fog. See <a href="/map-fog/">how to clear it fast</a>.</li>
     <li>There's no map-menu teleport: you fast travel by taxi or RydeMe. See <a href="/fast-travel/">fast travel</a>.</li>
     <li>Explore every location on our <a href="/map/">interactive map</a>, and tick off regions in the <a href="/tracker/">progress tracker</a>.</li>
+    <li>Want it on paper? Rockstar sells a printed, double-sided map and cover art poster for $0.99 (free with any physical Rockstar Store order while supplies last), and the print-at-home files are free. See <a href="/news/gta-6-paper-map-rockstar-store-99-cents/">how to get it</a>.</li>
   </ul>""")
 
 CAST = page("/characters/", "The story", "GTA 6 characters: who's who",
@@ -193,8 +211,10 @@ CAST = page("/characters/", "The story", "GTA 6 characters: who's who",
     <tr><td><b>Dre'Quan Priest</b></td><td>An aspiring music mogul connected to Boobie Ike</td></tr>
     <tr><td><b>Real Dimez</b></td><td>Rap duo Bae-Luxe and Roxy, chasing their next hit</td></tr>
   </table></div>
+  <h2>Why two leads?</h2>
+  <p>Rockstar North's Rob Nelson says GTA VI was first planned with three protagonists, then briefly with one, before the team settled on a couple. <a href="/news/gta-6-rob-nelson-three-protagonists-love-story-money/">What he said</a>.</p>
   <h2>Who are the voice actors?</h2>
-  <p>Rockstar has not announced the actors behind Jason and Lucia. Names circulating online are fan theories and reports, so they are not listed here. This page will be updated when the cast is confirmed.</p>""")
+  <p>Rockstar hasn't published a cast list. The Game Awards 2026 names <b>Manni L. Perez</b> as Lucia in its Best Performance nominations (<a href="/news/gta-6-game-awards-2026-eight-nominations/">GTA VI's eight nominations</a>). BAFTA's 2027 Games Awards longlist names <b>Dylan Rourke</b> and Manni L. Perez as GTA VI's leading performers, and Rourke confirmed on launch day that he plays Jason. The same list names <b>Bobby Moynihan</b> as a supporting performer, without saying which character (<a href="/news/gta-6-bafta-games-awards-2027-longlist-12/">GTA VI's BAFTA entries</a>). Other names circulating online aren't listed here until there's an official source.</p>""")
 
 PLATFORMS = page("/platforms/", "Platforms", "Can you play GTA 6 on PS4, Xbox One or PC?",
                  "GTA VI launches on November 19, 2026 for PS5 and Xbox Series X|S. Xbox One owners can stream it through Xbox Cloud Gaming. There is no PS4 or PC version.",
@@ -207,6 +227,7 @@ PLATFORMS = page("/platforms/", "Platforms", "Can you play GTA 6 on PS4, Xbox On
     <tr><td><b>Xbox Series X</b></td><td>Yes</td></tr>
     <tr><td><b>Xbox Series S</b></td><td>Yes, but check storage: the game needs up to 212 GB</td></tr>
     <tr><td><b>Xbox One</b></td><td>Streaming only, through Xbox Cloud Gaming from November 19 at 1am ET. You must buy the game. <a href="/news/gta-6-xbox-one-cloud-gaming/">Details</a></td></tr>
+    <tr><td><b>Samsung smart TVs</b></td><td>Streaming through Xbox Cloud Gaming on supported models from December 8, if you own the game digitally on Xbox. No console needed, but some older Samsung TVs aren't supported. <a href="https://windowscentral.com/gaming/xbox/gta-6-is-live-with-xbox-cloud-gaming-on-samsung-tvs-no-console-required" rel="noopener">Windows Central</a></td></tr>
     <tr><td><b>PS4</b></td><td>No</td></tr>
     <tr><td><b>PC</b></td><td>Not announced. See <a href="/pc-release/">the PC page</a></td></tr>
     <tr><td><b>Nintendo Switch 2</b></td><td>Not announced</td></tr>
@@ -217,6 +238,8 @@ PLATFORMS = page("/platforms/", "Platforms", "Can you play GTA 6 on PS4, Xbox On
     <li><b>You need an internet connection</b> to download the game.</li>
     <li><b>Storage matters.</b> A 512 GB Xbox Series S has about 364 GB of usable space, and GTA VI can take 212 GB of it. See the <a href="/storage/">storage guide</a>.</li>
   </ul>
+  <h2>Is the game the same in every country?</h2>
+  <p>Not quite. The Japanese release (rated CERO Z) removes nudity, tones down blood and has fewer language options, and copies sold elsewhere don't include Japanese subtitles. The missions and map are the same. <a href="/news/gta-6-japan-version-censored-cero-z/">What's different in Japan</a>. It still went straight to No. 1 on Japan's Famitsu chart, with over 200,000 boxed copies in launch week (<a href="/news/gta-6-japan-famitsu-200000-launch-week-second-week-number-one/">the Japanese sales figures</a>).</p>
   <h2>Is it on Game Pass or PlayStation Plus?</h2>
   <p>We have found no announcement that GTA VI will be included with either subscription at launch. Plan on buying it. See <a href="/editions/">Standard vs Ultimate</a>.</p>""")
 
@@ -241,6 +264,7 @@ WANTED = page("/wanted-level/", "Gameplay", "GTA 6 wanted level: how it works an
     <li><b>Use Pay &amp; Spray</b> to repaint a car mid-chase.</li>
     <li><b>Split up.</b> Separating Jason and Lucia drops the active player's level by one star.</li>
   </ul>
+  <p class="note">If the police never stop searching however far you get, update the game. Patch 01.002.002 (November 23) fixed a bug where you couldn't lose your wanted level. <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">Patch notes</a>.</p>
   <h2>Before the crime</h2>
   <p>Wearing a mask stops cameras and witnesses from identifying your face in the first place.</p>
   <h2>What happens if you are busted?</h2>
