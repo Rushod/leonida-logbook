@@ -8,6 +8,69 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-hidden-radio-message-rhythm-of-the-night",
+        date="2026-12-09",
+        title="GTA 6's radio hides a creepy voice: the Rhythm of the Night message about 'a town you should not see'",
+        desc="About 1:48 into Michael Bibi's Rhythm of the Night on CircoLoco Records Radio, a distorted voice describes a road and a town past the marshes, a burning lighthouse and a city under the grass. Nobody has found the place yet.",
+        fig=art.radio_message,
+        body="""
+  <p>GTA VI's newest mystery isn't on the map. It's on the radio. Players have found a distorted voice buried in one of the songs on <b>CircoLoco Records Radio</b>, the house and techno station that's <a href="/news/gta-6-vice-city-dreamin-circoloco-records-album-march-2027/">getting its own album in March</a>. GamesRadar+, GamingBible, NME and Entertainment Weekly have all covered it, and as of December 9 it's unsolved.</p>
+  <h2>Where to hear it</h2>
+  <ul>
+    <li><b>Song:</b> "Rhythm of the Night" by Michael Bibi.</li>
+    <li><b>Station:</b> CircoLoco Records Radio. There's no way to pick a song, so drive around with the station on until it comes up.</li>
+    <li><b>When:</b> about <b>1 minute 48 seconds</b> into the track. GamesRadar+ and GamingBible give the same time.</li>
+    <li><b>Turn the music up and listen closely.</b> The voice is quiet under the beat. Most people heard it first in a clip where YouTuber P0LTERGEIST separated the vocals from the music.</li>
+  </ul>
+  <h2>What the voice says</h2>
+  <p>Going by the reports, it sounds like directions. The voice talks about broken road signs on the edge of Leonida, a stretch where the radio signal fades out, and a road past the marshes to a town that shouldn't exist. It also mentions a lighthouse burning offshore and a city under the grass, and it seems to speak to the player directly. GamingBible picked out the line about "a town you should not see". Some of it can't be made out, and the recording ends with laughter.</p>
+  <h2>Where players are looking</h2>
+  <ul>
+    <li><b>The marshes around Grassrivers</b> are the most common starting point, because the voice mentions marshes.</li>
+    <li><b>The road from Vice City to the Keys</b> and a lighthouse southeast of Key Lento, because of the burning lighthouse.</li>
+    <li><b>Not the road near Grayson.</b> Middle East Gamer drove a sign-lined road there, and the radio kept playing.</li>
+  </ul>
+  <p>GamesRadar+ says the account Vice &amp; Cinema marked out an area on the map and found nothing, and that it hadn't seen any player make real progress. Some fans link the message to other unsolved mysteries, like <a href="/news/gta-6-horror-secrets-la-llorona-christine-gliding-man/">the Gliding Man logbooks</a>. That's a theory for now, not a lead.</p>
+  <h2>Is it a real puzzle?</h2>
+  <p>We don't know yet. Rockstar and Michael Bibi haven't commented. Nobody has shown the voice leading to a mission, a place or an item, so it could be a puzzle, a tease for later content or just atmosphere. It wouldn't be the first time a GTA VI secret took a while to crack, though: the <a href="/news/gta-6-leonidan-supremacy-mystery-evergreen-cabin/">four horses puzzle</a> and the <a href="/news/gta-6-secret-vice-city-portal-easter-egg/">Vice City portal</a> both started as strange clues. We'll update this post if someone finds the town. More secrets are on our <a href="/activities/">activities page</a>.</p>""",
+        sources=[("GamesRadar+: GTA 6 is a horror game now that its spookiest unsolved mystery is beaming through car radios", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/"),
+                 ("GamingBible: GTA 6's radio is hiding a creepy message about 'a town you should not see'", "https://www.gamingbible.com/news/gta-6-hidden-radio-message-mysterious-town-easter-egg-918850-20261208"),
+                 ("NME: 'GTA 6' fan discovers creepy hidden message on radio", "https://www.nme.com/news/gaming-news/gta-grand-theft-auto-6-mystery-radio-circoloco-michael-bibi-rhythm-night-3978091"),
+                 ("Entertainment Weekly via AOL: GTA VI players discover a creepy hidden message on the radio", "https://aol.com/articles/gta-vi-players-discover-creepy-180945000.html"),
+                 ("Dexerto: Hidden radio message in GTA 6: Rhythm of the Night Easter egg explained", "https://www.dexerto.com/wikis/gta-6/easter-eggs/hidden-radio-message-rhythm-of-the-night/")],
+    ),
+    dict(
+        slug="gta-6-weather-still-stuck-after-01-003-001",
+        date="2026-12-09",
+        title="GTA 6's weather is still stuck on sunny for many players after update 01.003.001",
+        desc="Two patches fixed weather that stayed the same too long, but the December 8 update doesn't mention weather, and players on PS5 and Xbox still report days of clear sky. Here's what's known and what isn't.",
+        fig=art.weather_stuck,
+        body="""
+  <p>The December 8 update, <a href="/news/gta-6-update-01-003-001-patch-notes/">01.003.001</a>, fixed three stuck story missions and had another go at autosave. One thing it didn't touch is the weather. VICE, ComicBook and Tech Times all report players saying Leonida is still stuck in sunshine.</p>
+  <h2>What players are reporting</h2>
+  <ul>
+    <li><b>Long runs of clear sky.</b> ComicBook quotes a Series X player who gets a couple of minutes of light rain before the sky clears for good, and others who say they've seen almost nothing but sun in 100+ hours.</li>
+    <li><b>Rain you can hear but not see.</b> One player told VICE they could hear rain but not see it, and got to Chapter 5 without seeing any rain.</li>
+    <li><b>Storms in missions.</b> Some players say the only bad weather they've seen was scripted, during story moments.</li>
+    <li><b>Not everyone has it.</b> VICE also quotes players whose weather is working fine after the patch, so it doesn't seem to affect every save.</li>
+  </ul>
+  <h2>What Rockstar has fixed so far</h2>
+  <ul>
+    <li><b>01.002.002 (November 23):</b> fixed weather that didn't change for long stretches. See <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">the notes</a>.</li>
+    <li><b>01.003.000 (November 30):</b> another fix for weather that got stuck or changed too quickly. See <a href="/news/gta-6-update-01-003-000-patch-notes/">the notes</a>.</li>
+    <li><b>01.003.001 (December 8):</b> no weather entry. The only related fix is for heat haze, which is a visual effect, not weather.</li>
+  </ul>
+  <p>That first fix made skies cloudier more often, and some players mistook that for a <a href="/news/gta-6-no-graphics-downgrade-digital-foundry-weather/">graphics downgrade</a>.</p>
+  <h2>Is it a bug or just Leonida?</h2>
+  <p>Not everyone agrees. Tech Times notes that Kotaku has argued GTA VI's storms are local, so you can drive out of the rain or miss it entirely. If that's true, some players may just be in the wrong place. But two patches with weather fixes show Rockstar treats at least part of it as a bug, and Rockstar hasn't commented on the latest reports.</p>
+  <h2>What you can do</h2>
+  <p>No fix or workaround is confirmed, so treat "weather fix" videos with care. If storms really are local, driving around more gives you more chances to run into one. Make sure you're on 01.003.001, and if the sky still never changes, you can report it to Rockstar Support. We'll update this post when a patch mentions weather. For everything else that's broken or fixed, see the <a href="/reviews/">reviews page</a>.</p>""",
+        sources=[("VICE: GTA 6 Update 1.003.001 Is Live, but Players Are Still Complaining About One Major Issue", "https://vice.com/en/article/gta-6-update-1-003-001-is-live-but-players-are-still-complaining-about-one-major-issue"),
+                 ("ComicBook: GTA 6 Fans Can't Believe the Game's New Update Still Hasn't Fixed Its Biggest Issue", "https://comicbook.com/gaming/news/gta-6-update-december-8-weather-system-reaction/"),
+                 ("Tech Times: GTA 6 Update Fixes Three Missions While Outfit and Weather Bugs Go Unlisted", "https://www.techtimes.com/articles/332363/20261208/gta-6-update-fixes-three-missions-while-outfit-weather-bugs-go-unlisted.htm"),
+                 ("PC Gamer: GTA 6 players swore the weather system was broken and the latest patch has confirmed those suspicions", "https://www.pcgamer.com/uk/games/grand-theft-auto/gta-6-players-swore-the-weather-system-was-broken-and-the-latest-patch-has-confirmed-those-suspicions/")],
+    ),
+    dict(
         slug="gta-6-bafta-games-awards-2027-longlist-12",
         date="2026-12-09",
         title="GTA 6 leads the 2027 BAFTA Games Awards longlist with 12 entries, including Best Game and British Game",
@@ -109,6 +172,7 @@ POSTS = [
     <li><b>No performance changes.</b> There's still no 60 fps mode on any console. See <a href="/frame-rate/">our frame rate page</a>.</li>
     <li><b>Nothing on the <a href="/news/gta-6-stash-bag-duplication-money-glitch/">stash bag glitch</a></b> in the notes. <i>Update, December 9:</i> it's been fixed anyway. GamesRadar tested it on PS5 after updating and it no longer works. <a href="/news/gta-6-stash-bag-glitch-patched-01-003-001/">The stash bag glitch is patched</a>.</li>
     <li><b>No new content.</b> No holiday event, no new vehicles or missions, and still no word on PC or an online mode.</li>
+    <li><b>No weather fix.</b> <i>Update, December 9:</i> players on both consoles still report days of clear sky. <a href="/news/gta-6-weather-still-stuck-after-01-003-001/">The weather complaints</a>.</li>
   </ul>
   <p class="note">RockstarINTEL reports, citing a community dataminer, that this build was made on December 4. That's a detail about when the build was made, not about what's in it. We haven't used anything from the game files.</p>
   <p>Earlier patches: <a href="/news/gta-6-update-01-003-000-patch-notes/">01.003.000</a> (November 30) and <a href="/news/gta-6-patch-01-002-002-notes-seven-fixes/">01.002.002</a> (November 23).</p>""",

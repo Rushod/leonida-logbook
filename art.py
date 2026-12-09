@@ -1142,3 +1142,48 @@ def stash_patched():
         b += t(cx, 292, ver, 22, MUTED, font=L)
     b += t(400, 372, "NOT IN ROCKSTAR'S PATCH NOTES · 19 DAYS AFTER LAUNCH", 20, MUTED, font=L)
     return fig(b, "Timeline of GTA VI's stash bag duplication glitch: found November 29, still working after update 01.003.000 on November 30, and fixed by update 01.003.001 on December 8, although Rockstar's patch notes don't mention it")
+
+
+def radio_message():
+    b = t(400, 58, "A VOICE INSIDE THE SONG", 36)
+    b += panel(40, 88, 720, 150)
+    # waveform of a track with a marked section at about 1:48
+    import random
+    rnd = random.Random(7)
+    for k in range(60):
+        x = 64 + k * 11.2
+        mark = 26 <= k <= 31
+        h = rnd.randint(14, 70) if not mark else rnd.randint(6, 22)
+        col = PINK if mark else SUN
+        b += f'<rect x="{x:.1f}" y="{163 - h / 2:.0f}" width="6" height="{h}" rx="3" fill="{col}" fill-opacity="{1 if mark else .55}"/>'
+    b += f'<rect x="352" y="100" width="76" height="126" rx="10" fill="none" stroke="{PINK}" stroke-width="3" stroke-dasharray="8 6"/>'
+    rows = [("1:48", "INTO THE TRACK", SUN), ("CIRCOLOCO", "RECORDS RADIO", GOOD), ("UNSOLVED", "TOWN NOT FOUND", PINK)]
+    for i, (a, s, c) in enumerate(rows):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 258, 224, 108)
+        b += t(cx, 306, a, 32 if len(a) < 8 else 28, c) + t(cx, 344, s, 20, INK, font=L)
+    return fig(b, "Original illustration of a song's waveform with a quiet section marked about 1 minute 48 seconds in, where a distorted voice speaks over Michael Bibi's Rhythm of the Night on GTA VI's CircoLoco Records Radio. The mystery is unsolved.")
+
+
+def weather_stuck():
+    b = t(400, 58, "STILL WAITING FOR RAIN", 36)
+    cols = [("NOV 23", "01.002.002", "FIX 1", GOOD), ("NOV 30", "01.003.000", "FIX 2", GOOD), ("DEC 8", "01.003.001", "NO FIX", PINK)]
+    for i, (d, ver, state, col) in enumerate(cols):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 92, 224, 210, dashed=(i == 2))
+        b += t(cx, 136, d, 26, SUN, font=L)
+        if i < 2:
+            for k in range(5):
+                x = cx - 44 + k * 22
+                b += f'<line x1="{x}" y1="186" x2="{x - 8}" y2="210" stroke="{INK}" stroke-opacity=".75" stroke-width="4" stroke-linecap="round"/>'
+            b += f'<ellipse cx="{cx}" cy="170" rx="58" ry="20" fill="{MUTED}" fill-opacity=".55"/>'
+        else:
+            b += f'<circle cx="{cx}" cy="190" r="22" fill="{SUN}"/>'
+            for k in range(8):
+                a = math.radians(k * 45)
+                b += f'<line x1="{cx + 29 * math.cos(a):.0f}" y1="{190 + 29 * math.sin(a):.0f}" x2="{cx + 38 * math.cos(a):.0f}" y2="{190 + 38 * math.sin(a):.0f}" stroke="{SUN}" stroke-width="5" stroke-linecap="round"/>'
+        b += t(cx, 256, state, 30, col)
+        b += t(cx, 288, ver, 20, MUTED, font=L)
+    b += t(400, 346, "PLAYERS STILL REPORT DAYS OF CLEAR SKY", 22, INK, font=L)
+    b += t(400, 380, "ROCKSTAR HASN'T COMMENTED", 18, MUTED, font=L)
+    return fig(b, "Timeline of GTA VI's weather fixes: update 01.002.002 on November 23 and 01.003.000 on November 30 both fixed weather that stayed the same for too long; 01.003.001 on December 8 lists no weather fix, and players still report long stretches of clear sky")
