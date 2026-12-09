@@ -8,6 +8,56 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-banned-in-iraq",
+        date="2026-12-10",
+        title="Iraq bans GTA 6, with fines of 30 million dinars for anyone who keeps selling it",
+        desc="Iraq's Communications and Media Commission banned GTA VI on December 9, citing violence and content against public morals. Sellers and distributors face a fine of 30 million dinars, about $20,000, per violation.",
+        fig=art.iraq_ban,
+        body="""
+  <p>GTA VI is now officially banned in Iraq. The country's media regulator, the <b>Communications and Media Commission</b> (CMC), announced the ban on December 9 through the state news agency INA, AFP reports. As far as we can find, it's the first government to ban GTA VI by name since launch. AFP notes Tajikistan already bans the Grand Theft Auto series as a whole.</p>
+  <h2>What the ban covers</h2>
+  <ul>
+    <li><b>No selling or distributing the game in Iraq.</b> The CMC's regulation covers producing, importing, publishing or circulating games with excessive or unjustified violence, or that encourage criminal behaviour (Iraq Business News, 964media).</li>
+    <li><b>Fines of 30 million Iraqi dinars</b>, about $20,000 at the official rate, for each recorded violation, plus possible court referral for licensed businesses.</li>
+    <li><b>Stores and platforms.</b> The CMC says it will write to the developer, the publisher and the online stores to stop sales in Iraq. Rockstar, Sony and Microsoft haven't commented as of December 10.</li>
+    <li><b>Kurdistan Region.</b> 964media reports the region's communications ministry will tell internet providers to block the game once it gets the official letter from Baghdad, starting with its optional family internet packages.</li>
+  </ul>
+  <h2>Why</h2>
+  <p>The commission says the game shows crimes, assaults and violence, and material that goes against public morals, and that the ban is meant to protect children in particular. It also asked parents to check age ratings. Iraq Business News says the CMC called blocking a last resort after looking at other options.</p>
+  <h2>Context</h2>
+  <p>Iraq has banned games before: AFP notes it blocked Roblox in 2025 over child safety concerns. 964media reports that a union of Islamic scholars in the Kurdistan Region had already declared the game forbidden on launch day, November 19. What we can't say yet is how the ban will work in practice for people who already own the game, since nothing reported so far mentions playing it. Elsewhere, the only regional difference we know of is Japan's <a href="/news/gta-6-japan-version-censored-cero-z/">censored CERO Z version</a>. More on where the game is sold is on our <a href="/platforms/">platforms page</a>.</p>""",
+        sources=[("Dawn (AFP): Iraq bans smash hit Grand Theft Auto VI over 'harmful' content", "https://www.dawn.com/news/2050111/iraq-bans-smash-hit-grand-theft-auto-vi-over-harmful-content"),
+                 ("964media: GTA VI banned in Iraq as sellers threatened with $19K fine", "https://en.964media.com/57052/"),
+                 ("Iraq Business News: GTA VI Banned in Iraq", "https://www.iraq-businessnews.com/2026/12/09/gta-vi-banned-in-iraq/"),
+                 ("The Jerusalem Post: Iraq's media regulator bans Grand Theft Auto VI", "https://www.jpost.com/business-and-innovation/article-917622")],
+    ),
+    dict(
+        slug="gta-6-carly-rae-jepsen-run-away-with-me-hot-100",
+        date="2026-12-10",
+        title="GTA 6 puts Carly Rae Jepsen's Run Away With Me on the Billboard Hot 100 for the first time, 11 years late",
+        desc="Run Away With Me debuted at No. 89 on the Hot 100 dated December 12, after 3.4 million US streams in a week. Grand Theft Auto VI: The Album spent a second week at No. 1 on the Billboard 200.",
+        fig=art.hot100_debut,
+        body="""
+  <p>The song everyone remembers from GTA VI's first chapter has finally made the main US singles chart. <b>Carly Rae Jepsen's "Run Away With Me"</b>, a 2015 single from her album <i>E•MO•TION</i>, debuted at <b>No. 89 on the Billboard Hot 100</b> dated December 12. It never charted there when it came out. Pitchfork, Yahoo Entertainment and Dork all reported the debut on December 8 and 9.</p>
+  <h2>The numbers</h2>
+  <ul>
+    <li><b>3.4 million official US streams</b> in the week of November 27 to December 3, up 89% on the week before, according to Luminate data reported by Inquisitr.</li>
+    <li><b>Jepsen's first Hot 100 entry since 2015,</b> when "I Really Like You" peaked at No. 39. "Call Me Maybe" spent nine weeks at No. 1 in 2012.</li>
+    <li><b>It had already gone further in the UK,</b> reaching No. 28 there in November, its highest UK position ever (<a href="/news/gta-6-the-album-number-one-billboard-200/">our earlier chart post</a>).</li>
+  </ul>
+  <h2>The Album: a second week at No. 1</h2>
+  <p><b>Grand Theft Auto VI: The Album</b>, the 34-song soundtrack album from Atlantic Records, was still No. 1 on the Billboard 200 in its second week, Yahoo Entertainment and Inquisitr report. We haven't found the week-two unit figure yet. In the game, "Run Away With Me" also plays on <b>Flash FM</b>, the pop station (Inquisitr).</p>
+  <details class="spoiler"><summary>Where the song plays in the story (Chapter 1 spoiler)</summary>
+  <p>It's the soundtrack to a scripted sequence in the Chapter 1 mission <b>"Day Release"</b>. Jason and Lucia share a jet ski in a race, go to a yacht party and then drive through Vice City in a sports car as a remix of the song plays.</p>
+  </details>
+  <h2>What Jepsen said</h2>
+  <p>Jepsen bought a PS5 after the song went viral, played the mission and posted that it was "AMAZING" (Yahoo Entertainment, Dork). She told the BBC in November she was glad to see the song getting the attention it never had in 2015. Justice's <a href="/news/gta-6-justice-original-score-december-11/">Original Score</a> is out on December 11, so next week's charts could have more GTA VI music in them. Every station is on our <a href="/radio-stations/">radio guide</a>.</p>""",
+        sources=[("Pitchfork via Yahoo: Carly Rae Jepsen's 'Run Away With Me' Makes Hot 100 Debut Thanks to GTA VI", "https://www.yahoo.com/entertainment/music/articles/carly-rae-jepsen-run-away-141201739.html"),
+                 ("Yahoo Entertainment: How 'GTA 6' helped catapult Carly Rae Jepsen's 'Run Away With Me' into the Billboard Hot 100", "https://www.yahoo.com/entertainment/music/article/how-gta-6-helped-catapult-carly-rae-jepsens-bubblegum-pop-song-run-away-with-me-into-the-billboard-hot-100-170053361.html"),
+                 ("Inquisitr: Carly Rae Jepsen's 'Run Away With Me' debuts at No. 89 on Hot 100 after GTA VI", "https://www.inquisitr.com/carly-rae-jepsen-hot-100-gta-vi/"),
+                 ("Dork: Carly Rae Jepsen's 'Run Away With Me' has made the Hot 100, courtesy of a GTA VI yacht party", "https://readdork.com/news/carly-rae-jepsens-run-away-me-made")],
+    ),
+    dict(
         slug="gta-6-hidden-radio-message-rhythm-of-the-night",
         date="2026-12-09",
         title="GTA 6's radio hides a creepy voice: the Rhythm of the Night message about 'a town you should not see'",
@@ -824,6 +874,7 @@ POSTS = [
   <details class="spoiler"><summary>Where "Run Away With Me" plays (Chapter 1 spoiler)</summary>
   <p>It isn't only on the radio. It's the song in a scripted sequence in Chapter 1: Jason and Lucia leave a boat party and drive through Vice City in time with the music.</p>
   </details>
+  <p><b>Update, December 10:</b> The Album held No. 1 for a second week, and "Run Away With Me" debuted at No. 89 on the US Hot 100, its first time on that chart. <a href="/news/gta-6-carly-rae-jepsen-run-away-with-me-hot-100/">Read more</a>.</p>
   <h2>Not counted here</h2>
   <p>The Spotify "first day record" of 29.85 million streams is still a third-party figure that Spotify and Atlantic haven't confirmed. Justice's separate <a href="/news/gta-6-justice-original-score-december-11/">Original Score comes out on December 11</a>, so it isn't part of these charts. For the in-game stations, see our <a href="/radio-stations/">radio stations guide</a>.</p>""",
         sources=[("Complex: 'Grand Theft Auto VI' Makes History as First Video Game Soundtrack to Top Billboard 200", "https://www.complex.com/music/a/markelibert/gta-6-album-billboard-200-number-one-debut"),

@@ -1187,3 +1187,32 @@ def weather_stuck():
     b += t(400, 346, "PLAYERS STILL REPORT DAYS OF CLEAR SKY", 22, INK, font=L)
     b += t(400, 380, "ROCKSTAR HASN'T COMMENTED", 18, MUTED, font=L)
     return fig(b, "Timeline of GTA VI's weather fixes: update 01.002.002 on November 23 and 01.003.000 on November 30 both fixed weather that stayed the same for too long; 01.003.001 on December 8 lists no weather fix, and players still report long stretches of clear sky")
+
+
+def iraq_ban():
+    b = t(400, 58, "BANNED IN IRAQ", 36)
+    rows = [("DEC 9", "ANNOUNCED", SUN), ("IQD 30M", "FINE PER BREACH", PINK), ("ABOUT $20K", "AT OFFICIAL RATE", GOOD)]
+    for i, (a, s, c) in enumerate(rows):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 92, 224, 170)
+        b += t(cx, 176, a, 40 if len(a) < 8 else 34, c)
+        b += t(cx, 222, s, 20, INK, font=L)
+    b += panel(40, 284, 720, 62, dashed=True)
+    b += t(400, 324, "NO SALES OR DISTRIBUTION IN IRAQ", 22, INK, font=L)
+    b += t(400, 382, "ISSUED BY THE COMMUNICATIONS AND MEDIA COMMISSION", 18, MUTED, font=L)
+    return fig(b, "Original graphic summarising Iraq's ban on GTA VI: announced December 9, 2026 by the Communications and Media Commission, with a fine of 30 million Iraqi dinars, about 20,000 US dollars, for each recorded violation by anyone selling or distributing the game")
+
+
+def hot100_debut():
+    b = t(400, 58, "A 2015 SONG'S FIRST HOT 100", 34)
+    b += panel(40, 88, 300, 270)
+    b += f'<text x="190" y="238" font-family="{D}" font-size="118" fill="url(#aNum)" text-anchor="middle">#89</text>'
+    b += t(190, 290, "BILLBOARD HOT 100", 22, INK, font=L) + t(190, 322, "CHART DATED DEC 12", 20, MUTED, font=L)
+    rows = [("3.4M", "US STREAMS IN A WEEK", SUN), ("+89%", "ON THE WEEK BEFORE", GOOD), ("2 WEEKS", "THE ALBUM AT NO. 1", PINK)]
+    for i, (a, s, c) in enumerate(rows):
+        y = 88 + i * 92
+        b += panel(366, y, 394, 78)
+        b += t(380, y + 52, a, 36, c, anchor="start")
+        b += t(744, y + 48, s, 19, INK, anchor="end", font=L)
+    b += t(400, 388, "CARLY RAE JEPSEN · RUN AWAY WITH ME", 18, MUTED, font=L)
+    return fig(b, "Original graphic: Carly Rae Jepsen's 2015 song Run Away With Me debuted at number 89 on the Billboard Hot 100 dated December 12, 2026, after 3.4 million US streams in a week, up 89 percent, while Grand Theft Auto VI: The Album spent a second week at number 1 on the Billboard 200")
