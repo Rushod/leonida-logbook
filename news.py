@@ -8,6 +8,63 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-online-mode-summer-2027-kotaku-report",
+        date="2026-12-10",
+        title="GTA 6's online mode is at least six months away, Kotaku reports",
+        desc="Kotaku's sources say Rockstar's next online mode isn't ready and summer 2027 is the earliest realistic window, possibly as a beta. Some sources think even that could slip. Rockstar still hasn't announced it.",
+        fig=art.online_wait,
+        body="""
+  <p>If you've been waiting for GTA VI's version of GTA Online, settle in. Kotaku reported on December 9 that the mode is still <b>at least six months away</b>, citing several people familiar with its development. GamesRadar+, Gamereactor and others have since picked up the report. Rockstar hasn't commented, and it still hasn't officially announced an online mode at all.</p>
+  <h2>What the report says</h2>
+  <ul>
+    <li><b>Summer 2027 at the earliest.</b> Rockstar reportedly planned to release online about six months after the story game, which came out on November 19.</li>
+    <li><b>Possibly as a beta first</b>, the way Red Dead Online started after Red Dead Redemption 2.</li>
+    <li><b>Sources disagree on the date.</b> Some worry it will slip past summer 2027; others still think summer is likely.</li>
+    <li><b>It isn't ready.</b> Gamereactor's summary says one source described a lot of work still left as of September, and that Rockstar doesn't feel pressure to rush while the story mode gives players plenty to do.</li>
+  </ul>
+  <h2>How that compares</h2>
+  <p>GTA Online launched 14 days after GTA V in 2013. Red Dead Online arrived as a beta about a month after Red Dead Redemption 2 in 2018, and dropped the beta label about six months later. GTA VI is already three weeks past launch with nothing announced, so a wait into mid-2027 would be the longest gap yet.</p>
+  <h2>It fits what we'd already heard</h2>
+  <p>This lines up with earlier reporting: Twitch chief executive Dan Clancy's comments in September pointed to 2027, and Bloomberg's Jason Schreier said in November he expects an online component <a href="/news/gta-6-sideways-expansion-schreier-no-eight-year-wait/">"probably next year"</a>. It also rules out the rumours of a December 2026 launch. All of this is still reporting, not an announcement, and we'll treat it that way until Rockstar says something. In the meantime, the current GTA Online on GTA V is still running. Our <a href="/online/">online explainer</a> has the full picture.</p>""",
+        sources=[("GamesRadar+: GTA 6 Online reportedly at least 6 months away", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-reportedly-at-least-6-months-away/"),
+                 ("Gamereactor: GTA 6 Online reportedly months away as Rockstar feels no need to rush", "https://www.gamereactor.eu/gta-6-online-summer-2027-rumor/")],
+    ),
+    dict(
+        slug="gta-6-wyman-classic-cars-all-five-wreck-locations",
+        date="2026-12-10",
+        title="GTA 6's Wyman classic car collection: all five cars, every wreck, and what it costs",
+        desc="Ultimate Edition owners can rebuild five classic cars with Wyman: the '67 Transgressor, '70 Riata, '64 Mamba GT, Reynolds Kit Car and '72 Deviant. You scan 15 wrecks in total and pay a fee for each car.",
+        fig=art.wyman_cars,
+        body="""
+  <p>One of the Ultimate Edition's extras is a <b>Classic Car Collection</b>, and it turns out to be a scavenger hunt rather than five cars in a garage. Wyman, the mud-racing mechanic you meet in Chapter 2, rebuilds classics if you find and scan old wrecks of the same model around Leonida. Here's how it works, based on guides from Push Square, GamesRadar+ and Stealthy Gaming.</p>
+  <h2>How to start it</h2>
+  <ul>
+    <li><b>You need the Ultimate Edition.</b> Standard Edition players can still do Wyman's mud race, but he won't start the collection.</li>
+    <li><b>Chapter 2.</b> After the Thrillbillies mud race, collect the '67 Vapid Dominator Buggy from the Paradise garage in Watson Bay, Mariana County. Wyman then texts you about the first car.</li>
+    <li>The job is tracked in your progress menu under <b>Exploration</b>, and either Jason or Lucia can do it.</li>
+  </ul>
+  <h2>The five cars</h2>
+  <div class="scroll"><table>
+    <tr><th>Car</th><th>Wrecks</th><th>Where the wrecks are</th></tr>
+    <tr><td><b>'67 Transgressor</b></td><td class="n">3</td><td>All in Port Gellhorn: a trailer park on Tanglewood Ln, a garage on Gellhorn Ave, and the southern tip below Dirt Merchants</td></tr>
+    <tr><td><b>'70 Riata</b></td><td class="n">3</td><td>Key Lento (Sunset Dr), Southwind and Shoreless Keys</td></tr>
+    <tr><td><b>'64 Mamba GT</b></td><td class="n">4</td><td>Eastern Gellhorn north of the state prison, a pond by the Dirt Track Races, an alley in Ambrosia, and a broken bridge in northern Moreau</td></tr>
+    <tr><td><b>Reynolds Kit Car</b></td><td class="n">5</td><td>Salton in Vice City, Casanova Island, a container on Wild Hog Point west of Port Gellhorn, Watson Bay, and a garage in northwest Capri</td></tr>
+    <tr><td><b>'72 Deviant</b></td><td class="n">0</td><td>No wrecks. Wyman calls once the other four are done</td></tr>
+  </table></div>
+  <p class="note">Wreck locations from Push Square's guide. A small reward for each scan is reported, but guides disagree on the amount.</p>
+  <h2>What it costs</h2>
+  <ul>
+    <li><b>$1,500</b> each for the first four cars, paid to Wyman through the BuckMe app.</li>
+    <li><b>The Deviant</b> is $1,000 according to Push Square; GamesRadar+ lists $1,500.</li>
+    <li>Pick the cars up at Wyman's Auto Salvage on the edge of Capri. To keep one, park it in your garage or register it at a Pay 'n' Spray ($100). An unregistered car goes back to Wyman's yard, and you can fetch it again from the Vehicles menu, so you can't lose them for good.</li>
+  </ul>
+  <p>There's no trophy tied to the collection, according to GTABase via Stealthy Gaming. For everything else in the edition, see our <a href="/editions/">Standard vs Ultimate guide</a>, and for other rare rides, <a href="/news/gta-6-special-cars-spiderweb-coquette-growler-gold-cars/">the special cars behind locked doors</a>.</p>""",
+        sources=[("Push Square: GTA 6 Wyman's Classic Car Locations", "https://pushsquare.com/guides/gta-6-wymans-classic-car-locations"),
+                 ("GamesRadar+: GTA 6 Wyman's cars", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wymans-cars/"),
+                 ("Stealthy Gaming: GTA 6 Wyman cars", "https://stealthygaming.com/gta-6-wyman-cars/")],
+    ),
+    dict(
         slug="gta-6-banned-in-iraq",
         date="2026-12-10",
         title="Iraq bans GTA 6, with fines of 30 million dinars for anyone who keeps selling it",

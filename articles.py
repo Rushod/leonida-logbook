@@ -194,12 +194,12 @@ EDITIONS = f"""
   <h2>What the Ultimate Edition adds</h2>
   <div class="scroll"><table>
     <tr><th>Type</th><th>Reported contents</th></tr>
-    <tr><td><b>Vehicles</b></td><td>'67 Vapid Dominator Buggy with Paradise Garage, '95 Grotti Cheetah, Shitzu Squalo, a Vapid Ganado Retro Build at Jason's safehouse, and a Classic Car Collection</td></tr>
+    <tr><td><b>Vehicles</b></td><td>'67 Vapid Dominator Buggy with Paradise Garage, '95 Grotti Cheetah, Shitzu Squalo, a Vapid Ganado Retro Build at Jason's safehouse, and a Classic Car Collection: five cars Wyman rebuilds once you find their wrecks (<a href="/news/gta-6-wyman-classic-cars-all-five-wreck-locations/">guide</a>)</td></tr>
     <tr><td><b>Weapons</b></td><td>Hawk &amp; Little Morgan Revolver and personalized weapon variants</td></tr>
     <tr><td><b>Style</b></td><td>Vice City Styles for Jason and Lucia, Goodtime Gear, Stock 305 Clothing Store, Sara's Unisex Salon and Electric Fang Tattoo</td></tr>
     <tr><td><b>Other</b></td><td>Vehicle Mod Shops, and the PTT Youngin$ Compound and Scores</td></tr>
   </table></div>
-  <p class="note">This list comes from press coverage of the store listings. Check the edition's page in your console store for the final wording.</p>
+  <p class="note">This list comes from press coverage of the store listings, plus what players have found in the game since launch. Check the edition's page in your console store for the final wording.</p>
   <h2>The pre-order bonus comes with both</h2>
   <p>The Vintage Vice City Pack is included with either edition if you buy by launch day, November 19. It contains a two-tone '55 Vapid Stanier, the Shore Court Garage, and two outfits and hairstyles each for Jason and Lucia.</p>
   <h2>Which one fits you</h2>

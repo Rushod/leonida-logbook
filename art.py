@@ -1216,3 +1216,32 @@ def hot100_debut():
         b += t(744, y + 48, s, 19, INK, anchor="end", font=L)
     b += t(400, 388, "CARLY RAE JEPSEN · RUN AWAY WITH ME", 18, MUTED, font=L)
     return fig(b, "Original graphic: Carly Rae Jepsen's 2015 song Run Away With Me debuted at number 89 on the Billboard Hot 100 dated December 12, 2026, after 3.4 million US streams in a week, up 89 percent, while Grand Theft Auto VI: The Album spent a second week at number 1 on the Billboard 200")
+
+
+def online_wait():
+    b = t(400, 58, "HOW LONG UNTIL ONLINE?", 36)
+    rows = [("GTA V", "2013", "14 DAYS", GOOD), ("RDR 2", "2018", "ABOUT 1 MONTH (BETA)", SUN), ("GTA VI", "2026", "SUMMER 2027 AT THE EARLIEST?", PINK)]
+    for i, (g, y, s, c) in enumerate(rows):
+        yy = 90 + i * 88
+        b += panel(40, yy, 720, 74, dashed=(i == 2))
+        b += t(62, yy + 50, g, 34, c, anchor="start")
+        b += t(196, yy + 48, y, 22, MUTED, anchor="start", font=L)
+        b += t(738, yy + 48, s, 22, INK, anchor="end", font=L)
+    b += t(400, 382, "GTA VI FIGURE: KOTAKU'S SOURCES, NOT ROCKSTAR. NOTHING IS ANNOUNCED", 17, MUTED, font=L)
+    return fig(b, "Original graphic comparing how long Rockstar's online modes took after each game's launch: GTA Online arrived 14 days after GTA V in 2013, Red Dead Online's beta about a month after Red Dead Redemption 2 in 2018, and for GTA VI Kotaku's sources point to summer 2027 at the earliest. Rockstar hasn't announced an online mode.")
+
+
+def wyman_cars():
+    b = t(400, 58, "WYMAN'S CLASSIC CARS", 36)
+    rows = [("'67 TRANSGRESSOR", 3), ("'70 RIATA", 3), ("'64 MAMBA GT", 4), ("REYNOLDS KIT CAR", 5), ("'72 DEVIANT", 0)]
+    for i, (n, k) in enumerate(rows):
+        yy = 84 + i * 56
+        b += panel(40, yy, 720, 48, dashed=(k == 0))
+        b += t(60, yy + 34, n, 24, INK, anchor="start", font=L)
+        if k:
+            for j in range(k):
+                b += f'<rect x="{520 + j * 44}" y="{yy + 12}" width="32" height="24" rx="5" fill="{SUN}"/>'
+        else:
+            b += t(740, yy + 34, "WYMAN CALLS YOU", 22, PINK, anchor="end", font=L)
+    b += t(400, 388, "BOXES = WRECKS TO SCAN · ULTIMATE EDITION ONLY", 18, MUTED, font=L)
+    return fig(b, "Original graphic listing Wyman's five classic cars in GTA VI and how many wrecks you scan for each: '67 Transgressor 3, '70 Riata 3, '64 Mamba GT 4, Reynolds Kit Car 5, and the '72 Deviant none, since Wyman calls you once the other four are done. The collection is part of the Ultimate Edition.")
