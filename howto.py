@@ -71,6 +71,7 @@ PROFILE = page("/criminal-profile/", "How to", "GTA 6 Criminal Profile explained
   <div class="panel" style="max-width:66ch;margin:10px 0"><h3 style="margin:0 0 6px">Professional</h3><p style="margin:0 0 6px">Stealth, no violence, clean getaways. Threaten staff without hurting them, disable alarms, destroy CCTV tapes.</p><p class="note" style="margin:0"><b>Focus:</b> Stealth takedowns · <b>Police:</b> Normal</p></div><div class="panel" style="max-width:66ch;margin:10px 0"><h3 style="margin:0 0 6px">Hardened</h3><p style="margin:0 0 6px">Putting enemies down without killing them: shots to the legs or shoulders (you'll see a yellow hitmarker).</p><p class="note" style="margin:0"><b>Focus:</b> Stealth takedowns · <b>Police:</b> Normal</p></div><div class="panel" style="max-width:66ch;margin:10px 0"><h3 style="margin:0 0 6px">Violent</h3><p style="margin:0 0 6px">Killing enemies, headshots, finishing off downed enemies, killing civilians or police.</p><p class="note" style="margin:0"><b>Focus:</b> Headshots · <b>Police:</b> Normal</p></div><div class="panel" style="max-width:66ch;margin:10px 0"><h3 style="margin:0 0 6px">Psycho</h3><p style="margin:0 0 6px">Killing sprees, killing pets, lots of dead cops and civilians, driving over gravestones.</p><p class="note" style="margin:0"><b>Focus:</b> Headshots · <b>Police:</b> May shoot on sight, and you can't surrender</p></div><div class="panel" style="max-width:66ch;margin:10px 0"><h3 style="margin:0 0 6px">Irredeemable</h3><p style="margin:0 0 6px">Staying Psycho for a long time with no non-violent actions.</p><p class="note" style="margin:0"><b>Focus:</b> No passive way · <b>Police:</b> Shoot on sight, and you can't surrender. Permanent.</p></div>
   <h2>Can you change it back?</h2>
   <p>Yes, for the first four. Playing quietly and non-lethally moves you back toward Professional. <b>Irredeemable is permanent</b> for that character, so if you go on rampages, mix in some calm play before it locks.</p>
+  <p>Why it exists: Rockstar's Rob Nelson calls it GTA VI's take on Red Dead Redemption 2's honour system, built so people react to how you play. <a href="/news/gta-6-rockstar-explains-no-mission-replay-criminal-profile/">What Rockstar said</a>.</p>
   <h2>How to check it</h2>
   <ul>
     <li>Open the map, press <b>L1 / LB</b> to reach the <b>Jason &amp; Lucia</b> tab and pick a character. The rating is at the top.</li>
@@ -110,6 +111,8 @@ STATS = page("/stats/", "How to", "How to train Strength, Cardio and Focus in GT
     <li>Golf, pool and fishing also raise it.</li>
     <li>Your <a href="/criminal-profile/">Criminal Profile</a> decides which combat actions build Focus: stealth takedowns if you're Professional or Hardened, headshots if you're Violent or worse.</li>
   </ul>
+  <h2>Shortcut: stat boost missions</h2>
+  <p>Some hidden side missions give a permanent boost when you finish them. The alien abduction mission raises max health, stamina and Focus at once. The Final Flush and the mushroom obstacle course raise stamina, Circles of Hell raises health, and the iguana shooting bet raises Focus. See <a href="/news/gta-6-hidden-stat-boost-missions/">all six and how to start them</a>.</p>
   <h2>Tips</h2>
   <ul>
     <li>Have a protein shake or bar after working out to recover faster.</li>
@@ -189,6 +192,8 @@ MONEY = page("/make-money/", "How to", "How to make money in GTA 6",
     <tr><td><a href="/walkthrough/childs-play/">Child's Play</a></td><td class="n">$30,000</td></tr>
     <tr><td><a href="/walkthrough/the-cartel-heist/">The Cartel Heist</a></td><td class="n">$120,000</td></tr>
   </table></div>
+  <h2>The stash bag glitch</h2>
+  <p>Players could duplicate the loot in a stash bag by crouching, dropping it and picking it up again without moving. It survived update 01.003.000, but <b>update 01.003.001 (December 8) closed it</b>: GamesRadar tested it on PS5 afterwards and it no longer works, even though Rockstar's notes don't mention it. No working replacement has been confirmed. See <a href="/news/gta-6-stash-bag-glitch-patched-01-003-001/">the stash bag glitch is patched</a>.</p>
   <p>Robbing and fencing also fill eleven lines of the <a href="/100-percent/">100% checklist</a>. See the <a href="/robberies/">robbery guide</a> for how robberies work.</p>""")
 
 PAGES = [
