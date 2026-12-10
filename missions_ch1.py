@@ -156,7 +156,7 @@ CH1 = {
         "When Jason wants something else, play <i>Street Trash 3</i> until you die.",
         "A cutscene skips to the next morning and the mission ends.",
     ],
-    tips=["In <i>Tenebrae Lux</i>, spiked and triple pieces destroy flat pieces. Clear the board to finish a puzzle.",
+    tips=["In <i>Tenebrae Lux</i>, spiked and triple pieces destroy flat pieces. Clear the board to finish a puzzle. The minigame also hides a <a href=\"/news/gta-6-tenebrae-lux-secret-ending-11-notes/\">secret ending</a> you can chase later from the JoyStation.",
           "You can play the JoyStation any time you're home. Playing each home game counts toward \"Video games played\" on the <a href=\"/100-percent/\">100% list</a>."],
 ),
 "Coming Home": dict(
