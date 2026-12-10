@@ -1245,3 +1245,31 @@ def wyman_cars():
             b += t(740, yy + 34, "WYMAN CALLS YOU", 22, PINK, anchor="end", font=L)
     b += t(400, 388, "BOXES = WRECKS TO SCAN · ULTIMATE EDITION ONLY", 18, MUTED, font=L)
     return fig(b, "Original graphic listing Wyman's five classic cars in GTA VI and how many wrecks you scan for each: '67 Transgressor 3, '70 Riata 3, '64 Mamba GT 4, Reynolds Kit Car 5, and the '72 Deviant none, since Wyman calls you once the other four are done. The collection is part of the Ultimate Edition.")
+
+
+def stash_handover():
+    b = t(400, 58, "STASH BAG GLITCH: ROUND TWO", 36)
+    steps = [("1", "HAND OVER", "D-PAD RIGHT + O/B"), ("2", "TAKE COVER", "R1/RB AT A WALL"), ("3", "HAND OVER", "AGAIN, BEFORE IT ENDS")]
+    for i, (n, a, k) in enumerate(steps):
+        cx = 152 + i * 248
+        b += panel(cx - 112, 92, 224, 220, dashed=(i == 2))
+        b += f'<text x="{cx}" y="178" font-family="{D}" font-size="64" fill="{SUN}" text-anchor="middle" letter-spacing="1">{n}</text>'
+        b += t(cx, 232, a, 26, INK, font=L)
+        b += t(cx, 272, k, 15, MUTED, font=L)
+    b += t(400, 352, "JASON AND LUCIA TOGETHER · THE BAG'S VALUE SHOULD DOUBLE", 19, GOOD, font=L)
+    b += t(400, 384, "FOUND AFTER 01.003.001 · TIMING IS FIDDLY · EXPECT A PATCH", 16, MUTED, font=L)
+    return fig(b, "Original graphic showing the three steps of GTA VI's new stash bag glitch reported on December 10: start handing a stash bag to your partner, go into cover against a wall straight away, then start the hand-over again before the first one finishes. Jason and Lucia have to be together, and the bag's value should double. It works after update 01.003.001, but the timing is fiddly and a patch is expected.")
+
+
+def twist_kept():
+    b = t(400, 58, "THE TWIST ROCKSTAR KEPT", 36)
+    b += panel(40, 88, 340, 230, dashed=True)
+    b += t(210, 150, "THE QUESTION", 22, MUTED, font=L)
+    b += f'<text x="210" y="226" font-family="{D}" font-size="44" fill="{PINK}" text-anchor="middle" letter-spacing="1">CHANGE IT?</text>'
+    b += t(210, 280, "ASKED AGAIN AND AGAIN", 18, MUTED, font=L)
+    b += panel(420, 88, 340, 230)
+    b += t(590, 150, "THE ANSWER", 22, MUTED, font=L)
+    b += f'<text x="590" y="226" font-family="{D}" font-size="44" fill="{GOOD}" text-anchor="middle" letter-spacing="1">KEEP IT</text>'
+    b += t(590, 280, "SOFTENED, NOT CUT", 18, MUTED, font=L)
+    b += t(400, 370, "ROB NELSON TO EUROGAMER · STORY DETAILS HIDDEN IN THE POST", 18, MUTED, font=L)
+    return fig(b, "Original spoiler-free graphic: during development Rockstar staff repeatedly asked whether GTA VI's big early story reveal should be changed, and the answer was to keep it and soften it rather than cut it, according to Rob Nelson's interview with Eurogamer.")

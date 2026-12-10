@@ -193,7 +193,8 @@ MONEY = page("/make-money/", "How to", "How to make money in GTA 6",
     <tr><td><a href="/walkthrough/the-cartel-heist/">The Cartel Heist</a></td><td class="n">$120,000</td></tr>
   </table></div>
   <h2>The stash bag glitch</h2>
-  <p>Players could duplicate the loot in a stash bag by crouching, dropping it and picking it up again without moving. It survived update 01.003.000, but <b>update 01.003.001 (December 8) closed it</b>: GamesRadar tested it on PS5 afterwards and it no longer works, even though Rockstar's notes don't mention it. No working replacement has been confirmed. See <a href="/news/gta-6-stash-bag-glitch-patched-01-003-001/">the stash bag glitch is patched</a>.</p>
+  <p>Players could duplicate the loot in a stash bag by crouching, dropping it and picking it up again without moving. It survived update 01.003.000, but <b>update 01.003.001 (December 8) closed it</b>: GamesRadar tested it on PS5 afterwards and it no longer works, even though Rockstar's notes don't mention it. See <a href="/news/gta-6-stash-bag-glitch-patched-01-003-001/">the stash bag glitch is patched</a>.</p>
+  <p><b>New on December 10:</b> a second version doubles a bag's value by interrupting the hand-over between Jason and Lucia (start the hand-over, go into cover, start it again). GamesRadar+ tested it and says it works, but the timing is awkward and it will probably be patched. See <a href="/news/gta-6-new-stash-bag-glitch-hand-over-cover/">the new stash bag glitch</a>.</p>
   <p>Robbing and fencing also fill eleven lines of the <a href="/100-percent/">100% checklist</a>. See the <a href="/robberies/">robbery guide</a> for how robberies work.</p>""")
 
 PAGES = [

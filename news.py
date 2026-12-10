@@ -8,6 +8,52 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-new-stash-bag-glitch-hand-over-cover",
+        date="2026-12-10",
+        title="GTA 6 has a new stash bag money glitch, two days after Rockstar patched the old one",
+        desc="The drop-and-pick-up trick died in update 01.003.001, but players have found another way to double a stash bag's value: start handing it to your partner, dive into cover, and hand it over again. GamesRadar+ says it works, but the timing is awkward.",
+        fig=art.stash_handover,
+        body="""
+  <p>Rockstar <a href="/news/gta-6-stash-bag-glitch-patched-01-003-001/">closed the original stash bag glitch</a> in update 01.003.001 on December 8. Two days later there's already a replacement. GamesRadar+ reported on December 10 that a new version, shown by YouTuber Leonida Mojo, doubles what's in a stash bag by interrupting the hand-over between Jason and Lucia. GamesRadar's writer tried it and says it works, though "the timing is a little awkward".</p>
+  <h2>How it works</h2>
+  <ul>
+    <li><b>You need both characters together</b>, a stash bag with loot in it, and a wall or other cover right next to you.</li>
+    <li><b>Start the hand-over</b> to your partner (D-pad Right, then Circle on PS5 or B on Xbox).</li>
+    <li><b>Go into cover straight away</b> with R1/RB.</li>
+    <li><b>Start the hand-over again</b> before the first one finishes. When you switch to your partner, the bag's value should have doubled.</li>
+  </ul>
+  <p class="note">Steps as described by GamesRadar+. It doesn't name the game version, but the report comes after the December 8 update, so it should work on 01.003.001. We haven't seen a second outlet test it yet.</p>
+  <h2>How it differs from the old glitch</h2>
+  <p>The first glitch only needed one character: crouch, drop the bag and pick it up again. This one needs Jason and Lucia in the same place and a tight button sequence, so it's slower to repeat. GamesRadar says the easy version is gone, and it expects Rockstar to patch this one too.</p>
+  <h2>Should you use it?</h2>
+  <p>That's up to you. GTA VI is single-player, and nobody has reported money being taken back after the last fix. Make a <a href="/how-to-save/">manual save</a> first in case something goes wrong, and expect the trick to stop working after the next patch. If you'd rather not glitch, our <a href="/make-money/">money guide</a> covers the reliable ways to earn.</p>""",
+        sources=[("GamesRadar+: GTA 6 fans discover new stash bag money glitch just 2 days after Rockstar killed the last one", "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-discover-new-stash-bag-money-glitch-just-2-days-after-rockstar-killed-the-last-one-ive-tried-it-but-its-harder-to-pull-off/")],
+    ),
+    dict(
+        slug="gta-6-rob-nelson-early-twist-doubts",
+        date="2026-12-10",
+        title="Rockstar was asked again and again to change GTA 6's big early twist, says Rob Nelson",
+        desc="Rockstar North co-studio head Rob Nelson told Eurogamer that people inside the studio kept asking whether the game's first big story reveal could be changed. Rockstar kept it and softened it instead. Spoilers are hidden.",
+        fig=art.twist_kept,
+        body="""
+  <p>GTA VI's first big story reveal arrives early, and it changes how you see Jason and Lucia's whole trip through Leonida. Rob Nelson, the game's development lead and co-head of Rockstar North, told Eurogamer that it was argued over during development. GamesRadar+ highlighted the interview again on December 10. The basics are below without spoilers. The details are behind the spoiler tag.</p>
+  <h2>What Nelson said, without spoilers</h2>
+  <ul>
+    <li><b>The reveal was questioned repeatedly.</b> People at Rockstar kept asking whether it could be something different, because it makes the couple's fun in Vice City harder to enjoy.</li>
+    <li><b>Rockstar kept it anyway.</b> Nelson's view was that the story wouldn't hit as hard without it.</li>
+    <li><b>The game softens it instead.</b> Soon after, the story tells you the situation is better than it first seems, which leaves you free to enjoy Leonida.</li>
+  </ul>
+  <details class="spoiler"><summary>The twist and how Rockstar handled it (Chapter 1 spoilers)</summary>
+  <p>Jason and Lucia have a son, <b>Tomás</b>. Lucia wants him back and Jason wants to meet him. According to Nelson, colleagues kept asking whether the child could be someone else, such as Lucia's little sister, and he summed up their worry as "I really feel bad having a good time in Vice City!"</p>
+  <p>Rockstar's answer was to show soon afterwards that Tomás is safe with Lucia's aunt, who has a stable life and keeps Lucia updated on how he's doing. In Chapter 1, Jason asks to video-call his son and Lucia says they should wait until their own lives are stable. Nelson also points to Jason's line about meeting his father through a prison glass divider: Jason wants to break that cycle, which explains why the pair are building a future in Vice City first.</p>
+  <p>Critical Hits adds that Lucia didn't tell Jason about the pregnancy because she didn't know about it when they separated. That detail comes from the game, not from Nelson. Our <a href="/walkthrough/">walkthrough</a> covers the missions where Tomás appears.</p>
+  </details>
+  <h2>Why it matters</h2>
+  <p>Rockstar rarely talks about its stories after release. Nelson has now covered the scrapped <a href="/news/gta-6-rob-nelson-three-protagonists-love-story-money/">third protagonist</a>, the <a href="/criminal-profile/">Criminal Profile</a> and now this, so it's one of the most detailed looks yet at how GTA VI's story was built.</p>""",
+        sources=[("GamesRadar+: Rockstar had doubts over GTA 6's big early twist, lead reveals", "https://www.gamesradar.com/games/grand-theft-auto/rockstar-had-doubts-over-gta-6s-big-early-twist-lead-reveals-i-really-feel-bad-having-a-good-time-in-vice-city/"),
+                 ("Critical Hits: Rockstar quase mudou a história do filho de Jason e Lucia em GTA 6", "https://criticalhits.com.br/games/rockstar-quase-mudou-a-historia-do-filho-de-jason-e-lucia-em-gta-6/")],
+    ),
+    dict(
         slug="gta-6-online-mode-summer-2027-kotaku-report",
         date="2026-12-10",
         title="GTA 6's online mode is at least six months away, Kotaku reports",
