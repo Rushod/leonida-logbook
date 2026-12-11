@@ -827,6 +827,23 @@ def tga_noms():
     return fig(b, "GTA VI has eight nominations at The Game Awards 2026: Game of the Year, Best Game Direction, Best Narrative, Best Art Direction, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez as Lucia, and Best Action/Adventure. Winners are announced on December 10, and fan voting closes on December 9")
 
 
+def tga_wins():
+    b = t(400, 62, "THE GAME AWARDS 2026 RESULTS", 34)
+    b += panel(40, 92, 190, 250)
+    b += f'<text x="135" y="232" font-family="{D}" font-size="128" fill="url(#aNum)" text-anchor="middle">8</text>'
+    b += t(135, 290, "AWARDS WON", 21, INK, font=L) + t(135, 322, "BY GTA VI", 22, MUTED, font=L)
+    cats = [("GAME OF THE YEAR", True), ("ACTION/ADVENTURE", True), ("GAME DIRECTION", True), ("NARRATIVE", True),
+            ("SCORE &amp; MUSIC", True), ("AUDIO DESIGN", True), ("PERFORMANCE", True), ("PLAYERS' VOICE", True)]
+    b += panel(250, 92, 510, 250, dashed=True)
+    for i, (c, won) in enumerate(cats):
+        col, row = i // 4, i % 4
+        x = 262 + col * 266
+        y = 140 + row * 54
+        b += star(x + 8, y - 8, 9, solid=won) + t(x + 24, y, c, 19, INK, anchor="start", font=L)
+    b += t(400, 376, "LOST ONLY ART DIRECTION · ONE SHORT OF THE RECORD", 21, SUN, font=L)
+    return fig(b, "GTA VI won eight awards at The Game Awards 2026 on December 10: Game of the Year, Best Action/Adventure, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance for Manni L. Perez as Lucia, and the fan-voted Players' Voice. It lost only Best Art Direction, and its eight wins are one short of the record for a single night")
+
+
 def music_fees():
     b = t(400, 62, "WHAT GTA VI'S RADIO MUSIC REPORTEDLY COST", 30)
     b += panel(40, 92, 330, 250)

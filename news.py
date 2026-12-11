@@ -8,6 +8,48 @@ AUTHOR_BIO = "Adrian R writes the news for Leonida Logbook and has been playing 
 
 POSTS = [
     dict(
+        slug="gta-6-wins-game-of-the-year-game-awards-2026",
+        date="2026-12-11",
+        title="GTA 6 wins Game of the Year at The Game Awards, one of eight trophies on the night",
+        desc="GTA VI won eight awards at The Game Awards 2026, including Game of the Year and Best Performance for Manni L. Perez as Lucia. Its only loss was Best Art Direction, which went to the Ocarina of Time remake. It's Rockstar's first Game of the Year at the show.",
+        fig=art.tga_wins,
+        body="""
+  <p>Three weeks after launch, GTA VI is The Game Awards' Game of the Year. At the show in Los Angeles on Thursday, December 10, Rockstar's game won seven of the eight categories it was <a href="/news/gta-6-game-awards-2026-eight-nominations/">nominated in</a>, plus the fan-voted Players' Voice award, for eight trophies in total.</p>
+  <h2>What GTA VI won</h2>
+  <ul>
+    <li><b>Game of the Year</b>, ahead of 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem and The Legend of Zelda: Ocarina of Time</li>
+    <li><b>Best Game Direction</b></li>
+    <li><b>Best Narrative</b></li>
+    <li><b>Best Score &amp; Music</b></li>
+    <li><b>Best Audio Design</b></li>
+    <li><b>Best Performance</b> for <b>Manni L. Perez</b> as Lucia</li>
+    <li><b>Best Action/Adventure</b></li>
+    <li><b>Players' Voice</b>, the award decided by fans alone</li>
+  </ul>
+  <p>The one category it lost was <b>Best Art Direction</b>, which went to Nintendo's Ocarina of Time remake (Gematsu, Parade). That's the same game that has been trading places with GTA VI at the <a href="/news/gta-6-guinness-world-record-metacritic-ocarina-of-time/">top of Metacritic's all-time list</a>.</p>
+  <h2>How big a night was it?</h2>
+  <ul>
+    <li><b>Eight wins is one short of the record.</b> Parade says it's the second-biggest haul a game has taken home in one night at the show.</li>
+    <li><b>It's Rockstar's first Game of the Year at The Game Awards.</b> Red Dead Redemption 2 lost to God of War in 2018, Outputlag points out.</li>
+    <li><b>It no longer wins Most Anticipated.</b> GTA VI took that award in 2024 and 2025. This year it went to The Witcher IV.</li>
+  </ul>
+  <h2>The speeches</h2>
+  <p>Manni L. Perez thanked the more than 5,000 people at Rockstar who made the game and said its success came from real artists working together: "Not just systems, not just AI, but people," as GameSpot and PC Gamer quote her. GameSpot read it as a dig at the use of AI in games.</p>
+  <p>Rob Nelson, Rockstar North's co-studio head and the game's development lead, accepted Best Game Direction and praised the team for getting through the hard parts of development (The Business Standard). According to Outputlag, the Game of the Year speech thanked the team for sticking together through a long development, thanked Dylan and Manni for playing Jason and Lucia, asked the industry to give teams time to make single-player games, and thanked fans for waiting "mostly patiently".</p>
+  <p class="note">Rockstar still hasn't published a cast list of its own. Dylan Rourke confirmed on launch day that he plays Jason, but he wasn't nominated. Our <a href="/characters/">characters page</a> has who plays whom.</p>
+  <h2>The music performance</h2>
+  <p>The show's "Music of Grand Theft Auto VI" segment was performed by <b>The Weeknd and Michael McDonald</b>, not Justice as several sites had guessed. Beebom reports that The Weeknd sang "My Only Vice", McDonald sang "Starting From Zero", and the two closed together. Every song from the game's stations is on our <a href="/radio-stations/">radio guide</a>.</p>
+  <h2>No announcements</h2>
+  <p>Rockstar didn't use the show to announce anything. There was no news on the <a href="/news/gta-6-online-mode-summer-2027-kotaku-report/">online mode</a> or a PC version. GTA VI's next big awards date is BAFTA, which announces its nominations on March 11 (<a href="/news/gta-6-bafta-games-awards-2027-longlist-12/">GTA VI's 12 BAFTA entries</a>).</p>""",
+        sources=[("Gematsu: The Game Awards 2026 winners announced", "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"),
+                 ("Parade: GTA VI Wins 8 Game Awards After $3.79 Billion Debut", "https://parade.com/news/gta-6-3-billion-sales-game-awards-2026-record"),
+                 ("GameSpot: GTA 6 Star Takes Shot At AI During The Game Awards Acceptance Speech", "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/"),
+                 ("PC Gamer: Lucia actor Manni L Perez wins Best Performance at The Game Awards", "https://www.pcgamer.com/games/grand-theft-auto/lucia-actor-manni-l-perez-wins-best-performance-at-the-game-awards-says-gta-6-is-a-testament-to-the-work-of-actual-artists-real-people-real-creatives/"),
+                 ("Outputlag: GTA 6 Wins Game of the Year at The Game Awards 2026, Its Eighth Award of the Night", "https://outputlag.com/news/gta-6-wins-game-of-the-year-at-the-game-awards-2026-its-eighth-award-of-the-night/"),
+                 ("The Business Standard: GTA VI sweeps Game Awards, wins Game of the Year", "https://www.tbsnews.net/game/gta-vi-sweeps-game-awards-wins-game-year-1629961"),
+                 ("Beebom: GTA 6 Performance Kicks off TGA 2026 with The Weeknd and Michael McDonald", "https://beebom.com/gta-6-performance-kicks-off-tga-2026-with-the-weeknd-and-michael-mcdonald/")],
+    ),
+    dict(
         slug="gta-6-new-stash-bag-glitch-hand-over-cover",
         date="2026-12-10",
         title="GTA 6 has a new stash bag money glitch, two days after Rockstar patched the old one",
@@ -724,6 +766,7 @@ POSTS = [
         desc="GTA VI is up for eight awards at The Game Awards 2026, among them Game of the Year and Best Performance for Manni L. Perez as Lucia. The show is on December 10, with a live Music of Grand Theft Auto VI performance, and fan voting closes on December 9.",
         fig=art.tga_noms,
         body="""
+  <p class="note"><b>Result, December 11:</b> GTA VI won Game of the Year and seven other awards on December 10, losing only Best Art Direction. <a href="/news/gta-6-wins-game-of-the-year-game-awards-2026/">See the results</a>.</p>
   <p>The Game Awards announced its 2026 nominees on November 17, two days before GTA VI came out, and Rockstar's game has eight of them. The winners are revealed in Los Angeles next Thursday, so here's what GTA VI is up for and how the vote works.</p>
   <h2>GTA VI's eight nominations</h2>
   <ul>
